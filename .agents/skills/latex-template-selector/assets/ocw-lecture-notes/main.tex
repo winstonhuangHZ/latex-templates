@@ -1,0 +1,68 @@
+% Unofficial one-page lecture/recitation starter.
+\documentclass[11pt,letterpaper]{article}
+\usepackage{iftex}
+\ifPDFTeX
+  \IfFileExists{lmodern.sty}{\usepackage[T1]{fontenc}\usepackage{lmodern}}{}
+\fi
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{example}{Worked example}
+\newtheorem*{checkpoint}{Check your understanding}
+
+\newcommand{\coursename}{Discrete Models}
+\newcommand{\lecturenumber}{Recitation 04}
+\newcommand{\lecturedate}{Week 3}
+
+\begin{document}
+\noindent\textbf{\coursename}\hfill\lecturenumber\enspace\textbar\enspace\lecturedate\par
+\medskip\hrule\bigskip
+\noindent{\LARGE\bfseries Reading a finite difference table\par}
+\smallskip
+\noindent\textbf{Goal.} Use first differences to decide whether a short
+list of observations is consistent with a constant-increment model.
+
+\section*{The quantity to compute}
+
+\begin{definition}
+The first difference of a sequence \(a_0,a_1,\ldots\) at step \(n\) is
+\begin{equation}
+\label{eq:difference}
+\Delta a_n=a_{n+1}-a_n.
+\end{equation}
+When the first differences equal the same number \(d\), the sequence is
+affine in the step count: \(a_n=a_0+nd\).
+\end{definition}
+
+\section*{Read the table left to right}
+
+\begin{example}
+A weather station logs surviving battery charge after each hour. Subtract
+each reading from the one that follows it, as in \eqref{eq:difference}.
+\end{example}
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Hour \(n\) & 0 & 1 & 2 & 3 \\
+\midrule
+Charge \(a_n\) (\%) & 92 & 86 & 80 & 74 \\
+Change to next hour \(\Delta a_n\) & \(-6\) & \(-6\) & \(-6\) & --- \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent\textbf{Interpretation.} The observed readings fit the rule
+\(a_n=92-6n\). This is a description of the observed interval, not evidence
+that the same rate will continue after the final reading.
+
+\section*{Try it in pairs}
+\begin{checkpoint}
+If the next reading is \(69\), does the five-reading sequence still have
+constant first differences? Write one sentence distinguishing a
+calculation about the data from a prediction about the battery.
+\end{checkpoint}
+\end{document}

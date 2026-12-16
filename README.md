@@ -12,9 +12,15 @@ The [official journal index](.agents/skills/latex-template-selector/references/j
 
 The skill lives in `.agents/skills/` for project discovery. If you copy the skill into another project, keep its index and search script together and point the agent at an authorised checkout of this library for source files.
 
-## MIT OpenCourseWare collection
+## Reusable teaching layouts
 
-The [MIT OpenCourseWare collection](teaching/mit-ocw/) contains 44 actual downloads from 14 courses, including 7 editable source files or bundles. The [OCW agent index](.agents/skills/latex-template-selector/references/ocw-index.json) records exact provenance, appearance and licence at file level. OCW materials are noncommercial and retain their own licence notices.
+The skill includes three **source-only** starters: a [textbook](.agents/skills/latex-template-selector/assets/ocw-textbook/), a [lecture handout](.agents/skills/latex-template-selector/assets/ocw-lecture-notes/), and a [problem set with optional solutions](.agents/skills/latex-template-selector/assets/ocw-problem-set/). Each uses fresh sample content and credits the OCW layout references. Entire course packs, course artwork, and compiled previews of these three starters are not bundled.
+
+## Use the skill in Codex or Claude Code
+
+The canonical [Agent Skills bundle](.agents/skills/latex-template-selector/) is shared by both clients. Codex discovers the project skill under `.agents/skills/` (invoke `$latex-template-selector`); Claude Code discovers an alias under `.claude/skills/` (invoke `/latex-template-selector`). In another project, copy the entire canonical skill folder into the appropriate project skills directory, or use the matching user skills directory if you want the skill across projects. On a checkout that does not support symlinks, replace the Claude alias with a copy of the canonical folder.
+
+See [Codex skill docs](https://developers.openai.com/codex/skills), [Claude Code skill docs](https://code.claude.com/docs/en/skills), and the [Agent Skills specification](https://agentskills.io/specification). The skill [format audition](.agents/skills/latex-template-selector/references/audition.md) runs on final PDF/log/aux files and supports team review with rendered page samples.
 
 ## Curated additions
 

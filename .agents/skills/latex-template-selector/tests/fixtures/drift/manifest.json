@@ -1,0 +1,10 @@
+{
+  "floats": [
+    {
+      "label": "fig:remote",
+      "callout": "callout:remote",
+      "max_lag_pages": 0,
+      "caption_contains": "The remote calibration marker."
+    }
+  ]
+}

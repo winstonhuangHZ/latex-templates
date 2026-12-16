@@ -1,0 +1,17 @@
+\documentclass[11pt]{article}
+\usepackage[hidelinks]{hyperref}
+\begin{document}
+\section{A figure that lands too late}
+See \phantomsection\label{callout:remote}Figure~\ref{fig:remote} for the calibration result. Its reading belongs
+with this explanation, rather than on a separate page.
+
+\noindent\mbox{\texttt{OBSERVED-SIGNAL-CHANNEL:}\hspace{1.2\linewidth}\texttt{OVERFLOW-TRAILER}}
+
+\begin{figure}[p]
+  \centering
+  \rule{10mm}{18mm}
+  \caption{The remote calibration marker.}
+  \label{fig:remote}
+\end{figure}
+\clearpage
+\end{document}

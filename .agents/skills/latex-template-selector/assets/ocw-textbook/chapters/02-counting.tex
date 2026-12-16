@@ -1,0 +1,55 @@
+\chapter{Counting with complements}
+\label{ch:counting}
+
+It can be easier to count what a condition excludes than what it includes.
+This chapter uses that idea to count codes satisfying an extra rule.
+
+\section{Two ways to partition the same set}
+
+\begin{definition}
+Let \(U\) be a finite set and let \(A\subseteq U\). The complement of
+\(A\) in \(U\) is the set \(U\setminus A\) of elements of \(U\) outside \(A\).
+\end{definition}
+
+The sets \(A\) and \(U\setminus A\) are disjoint and together exhaust \(U\).
+Thus
+\begin{equation}
+\label{eq:complement}
+|A|=|U|-|U\setminus A|.
+\end{equation}
+
+\begin{example}
+A three-character code uses the letters A, B and C, and repetitions are
+allowed. How many codes contain C at least once? Take \(U\) to be the set
+of all codes and \(A\) the ones containing C. A code outside \(A\) uses
+only A and B, so \eqref{eq:complement} gives \(|A|=3^3-2^3=19\).
+\end{example}
+
+\begin{table}[htbp]
+\centering
+\caption{Counting codes by which letters are available.}
+\label{tab:codes}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Code length & All codes & Codes without C \\
+\midrule
+2 & 9 & 4 \\
+3 & 27 & 8 \\
+4 & 81 & 16 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Exercises}
+\begin{exercise}
+Verify the length-four row in Table~\ref{tab:codes}. Now count the
+length-four codes containing C exactly once. Explain why subtracting the
+codes with no C does not answer the second question.
+\end{exercise}
+\ifshowsolutions
+\begin{solution}
+There are four positions for the single C and two choices for each remaining
+position, giving \(4\cdot2^3=32\). By contrast, \(3^4-2^4\) also counts
+codes containing C two, three or four times.
+\end{solution}
+\fi
