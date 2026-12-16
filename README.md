@@ -12,6 +12,10 @@ The [official journal index](.agents/skills/latex-template-selector/references/j
 
 The skill lives in `.agents/skills/` for project discovery. If you copy the skill into another project, keep its index and search script together and point the agent at an authorised checkout of this library for source files.
 
+## MIT OpenCourseWare collection
+
+The [MIT OpenCourseWare collection](teaching/mit-ocw/) contains 44 actual downloads from 14 courses, including 7 editable source files or bundles. The [OCW agent index](.agents/skills/latex-template-selector/references/ocw-index.json) records exact provenance, appearance and licence at file level. OCW materials are noncommercial and retain their own licence notices.
+
 ## Curated additions
 
 Each folder records the upstream revision, licence, sample entry point and build status. Source bundles are kept separately from generated previews. Copy a template to your own project before you edit it.

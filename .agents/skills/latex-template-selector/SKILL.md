@@ -1,6 +1,6 @@
 ---
 name: latex-template-selector
-description: Select and reuse an existing LaTeX template for a named journal, paper, book, thesis, presentation, poster, CV, or teaching document. Use when a task calls for a LaTeX template choice or matching an academic layout, not for ordinary LaTeX edits to an already chosen template.
+description: Select and reuse an existing LaTeX template for a named journal, paper, book, thesis, presentation, poster, CV, or teaching document, or find downloaded MIT OpenCourseWare examples. Use when a task calls for a LaTeX template choice or matching an academic layout, not for ordinary LaTeX edits to an already chosen template.
 ---
 
 # Select a LaTeX template
@@ -30,6 +30,17 @@ python3 <skill-directory>/scripts/find_template.py "conference slides" --engine 
 ```
 
 A search score is a hint, not a decision. Compare the candidates' use cases, choose the template with the right structure and evidence, and use its documented entry point. If both engines are required, choose a single variant tested on both, rather than two incompatible examples. Unknown, documented-only, previewed and locally built are different. A CSS-style resemblance or an example PDF does not prove publisher compliance.
+
+## MIT OpenCourseWare teaching examples
+
+Search the [OCW index](references/ocw-index.json) for downloaded textbooks, lecture handouts, problem sets, solutions, and original editable sources.
+
+```sh
+python3 <skill-directory>/scripts/find_template.py --ocw "discrete mathematics homework" --kind source
+python3 <skill-directory>/scripts/find_template.py --ocw "probability statistics" --kind handout
+```
+
+The result's course path is relative to the library root; each file path is relative to that course folder. Use editable sources for adaptation, rendered PDFs to inspect structure and appearance. Preserve attribution, noncommercial and share-alike terms, and file-level exceptions. Never assume MIT's content is covered by a code template's licence or use it as a model-training dataset.
 
 ## Reuse and verify
 

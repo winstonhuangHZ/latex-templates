@@ -1,0 +1,667 @@
+{
+  "schema": 1,
+  "publisher": "MIT OpenCourseWare",
+  "terms": "https://ocw.mit.edu/pages/privacy-and-terms-of-use/",
+  "path_base": "library repository root",
+  "courses": [
+    {
+      "id": "mit-ocw-1-050",
+      "course": "1.050",
+      "title": "Solid Mechanics",
+      "term": "Fall 2004",
+      "course_url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/",
+      "path": "teaching/mit-ocw/1-050-solid-mechanics-fall-2004",
+      "files": [
+        {
+          "path": "in-class-exercise-04-static-equilibrium.pdf",
+          "title": "In-class Exercise 4: Static Equilibrium",
+          "kind": "handout",
+          "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/class04_4.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/resources/class04_4/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 1,
+          "sha256": "52ebd3acb8e1d520baff42bd9648111bb2800862f6bd3b7e23fb44e021972c3c",
+          "bytes": 17635
+        },
+        {
+          "path": "problem-set-01.pdf",
+          "title": "Problem Set 1",
+          "kind": "assignment",
+          "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pset04_1.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/resources/pset04_1/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 1,
+          "sha256": "39fdebf311ef487dd7da3e3130bcd8abbc2a88f3a16b5e40d5ef1855af9a67c6",
+          "bytes": 28540
+        },
+        {
+          "path": "problem-set-01-solutions.pdf",
+          "title": "Problem Set 1: Solutions",
+          "kind": "solution",
+          "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pset04_1soln.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/resources/pset04_1soln/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 3,
+          "sha256": "a4f1d087d46d45f3cfc2319103f0b9aac3cd771fbf1d869ce14cf04fe7a64a3d",
+          "bytes": 39215
+        },
+        {
+          "path": "design-exercise-01.pdf",
+          "title": "Design Exercise 1: Mechanical Luggage Scale",
+          "kind": "assignment",
+          "url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/de04_1.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/resources/de04_1/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 1,
+          "sha256": "b868535e4e522a308acb7df4f0fa3880274b16a4b5ae6046f4c6187a1a6f1e9e",
+          "bytes": 10571
+        }
+      ],
+      "description": "Civil-engineering course examples: a worksheet on static equilibrium, the first problem set and matching solution, plus a compact design brief.",
+      "when": "Use this as a layout reference for design constraints, student drawing space and a separate instructor key with worked free-body diagrams.",
+      "look": "Monochrome worksheets with ruled headers, aligned free-body diagrams and blank space to draw; solutions put labelled diagrams directly next to calculations."
+    },
+    {
+      "id": "ocw-14-01",
+      "course": "14.01",
+      "title": "Principles of Microeconomics",
+      "term": "Fall 2023",
+      "course_url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/",
+      "path": "teaching/mit-ocw/14-01-principles-of-microeconomics-fall-2023",
+      "files": [
+        {
+          "path": "lecture-summaries.pdf",
+          "title": "Full lecture summaries",
+          "kind": "handout",
+          "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/mit14_01_f23_full.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/resources/mit14_01_f23_full_pdf/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 42,
+          "sha256": "8b00ff33587db3d2e79fbedb9b1b75cf92e391605aae3bc6c2f6fab410891b3b",
+          "bytes": 321369
+        },
+        {
+          "path": "lecture-01-handout.pdf",
+          "title": "Lecture 01 handout",
+          "kind": "handout",
+          "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/mit14_01_f23_handout1.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/resources/mit14_01_f23_handout1_pdf/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 2,
+          "sha256": "e57757d08fe7ae9a64eb8ffb60aa02392c75f3bb9f1f147a358c0b8f3c2dfed3",
+          "bytes": 121762
+        },
+        {
+          "path": "problem-set-01.pdf",
+          "title": "Problem Set 01",
+          "kind": "assignment",
+          "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/mit14_01_f23_pset1.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/resources/mit14_01_f23_pset1_pdf/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 5,
+          "sha256": "937c5894748174e4e7d0bc06da88532149295bd763efaa9edb521e99efa76c44",
+          "bytes": 172846
+        },
+        {
+          "path": "problem-set-01-solutions.pdf",
+          "title": "Problem Set 01 solutions",
+          "kind": "solution",
+          "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/mit14_01_f23_pset1sol.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/resources/mit14_01_f23_pset1sol_pdf/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 13,
+          "sha256": "2f5ca33b463ca3150cd636ccd5555d3c45933157d53518ffd58564b4e1e3bbe1",
+          "bytes": 363749
+        }
+      ],
+      "description": "Full lecture summaries and the first handout, problem set, and worked solution key.",
+      "when": "Study microeconomics or use the files as real examples of lecture handouts and worked assignments.",
+      "look": "The notes use numbered topics and compact bullets. The problem set identifies marks next to questions, and its solution key adds calculations and supply-and-demand graphs."
+    },
+    {
+      "id": "mit-18-05-s22",
+      "course": "18.05",
+      "title": "Introduction to Probability and Statistics",
+      "term": "Spring 2022",
+      "course_url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "path": "teaching/mit-ocw/mit-18-05-s22",
+      "files": [
+        {
+          "path": "all-probability-reading.pdf",
+          "title": "All Probability Reading",
+          "kind": "handout",
+          "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_probability.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_probability_pdf/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 112,
+          "sha256": "32896358099cebefe133b2c92fe4324f4ef4745328eed0937f5d04d21c039ab2",
+          "bytes": 1858717
+        },
+        {
+          "path": "all-statistics-reading.pdf",
+          "title": "All Statistics Reading",
+          "kind": "handout",
+          "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_statistics.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_statistics_pdf/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 173,
+          "sha256": "440218ddfc1801ad2856fc991057ed17b2197655945cf7384591e7e27746f774",
+          "bytes": 1227954
+        },
+        {
+          "path": "problem-set-01.pdf",
+          "title": "Problem Set 01",
+          "kind": "assignment",
+          "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_pset01.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_pset01_pdf/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 3,
+          "sha256": "e817a3d95c4c19031848f5c1398ef0c63705dba747f5edd68e45ac46cda6240f",
+          "bytes": 62677
+        },
+        {
+          "path": "problem-set-01-solutions.pdf",
+          "title": "Problem Set 01 Solutions",
+          "kind": "solution",
+          "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_pset01_sol.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_pset01_sol_pdf/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 7,
+          "sha256": "ae37a8c47c362ec9bd4a00eaba6e96dc53c44f2163dc19f14cb2cecbf19c830a",
+          "bytes": 115484
+        }
+      ],
+      "description": "Complete MIT course reading packets for probability and statistics, plus one paired problem set and its worked solutions.",
+      "when": "Reference for teaching probability, statistics, fully worked examples and separate grading solutions.",
+      "look": "Single-column serif class notes, numbered sections and display equations; assignments use bold problem headers, points and lettered subparts."
+    },
+    {
+      "id": "18-06sc-fall-2011",
+      "course": "18.06SC",
+      "title": "Linear Algebra",
+      "term": "Fall 2011",
+      "course_url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/",
+      "path": "teaching/mit-ocw/18-06sc-fall-2011",
+      "files": [
+        {
+          "path": "MIT18_06SCF11_Ses1.3sum.pdf",
+          "title": "Lecture summary: Multiplication and inverse matrices",
+          "kind": "handout",
+          "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/1963da71c4d96e5d14e7939780f79bcc_MIT18_06SCF11_Ses1.3sum.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-3sum/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 4,
+          "sha256": "c33d0b6e28e874947062997d4014bc4b5e03b7e6bdf54e80e4435f1fb919eca6",
+          "bytes": 115570
+        },
+        {
+          "path": "MIT18_06SCF11_Ses1.3prob.pdf",
+          "title": "Exercises: Multiplication and inverse matrices",
+          "kind": "assignment",
+          "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/8e9ccbcc13300a9bda7f24a684bd16b6_MIT18_06SCF11_Ses1.3prob.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-3prob/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 2,
+          "sha256": "a6526ecf4cefdb2c4c507adc4b08e2c66c8ce9a31e91d4c8992aafd3ff5e7d5f",
+          "bytes": 87737
+        }
+      ],
+      "description": "A lecture summary and matching practice sheet on multiplication and inverse matrices.",
+      "when": "Use the handout and problem sheet as references for pairing a concept summary with short exercises.",
+      "look": "Compact serif lecture recap and a separately titled exercise sheet with displayed matrices."
+    },
+    {
+      "id": "18-100a-fall-2020",
+      "course": "18.100A",
+      "title": "Real Analysis",
+      "term": "Fall 2020",
+      "course_url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/",
+      "path": "teaching/mit-ocw/18-100a-fall-2020",
+      "files": [
+        {
+          "path": "mit18_100af20_lec_full2.pdf",
+          "title": "Real Analysis complete lecture notes (PDF)",
+          "kind": "textbook",
+          "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/mit18_100af20_lec_full2.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/resources/mit18_100af20_lec_full2/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 92,
+          "sha256": "87299a0378491695c6e9e632e914d93f6ae628c68ee1bf20566e269748a105e8",
+          "bytes": 819033
+        },
+        {
+          "path": "mit18_100af20_notes_tex2.zip",
+          "title": "Real Analysis individual lecture LaTeX sources",
+          "kind": "source",
+          "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/mit18_100af20_notes_tex2.zip",
+          "resource_url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/resources/mit18_100af20_notes_tex_zip/",
+          "license": "CC BY-NC-SA 4.0",
+          "sha256": "081c01bade2fff59942f3db722b03c8cbeff43525b9cf8d4aa39730a8c07c230",
+          "bytes": 82244
+        },
+        {
+          "path": "mit18_100a_f20_compile.tex",
+          "title": "Real Analysis master LaTeX source",
+          "kind": "source",
+          "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/mit18_100a_f20_compile.tex",
+          "resource_url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/resources/mit18_100a_f20_compile_tex/",
+          "license": "CC BY-NC-SA 4.0",
+          "sha256": "17024796fc42064db0faa758a65f03c37c63722b2def9c48de6b7c43226e384a",
+          "bytes": 8806
+        }
+      ],
+      "description": "A 92-page course-authored real analysis text with lecture-by-lecture source, a separate master TeX and the official PDF. Not the assigned commercial/third-party textbook.",
+      "when": "Use to model a proof-first lecture book with numbered lectures, theorem statements and examples.",
+      "look": "Single-column serif pages with lecture headings, italic theorem prose and notation integrated into paragraphs."
+    },
+    {
+      "id": "18-156-spring-2025",
+      "course": "18.156",
+      "title": "Projection Theory",
+      "term": "Spring 2025",
+      "course_url": "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/",
+      "path": "teaching/mit-ocw/18-156-spring-2025",
+      "files": [
+        {
+          "path": "mit18_156_s25_pset4.tex",
+          "title": "Problem Set 4 LaTeX template",
+          "kind": "source",
+          "url": "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/mit18_156_s25_pset4.tex",
+          "resource_url": "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/resources/mit18_156_s25_pset4_tex/",
+          "license": "CC BY-NC-SA 4.0",
+          "sha256": "16f2bb1f4c377ca25c97ebb8d8e3cf08418660cd909fd1e2eb80065dfc5e9a9a",
+          "bytes": 7225
+        },
+        {
+          "path": "mit18_156_s25_pset4.pdf",
+          "title": "Problem Set 4 problem statements",
+          "kind": "assignment",
+          "url": "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/mit18_156_s25_pset4.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/resources/mit18_156_s25_pset4_pdf/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 3,
+          "sha256": "07dac1e712b61ab749563e9c2c994ff1675ef69bf85e7dcc71590bb759b2204e",
+          "bytes": 283005
+        }
+      ],
+      "description": "An advanced, theorem-heavy problem set on the large sieve; the editable TeX and course-issued PDF are both included.",
+      "when": "Use when exercises need substantial mathematical background and numbered intermediate results.",
+      "look": "Plain AMS serif layout, centred display equations, inline theorem blocks and enumerated problems."
+    },
+    {
+      "id": "18-200-spring-2024",
+      "course": "18.200",
+      "title": "Principles of Discrete Applied Mathematics",
+      "term": "Spring 2024",
+      "course_url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/",
+      "path": "teaching/mit-ocw/18-200-spring-2024",
+      "files": [
+        {
+          "path": "mit18_200_s24_hw_template.zip",
+          "title": "Homework template LaTeX source",
+          "kind": "source",
+          "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/mit18_200_s24_hw_template.zip",
+          "resource_url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/resources/mit18_200_s24_hw_template_zip/",
+          "license": "CC BY-NC-SA 4.0",
+          "sha256": "d03227b6cbe742105d62c37fd61625815bde31a2101154a7709c4c3a6f1932a2",
+          "bytes": 12444
+        },
+        {
+          "path": "mit18_200_s24_hw_template.pdf",
+          "title": "Homework template rendered PDF",
+          "kind": "assignment",
+          "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/mit18_200_s24_hw_template.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/resources/mit18_200_s24_hw_template_pdf/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 4,
+          "sha256": "b522d8c00f8d2c682e4dbee4637340f664c2caf79053972750f934f9990b5a39",
+          "bytes": 307281
+        },
+        {
+          "path": "mit18_200_s24_pset01.pdf",
+          "title": "Homework 1",
+          "kind": "assignment",
+          "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/mit18_200_s24_pset01.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/resources/mit18_200_s24_pset01_pdf/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 3,
+          "sha256": "6757aaae6d4f1903b31b39de0291d52c866662f6f258a225e8fee3919bc28a04",
+          "bytes": 246205
+        },
+        {
+          "path": "mit18_200_s24_intro_latex.tex",
+          "title": "Introduction to LaTeX source",
+          "kind": "source",
+          "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/mit18_200_s24_intro_latex.tex",
+          "resource_url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/resources/mit18_200_s24_intro_latex_tex/",
+          "license": "CC BY-NC-SA 4.0",
+          "sha256": "414e64756dbabc3652b2044aef98b3d33788147d314ba732bbe468566f05d2d5",
+          "bytes": 3744
+        },
+        {
+          "path": "mit18_200_s24_sample_proof.tex",
+          "title": "Sample proof with guiding text LaTeX source",
+          "kind": "source",
+          "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/mit18_200_s24_sample_proof.tex",
+          "resource_url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/resources/mit18_200_s24_sample_proof_tex/",
+          "license": "CC BY-NC-SA 4.0",
+          "sha256": "cefbd4bcb02bc209a037ab6df698ae9a5f1b4d19e847f9480705e00617536ca2",
+          "bytes": 5846
+        }
+      ],
+      "description": "A proof-writing assignment and the editable sources the course gives its students.",
+      "when": "Use to model a proof-based homework template with explicit guidance for mathematical exposition.",
+      "look": "Letter paper, conservative serif article layout, compact problem numbering and annotated theorem/proof structure."
+    },
+    {
+      "id": "ocw-21w-011",
+      "course": "21W.011",
+      "title": "Writing and Rhetoric: Rhetoric and Contemporary Issues",
+      "term": "Fall 2015",
+      "course_url": "https://ocw.mit.edu/courses/21w-011-writing-and-rhetoric-rhetoric-and-contemporary-issues-fall-2015/",
+      "path": "teaching/mit-ocw/21w-011-writing-and-rhetoric-rhetoric-and-contemporary-issues-fall-2015",
+      "files": [
+        {
+          "path": "writing-tips-essay-1.pdf",
+          "title": "Writing Tips for Essay 1",
+          "kind": "guide",
+          "url": "https://ocw.mit.edu/courses/21w-011-writing-and-rhetoric-rhetoric-and-contemporary-issues-fall-2015/b1b4e205321295ebb8e92362a4fe7448_MIT21W_011F15_writing1.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/21w-011-writing-and-rhetoric-rhetoric-and-contemporary-issues-fall-2015/resources/mit21w_011f15_writing1/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 2,
+          "sha256": "228fce1ec6c87f82919a6b8bbe091ca37e1673aacd88be2e8e9017c2d869ca08",
+          "bytes": 121820
+        },
+        {
+          "path": "writing-tips-grant-proposal.pdf",
+          "title": "Writing Tips for a Grant Proposal",
+          "kind": "guide",
+          "url": "https://ocw.mit.edu/courses/21w-011-writing-and-rhetoric-rhetoric-and-contemporary-issues-fall-2015/6133ca9f62c47ee27c82f37e470a1760_MIT21W_011F15_writing.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/21w-011-writing-and-rhetoric-rhetoric-and-contemporary-issues-fall-2015/resources/mit21w_011f15_writing/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 2,
+          "sha256": "0b0111a6cf7150964b394f61aecbb95eca14f6836398bc52da815fb61f7d83ae",
+          "bytes": 86679
+        },
+        {
+          "path": "designing-evaluations.pdf",
+          "title": "Designing Evaluations in Grant Writing",
+          "kind": "guide",
+          "url": "https://ocw.mit.edu/courses/21w-011-writing-and-rhetoric-rhetoric-and-contemporary-issues-fall-2015/38075e80b3399eff388d8425f55c7123_MIT21W_011F15_designing.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/21w-011-writing-and-rhetoric-rhetoric-and-contemporary-issues-fall-2015/resources/mit21w_011f15_designing/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 2,
+          "sha256": "1be25831adbcac7a0a339f276c02e0b86d08e0b4528c7de6becfe8d801aa72fe",
+          "bytes": 346669
+        }
+      ],
+      "description": "Instructor handouts on crafting an essay, writing a grant proposal, and planning how to evaluate the work it funds.",
+      "when": "Model a writing workshop or consult practical checklists while drafting an essay or proposal.",
+      "look": "Short black-and-white handouts with numbered prompts and plain headings, designed to be read alongside a draft."
+    },
+    {
+      "id": "mit-ocw-6-002",
+      "course": "6.002",
+      "title": "Circuits and Electronics",
+      "term": "Spring 2007",
+      "course_url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
+      "path": "teaching/mit-ocw/6-002-circuits-and-electronics-spring-2007",
+      "files": [
+        {
+          "path": "lecture-02-basic-circuit-analysis.pdf",
+          "title": "Lecture 2: Basic Circuit Analysis Method",
+          "kind": "handout",
+          "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/99b2a662083d1b1f487c55ea0f0d0220_6002_l2.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/resources/6002_l2/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 19,
+          "sha256": "4a5d80a6414c0107d49d6d9d0a23e2904835faefb9f421a6981a57f48bb386c6",
+          "bytes": 175289
+        },
+        {
+          "path": "lecture-03-thevenin-and-norton.pdf",
+          "title": "Lecture 3: Superposition, Thévenin and Norton",
+          "kind": "handout",
+          "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/5ec9a8524891d6940e4572e1c97b0cf1_6002_l3.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/resources/6002_l3/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 22,
+          "sha256": "96c22aede85777d7b2ed7de15ed8bde2cfcd05f0005b97f3843ae1e7fba851d7",
+          "bytes": 166033
+        },
+        {
+          "path": "homework-01.pdf",
+          "title": "Homework 1",
+          "kind": "assignment",
+          "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/ab181ec7aec9431046763e8dd8f55286_hw1.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/resources/hw1/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 2,
+          "sha256": "1b33d080192a80e9716154d8f1fb66587c757372730e5c55bca5a8f5e72cefb4",
+          "bytes": 40134
+        }
+      ],
+      "description": "Two authentic EECS lecture handouts/slides paired with a Spring 2007 circuit-analysis homework sheet.",
+      "when": "Use this as a reference for sparing technical lettering, circuit schematics and a visually separate problem sheet for an introductory electronics unit.",
+      "look": "Strong red title and topic accents, simple schematics and spacious annotated examples in the lecture handouts. The homework has a monochrome department heading with boxed circuit diagrams."
+    },
+    {
+      "id": "mit-ocw-6-006",
+      "course": "6.006",
+      "title": "Introduction to Algorithms",
+      "term": "Spring 2020",
+      "course_url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "path": "teaching/mit-ocw/6-006-introduction-to-algorithms-spring-2020",
+      "files": [
+        {
+          "path": "problem-set-01-latex.zip",
+          "title": "Problem Set 1 Template (LaTeX source)",
+          "kind": "source",
+          "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/97dc64778477b4f9522a77fa7df13ac6_MIT6_006S20_ps1-template.zip",
+          "resource_url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps1-template/",
+          "license": "CC BY-NC-SA 4.0",
+          "sha256": "0910b080475558dfe1a8d6924607266ff884bd199fa5191b78c8a7537ac318db",
+          "bytes": 11601
+        },
+        {
+          "path": "problem-set-01.pdf",
+          "title": "Problem Set 1",
+          "kind": "assignment",
+          "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/dc56bd1995baf20cfcdd3fbabdd2dbc9_MIT6_006S20_ps1-questions.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps1-questions/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 4,
+          "sha256": "6fc5ba3190ca5d8b20bbb5e091005b0d8a6e33eeec727d0911f8d770c1355217",
+          "bytes": 222827
+        },
+        {
+          "path": "problem-set-01-solutions.pdf",
+          "title": "Problem Set 1 Solutions",
+          "kind": "solution",
+          "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/10e4e3444c1bde4c662a47a8f14dadd3_MIT6_006S20_ps1-solutions.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps1-solutions/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 10,
+          "sha256": "74d2c19ebd6686413808d323d67819d5e9371a1bcdc96b353f708b1b1f66ae9d",
+          "bytes": 294223
+        },
+        {
+          "path": "recitation-01.pdf",
+          "title": "Recitation 1",
+          "kind": "handout",
+          "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/c6d8f06c6f11e3342633dec85498f551_MIT6_006S20_r01.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_r01/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 7,
+          "sha256": "0c1395e3cfbb005b0026dd92ea022d1dabd1a88fddaffe68be2f2b678b141c98",
+          "bytes": 308577
+        },
+        {
+          "path": "lecture-05-linear-sorting.pdf",
+          "title": "Lecture 5: Linear Sorting",
+          "kind": "handout",
+          "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/78a3c3444de1ff837f81e52991c24a86_MIT6_006S20_lec5.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec5/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 5,
+          "sha256": "21b2a6d0fb0a7f83da874e31d2da4a445b93d02fb1dbebab7fa5a7e1415fc010",
+          "bytes": 212265
+        }
+      ],
+      "description": "Lecture notes, recitation, a matching problem set and solution, and the official editable LaTeX problem-set kit.",
+      "when": "Use when designing an algorithms homework sequence with a student-editable template and matching worked solutions.",
+      "look": "Compact lecture notes and separately formatted questions and answers. Start with the actual LaTeX kit for editable structure."
+    },
+    {
+      "id": "mit-ocw-6-042j",
+      "course": "6.042J",
+      "title": "Mathematics for Computer Science",
+      "term": "Spring 2015",
+      "course_url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/",
+      "path": "teaching/mit-ocw/6-042j-mathematics-for-computer-science-spring-2015",
+      "files": [
+        {
+          "path": "mathematics-for-computer-science.pdf",
+          "title": "Mathematics for Computer Science",
+          "kind": "textbook",
+          "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook/",
+          "license": "CC BY-NC-SA 3.0",
+          "pages": 920,
+          "sha256": "a07e73979a55f0be10633fcba12c0195f4475288a9b84331c8eb0de0e0a1571a",
+          "bytes": 5761048
+        }
+      ],
+      "description": "The complete MIT-authored discrete mathematics textbook used in 6.042J.",
+      "when": "Use for proof-intensive textbooks, lecture-note series, or chapters with a substantial exercise apparatus.",
+      "look": "Numbered theorems and proofs, a consistent running hierarchy, and end-of-chapter problems."
+    },
+    {
+      "id": "mit-ocw-6-046j",
+      "course": "6.046J",
+      "title": "Design and Analysis of Algorithms",
+      "term": "Spring 2015",
+      "course_url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/",
+      "path": "teaching/mit-ocw/6-046j-design-and-analysis-of-algorithms-spring-2015",
+      "files": [
+        {
+          "path": "problem-set-02.pdf",
+          "title": "Problem Set 2",
+          "kind": "assignment",
+          "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/4a1b44e7e3f34aa85adb782d70048210_MIT6_046JS15_pset2.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-2/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 4,
+          "sha256": "6a6938c1b1e8ed833004710f5dbca03c9b96c1ce97c7c1f23acf82f02ad7ebb8",
+          "bytes": 185644
+        },
+        {
+          "path": "problem-set-02-solutions.pdf",
+          "title": "Solutions to Problem Set 2",
+          "kind": "solution",
+          "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/d608c09d3f727411722e3ff5a95b103f_MIT6_046JS15_pset2sols.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/solutions-to-problem-set-2/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 8,
+          "sha256": "44cf11332701af54e69e3e02cf5f86a42f00509e53322bd45e29ffc44ba9200f",
+          "bytes": 257737
+        }
+      ],
+      "description": "Matching problem set and worked solutions covering pattern matching and advanced data structures.",
+      "when": "Use for upper-level theoretical CS exercises, structured solutions, and proof-oriented recitations.",
+      "look": "Use as a model for an upper-level problem set: the same running header and question labels appear in the assignment and its solution key, with pseudocode inside the worked explanations."
+    },
+    {
+      "id": "mit-ocw-8-01sc",
+      "course": "8.01SC",
+      "title": "Classical Mechanics",
+      "term": "Fall 2016",
+      "course_url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+      "path": "teaching/mit-ocw/8-01sc-classical-mechanics-fall-2016",
+      "files": [
+        {
+          "path": "chapter-06-circular-motion.pdf",
+          "title": "Chapter 6: Circular Motion",
+          "kind": "textbook",
+          "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter6.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter6/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 19,
+          "sha256": "6c6b09ad0f212d4685037e860824e5a4ec6a02ff24c0a7ad205649e36faac152",
+          "bytes": 2607192
+        },
+        {
+          "path": "chapter-07-newtons-laws.pdf",
+          "title": "Chapter 7: Newton’s Laws of Motion",
+          "kind": "textbook",
+          "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter7.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter7/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 10,
+          "sha256": "a8bd3d0b24251600124e09c894d8f495c4e013397ecb77bb03f09b6aeba0dfc4",
+          "bytes": 711259
+        },
+        {
+          "path": "chapter-09-circular-motion-dynamics.pdf",
+          "title": "Chapter 9: Circular Motion Dynamics",
+          "kind": "textbook",
+          "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter9.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter9/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 24,
+          "sha256": "443ab307f70ae053dfe1110ca2167c000ec184f0724c533ab4f64d9789f80ef6",
+          "bytes": 2409772
+        },
+        {
+          "path": "problem-set-03-circular-motion.pdf",
+          "title": "Problem Set 3: Circular Motion",
+          "kind": "assignment",
+          "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/4b332aab1695e67fdcbc0f4c3924134e_MIT8_01F16_pset3.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01f16_pset3/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 7,
+          "sha256": "3fb428589a54adfe5e7815f7995c323bac084ffa50840d90345cd6dd68bd4578",
+          "bytes": 413332
+        }
+      ],
+      "description": "Original calculus-based mechanics textbook chapters paired with the matching circular-motion problem set. The textbook PDFs carry Spring 2022 imprint pages although the course archive is Fall 2016.",
+      "when": "Use this as an academic textbook reference for showing derivations, numbered worked examples and force diagrams, then design the problem set as a separate companion.",
+      "look": "Black-and-white chapters with a numbered chapter mini-contents, serif body, displayed equations and captioned line diagrams; the problem set gives diagrams space alongside structured multipart questions."
+    },
+    {
+      "id": "ocw-res-21g-003",
+      "course": "RES.21G-003",
+      "title": "Learning Chinese: A Foundation Course in Mandarin",
+      "term": "Spring 2011",
+      "course_url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/",
+      "path": "teaching/mit-ocw/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011",
+      "files": [
+        {
+          "path": "unit-01.pdf",
+          "title": "Learning Chinese: Unit 1 (with exercises)",
+          "kind": "textbook",
+          "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/MITRES_21G_003S11_unit01.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/resources/mitres_21g_003s11_unit01/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 25,
+          "sha256": "e4ed6d757e3d24643638f35df3e4ff26640ec720dace721df5756b00efad254a",
+          "bytes": 432734
+        },
+        {
+          "path": "character-stroke-order-01.pdf",
+          "title": "Character Stroke Order 1",
+          "kind": "handout",
+          "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/MITRES_21G_003S11_stroke01.pdf",
+          "resource_url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/resources/mitres_21g_003s11_stroke01/",
+          "license": "CC BY-NC-SA 4.0",
+          "pages": 7,
+          "sha256": "1ee1ad12d90b2b03b3165206784be4f1d9bc78a206edc4c7950f06a521a228fb",
+          "bytes": 197164
+        }
+      ],
+      "description": "Unit 1 of the MIT OpenCourseWare textbook, which includes exercises, plus a character stroke-order sheet.",
+      "when": "Study beginning Mandarin or see how a language textbook separates spoken practice from written forms.",
+      "look": "Unit 1 pairs pinyin with English notes and conversational exercises. The stroke sheet sets Chinese characters in a large sequential practice layout."
+    }
+  ]
+}
