@@ -8,6 +8,8 @@ A collection of existing LaTeX templates with source files, real examples and in
 
 Use [`$latex-template-selector`](.agents/skills/latex-template-selector/SKILL.md) when starting a LaTeX document rather than designing a new template. The [agent index](.agents/skills/latex-template-selector/references/template-index.json) covers 66 templates with their purpose, use case, appearance, sample links and build evidence.
 
+The [official journal index](.agents/skills/latex-template-selector/references/journal-index.json) adds 75 journal and publisher routes across 16 sectors: 57 with publisher-supplied or endorsed LaTeX templates, and 18 with author guidance only. The journal’s own rules take precedence. Prefer the upstream link over an older local starter when submitting.
+
 The skill lives in `.agents/skills/` for project discovery. If you copy the skill into another project, keep its index and search script together and point the agent at an authorised checkout of this library for source files.
 
 ## Curated additions

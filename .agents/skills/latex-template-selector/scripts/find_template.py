@@ -8,6 +8,7 @@ import re
 import unicodedata
 
 INDEX = Path(__file__).resolve().parents[1] / "references" / "template-index.json"
+JOURNAL_INDEX = INDEX.with_name("journal-index.json")
 ENGINES = ("pdflatex", "xelatex", "lualatex")
 STOP = {"a", "an", "and", "for", "in", "of", "the", "to", "use", "with", "template", "latex"}
 
@@ -54,10 +55,35 @@ def recommend(rows, query="", category=None, engines=(), verified_only=False,
     return [x[3] for x in matches[:limit]]
 
 
+def journal_key(text):
+    """Match full names/aliases without letting generic words select a journal."""
+    normalized = "".join(ch for ch in unicodedata.normalize("NFKD", text.casefold())
+                         if not unicodedata.combining(ch))
+    return re.sub(r"[\W_]+", " ", normalized, flags=re.UNICODE).strip().removeprefix("the ")
+
+
+def journal_results(rows, name, sector=None, official_only=False, limit=5):
+    key = journal_key(name)
+    lookup = []
+    for r in rows:
+        names = [r["id"], r["title"], *r["aliases"]]
+        if key and not any(journal_key(n) == key for n in names):
+            continue
+        if sector and not terms(sector) <= terms(r["sector"]):
+            continue
+        if official_only and r["status"] != "official-template":
+            continue
+        lookup.append(r)
+    return lookup[:limit]
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("query", nargs="?", default="", help="Brief keywords or Chinese text")
     p.add_argument("--id", dest="template_id", help="Exact index ID")
+    p.add_argument("--journal", nargs="?", const="", help="Exact journal name, ID, or alias; omit value to browse")
+    p.add_argument("--sector", help="Words from the publication sector (journal mode)")
+    p.add_argument("--official-only", action="store_true", help="Exclude guidance-only records (journal mode)")
     p.add_argument("--category", help="Words from the document category")
     p.add_argument("--engine", type=str.casefold, choices=ENGINES, action="append", default=[],
                    help="Repeat to require every selected engine in one variant")
@@ -66,6 +92,15 @@ def main():
     args = p.parse_args()
     if not 1 <= args.limit <= 20:
         p.error("--limit must be between 1 and 20; read the index for the full corpus")
+    if args.journal is not None:
+        if args.query or args.template_id or args.category or args.engine or args.verified_only:
+            p.error("--journal uses publication evidence, not generic template or local-build filters")
+        index = json.loads(JOURNAL_INDEX.read_text(encoding="utf-8"))
+        rows = journal_results(index["records"], args.journal, args.sector, args.official_only, args.limit)
+        print(json.dumps({"checked_on": index["checked_on"], "records": rows}, ensure_ascii=False, indent=2))
+        return
+    if args.sector or args.official_only:
+        p.error("--sector and --official-only require --journal")
     items = json.loads(INDEX.read_text(encoding="utf-8"))["templates"]
     results = recommend(items, args.query, args.category, args.engine,
                         args.verified_only, args.limit, args.template_id)

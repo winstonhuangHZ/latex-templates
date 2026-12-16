@@ -1,0 +1,1306 @@
+{
+  "schema": 1,
+  "checked_on": "2026-12-16",
+  "records": [
+    {
+      "id": "cambridge-large1",
+      "title": "Cambridge Standard Large1",
+      "sector": "Agriculture",
+      "publisher": "Cambridge University Press",
+      "scope": "Journal of Agricultural Science and other journals whose instructions link Large1",
+      "status": "official-template",
+      "author_url": "https://www.cambridge.org/core/journals/journal-of-agricultural-science/information/author-instructions/preparing-your-materials",
+      "template_url": "https://www.overleaf.com/latex/templates/cambridge-large1-template/hpnrhrcysgvj",
+      "aliases": [
+        "Cambridge Large1",
+        "J Agric Sci",
+        "Journal of Agricultural Science"
+      ],
+      "note": "For Journal of Agricultural Science submit PDF for peer review; source after acceptance. Verify requirements separately for any other title."
+    },
+    {
+      "id": "oup-bioinformatics",
+      "title": "Bioinformatics",
+      "sector": "Bioinformatics and genomics",
+      "publisher": "Oxford University Press",
+      "scope": "Journal-endorsed OUP general template; two-column submission",
+      "status": "official-template",
+      "author_url": "https://academic.oup.com/bioinformatics/pages/author-guidelines",
+      "template_url": "https://www.overleaf.com/latex/templates/oup-general-template/ybpypwncdxyb",
+      "aliases": [
+        "OUP Bioinformatics",
+        "ISCB Bioinformatics"
+      ],
+      "note": "The journal links the shared OUP template and specifies two 86 mm columns for TeX manuscripts. This is not a separate ISMB/ECCB proceedings template.",
+      "local_path": "papers/oup-general-template"
+    },
+    {
+      "id": "bmc-bioinformatics",
+      "title": "BMC Bioinformatics",
+      "sector": "Bioinformatics and genomics",
+      "publisher": "BMC (Springer Nature)",
+      "scope": "Shared Springer Nature template expressly recommended by this journal",
+      "status": "official-template",
+      "author_url": "https://link.springer.com/journal/12859/submission-guidelines",
+      "template_url": "https://www.springernature.com/gp/authors/campaigns/latex-author-support",
+      "aliases": [
+        "BMC Bioinformatics",
+        "BioMed Central Bioinformatics"
+      ],
+      "note": "The submission guidelines specify editable source files and compilation with pdfLaTeX. Use the shared Springer Nature package, not an obsolete BioMed Central template."
+    },
+    {
+      "id": "gsa-g3",
+      "title": "G3: Genes|Genomes|Genetics",
+      "sector": "Bioinformatics and genomics",
+      "publisher": "Genetics Society of America and Oxford University Press",
+      "scope": "Journal-specific G3 submission style (gsag3jnl)",
+      "status": "official-template",
+      "author_url": "https://academic.oup.com/g3journal/pages/author-guidelines",
+      "template_url": "https://www.overleaf.com/latex/templates/template-for-preparing-your-submission-to-g3-genes-genomes-genetics-using-overleaf/vffkrpmjrcgf",
+      "aliases": [
+        "G3",
+        "G3 Genes Genomes Genetics",
+        "gsag3jnl"
+      ],
+      "note": "The journal links its own GSA/Overleaf template and the generic OUP option. This class is distinct from GENETICS. Redistribution terms were not independently established."
+    },
+    {
+      "id": "gsa-genetics",
+      "title": "GENETICS",
+      "sector": "Bioinformatics and genomics",
+      "publisher": "Genetics Society of America and Oxford University Press",
+      "scope": "Journal-specific GENETICS submission style (gsajnl)",
+      "status": "official-template",
+      "author_url": "https://academic.oup.com/genetics/pages/author-guidelines",
+      "template_url": "https://www.overleaf.com/latex/templates/template-for-preparing-your-submission-to-genetics-using-overleaf/stmpddtqcxtx",
+      "aliases": [
+        "GSA GENETICS",
+        "gsajnl"
+      ],
+      "note": "The journal links its own template created by GSA and Overleaf, as well as the OUP general template. Use the journal-specific one if choosing between the two; redistribution terms were not independently established."
+    },
+    {
+      "id": "oup-nar-genomics-bioinformatics",
+      "title": "NAR Genomics and Bioinformatics",
+      "sector": "Bioinformatics and genomics",
+      "publisher": "Oxford University Press",
+      "scope": "Journal-endorsed OUP general template; Modern Large variant",
+      "status": "official-template",
+      "author_url": "https://academic.oup.com/nargab/pages/author-guidelines",
+      "template_url": "https://www.overleaf.com/latex/templates/oup-general-template/ybpypwncdxyb",
+      "aliases": [
+        "NAR Genomics and Bioinformatics",
+        "NAR Genomics & Bioinformatics",
+        "NARGAB"
+      ],
+      "note": "Use the shared OUP class with the journal’s Modern Large design. Scope is the journal NAR Genomics and Bioinformatics, not automatically Nucleic Acids Research.",
+      "local_path": "papers/oup-general-template"
+    },
+    {
+      "id": "informs-management-science",
+      "title": "Management Science and INFORMS journals",
+      "sector": "Business and operations research",
+      "publisher": "INFORMS",
+      "scope": "Management science, operations research, marketing, analytics and information systems.",
+      "status": "official-template",
+      "author_url": "https://pubsonline.informs.org/page/mnsc/submission-guidelines",
+      "template_url": "https://pubsonline.informs.org/authorportal/latex-style-files",
+      "aliases": [
+        "Management Science",
+        "INFORMS",
+        "Operations Research",
+        "Marketing Science",
+        "Information Systems Research"
+      ],
+      "note": "The publisher lists separate downloads by journal; the ZIP contains the template, style, bibliography style and documentation. Do not use an unrelated INFORMS journal's preset."
+    },
+    {
+      "id": "acs-latex",
+      "title": "ACS Publications · LaTeX",
+      "sector": "Chemistry and materials",
+      "publisher": "American Chemical Society",
+      "scope": "ACS journals that accept TeX/LaTeX; journal-specific rules still apply.",
+      "status": "official-template",
+      "author_url": "https://pubs.acs.org/page/4authors/submission/howtosubmit.html",
+      "template_url": "https://pubsapp.acs.org/paragonplus/submission/general/tex.html",
+      "aliases": [
+        "ACS",
+        "ACS Publications",
+        "JACS",
+        "Journal of the American Chemical Society",
+        "ACS Nano",
+        "Nano Letters",
+        "Environmental Science & Technology",
+        "Chemistry of Materials"
+      ],
+      "note": "Use the publisher-linked sample and check the intended journal’s rules. ACS indicates that typeset journal appearance is not required for LaTeX submissions.",
+      "local_path": "acs-publications.zip"
+    },
+    {
+      "id": "iucr-articles",
+      "title": "IUCr journals · iucrjournals",
+      "sector": "Chemistry and materials",
+      "publisher": "International Union of Crystallography",
+      "scope": "IUCr journals using the common template; verified through Acta Crystallographica Section A author services.",
+      "status": "official-template",
+      "author_url": "https://journals.iucr.org/a/services/authorservices.html",
+      "template_url": "https://journals.iucr.org/a/services/latexstyle.html",
+      "aliases": [
+        "IUCr",
+        "Acta Crystallographica",
+        "Acta Cryst",
+        "Acta Crystallographica Section A"
+      ],
+      "note": "Use the publisher’s template.tex and iucrjournals.cls; verify the target section’s crystallographic data and CIF requirements. Do not substitute older iucr.cls examples."
+    },
+    {
+      "id": "rsc-latex",
+      "title": "Royal Society of Chemistry · journal article",
+      "sector": "Chemistry and materials",
+      "publisher": "Royal Society of Chemistry",
+      "scope": "RSC journal articles; publisher offers its shared article template and some journal-specific links.",
+      "status": "official-template",
+      "author_url": "https://www.rsc.org/publishing/publish-with-us/publish-a-journal-article/article-templates",
+      "template_url": "https://www.overleaf.com/gallery/tagged/rsc",
+      "aliases": [
+        "RSC",
+        "Chemical Science",
+        "Chemical Communications",
+        "ChemComm",
+        "Dalton Transactions",
+        "RSC Advances",
+        "Physical Chemistry Chemical Physics",
+        "PCCP",
+        "Analyst",
+        "Green Chemistry"
+      ],
+      "note": "Check journal and article-type requirements; prepare both native source and a PDF when using LaTeX."
+    },
+    {
+      "id": "bmc-public-health",
+      "title": "BMC Public Health",
+      "sector": "Clinical medicine and public health",
+      "publisher": "BMC (Springer Nature)",
+      "scope": "Shared Springer Nature template expressly recommended by this journal",
+      "status": "official-template",
+      "author_url": "https://link.springer.com/journal/12889/submission-guidelines",
+      "template_url": "https://www.springernature.com/gp/authors/campaigns/latex-author-support",
+      "aliases": [
+        "BMC Public Health",
+        "BioMed Central Public Health"
+      ],
+      "note": "The journal accepts TeX/LaTeX and expressly recommends the shared Springer Nature template. Follow the journal-specific article-type format and source-file instructions."
+    },
+    {
+      "id": "jama",
+      "title": "JAMA",
+      "sector": "Clinical medicine and public health",
+      "publisher": "American Medical Association",
+      "scope": "JAMA flagship; official author instructions only",
+      "status": "author-guidance",
+      "author_url": "https://jamanetwork.com/journals/jama/pages/instructions-for-authors/",
+      "template_url": null,
+      "aliases": [
+        "Journal of the American Medical Association",
+        "JAMA Network"
+      ],
+      "note": "The flagship requests a Word manuscript for submission and review and says not to submit a PDF. Check the sister journal’s own instructions rather than generalising."
+    },
+    {
+      "id": "jmir",
+      "title": "Journal of Medical Internet Research",
+      "sector": "Clinical medicine and public health",
+      "publisher": "JMIR Publications",
+      "scope": "Submission policy and publisher Word template; no LaTeX intake",
+      "status": "author-guidance",
+      "author_url": "https://support.jmir.org/hc/en-us/articles/115001336387-Is-there-a-Latex-template-available-for-submitting-articles-to-JMIR",
+      "template_url": null,
+      "aliases": [
+        "JMIR",
+        "JMIR Publications",
+        "Digital health"
+      ],
+      "note": "The publisher explicitly says it provides no LaTeX template and accepts Word documents rather than TeX source for submission."
+    },
+    {
+      "id": "plos-medicine",
+      "title": "PLOS Medicine",
+      "sector": "Clinical medicine and public health",
+      "publisher": "PLOS",
+      "scope": "Journal manuscript; shared PLOS LaTeX package",
+      "status": "official-template",
+      "author_url": "https://journals.plos.org/plosmedicine/s/latex",
+      "template_url": "https://journals.plos.org/plosmedicine/s/file?id=1457%2FPLOS_latex_template.zip",
+      "aliases": [
+        "PLoS Medicine"
+      ],
+      "note": "The journal supplies the PLOS package under its LaTeX guidance. Start with the initial/revision instructions there, rather than assuming that an older Overleaf copy is identical."
+    },
+    {
+      "id": "the-bmj",
+      "title": "The BMJ",
+      "sector": "Clinical medicine and public health",
+      "publisher": "BMJ",
+      "scope": "Flagship clinical journal; official author instructions only",
+      "status": "author-guidance",
+      "author_url": "https://www.bmj.com/about-bmj/resources-authors/article-submission",
+      "template_url": null,
+      "aliases": [
+        "British Medical Journal",
+        "BMJ"
+      ],
+      "note": "The flagship says Word is preferred and accepts common word-processing formats; the wider BMJ Author Hub asks for Word and advises consulting individual journals. No official LaTeX template identified."
+    },
+    {
+      "id": "the-lancet",
+      "title": "The Lancet",
+      "sector": "Clinical medicine and public health",
+      "publisher": "Elsevier",
+      "scope": "Flagship journal’s Information for Authors; guidance only",
+      "status": "author-guidance",
+      "author_url": "https://els-jbs-prod-cdn.jbs.elsevierhealth.com/pb/assets/raw/Lancet/authors/tl-info-for-authors.pdf",
+      "template_url": null,
+      "aliases": [
+        "Lancet",
+        "Lancet clinical journal"
+      ],
+      "note": "Use the journal’s own instructions and article-type requirements. No Lancet-specific LaTeX class was verified; the generic Elsevier class is not a substitute for these instructions."
+    },
+    {
+      "id": "nejm",
+      "title": "The New England Journal of Medicine",
+      "sector": "Clinical medicine and public health",
+      "publisher": "Massachusetts Medical Society",
+      "scope": "NEJM main research manuscript; official author instructions only",
+      "status": "author-guidance",
+      "author_url": "https://www.nejm.org/page/author-center/manuscript-submission",
+      "template_url": null,
+      "aliases": [
+        "NEJM",
+        "New England Journal of Medicine"
+      ],
+      "note": "The journal prefers one double-spaced Word document and also accepts plain text or RTF; the appendix has separate editable-plus-PDF requirements. No official LaTeX template identified."
+    },
+    {
+      "id": "acm-journals",
+      "title": "ACM journals · acmart",
+      "sector": "Computing and software",
+      "publisher": "Association for Computing Machinery",
+      "scope": "ACM journal formats; common acmart class, journal- and stage-specific options.",
+      "status": "official-template",
+      "author_url": "https://www.acm.org/publications/authors/submissions",
+      "template_url": "https://www.overleaf.com/latex/templates/acm-journals-primary-article-template/cpkjqttwbshg",
+      "aliases": [
+        "ACM",
+        "ACM Transactions on Graphics",
+        "TOG",
+        "ACM Transactions on Computer-Human Interaction",
+        "TOCHI",
+        "ACM Computing Surveys",
+        "CSUR",
+        "acmart"
+      ],
+      "note": "Use the journal’s review format and its named production option (e.g. acmsmall or acmtog). Do not assume that sigconf is a journal option.",
+      "local_path": "papers/acmart"
+    },
+    {
+      "id": "jmlr-journal",
+      "title": "Journal of Machine Learning Research · JMLR style",
+      "sector": "Computing and software",
+      "publisher": "JMLR",
+      "scope": "Journal of Machine Learning Research only; not PMLR proceedings.",
+      "status": "official-template",
+      "author_url": "https://www.jmlr.org/author-info.html",
+      "template_url": "https://www.jmlr.org/format/format.html",
+      "aliases": [
+        "JMLR",
+        "Journal of Machine Learning Research",
+        "jmlr2e"
+      ],
+      "note": "Use the official style file and annotated sample. Final preparation calls for compilation with latexmk via pdflatex. The repository’s PMLR conference sample is not this journal."
+    },
+    {
+      "id": "joss",
+      "title": "Journal of Open Source Software",
+      "sector": "Computing and software",
+      "publisher": "Open Journals",
+      "scope": "JOSS software papers.",
+      "status": "author-guidance",
+      "author_url": "https://joss.readthedocs.io/en/latest/paper.html",
+      "template_url": null,
+      "aliases": [
+        "JOSS",
+        "Open Journals JOSS"
+      ],
+      "note": "The submitted paper must be Markdown with YAML metadata, not a LaTeX manuscript. Pandoc generates the PDF; do not substitute a similar-looking TeX template."
+    },
+    {
+      "id": "agu-journals",
+      "title": "AGU journals",
+      "sector": "Earth and environmental sciences",
+      "publisher": "American Geophysical Union / Wiley",
+      "scope": "Earth and space science journals including GRL and JGR titles.",
+      "status": "official-template",
+      "author_url": "https://www.agu.org/publications/authors/journals/submission-checklists",
+      "template_url": "https://github.com/AGU-Publications/agujournal2025-latex-template",
+      "aliases": [
+        "AGU",
+        "GRL",
+        "JGR",
+        "Geophysical Research Letters",
+        "Journal of Geophysical Research",
+        "Earth's Future",
+        "agujournal2025"
+      ],
+      "note": "The submission checklist supplies official LaTeX files and links the newer agujournal2025 class intended to approximate typeset page length. Check the chosen journal for a required plain-language summary."
+    },
+    {
+      "id": "ams-meteorology",
+      "title": "American Meteorological Society journals",
+      "sector": "Earth and environmental sciences",
+      "publisher": "American Meteorological Society",
+      "scope": "Weather, climate, atmosphere, hydroclimate and meteorology.",
+      "status": "official-template",
+      "author_url": "https://www.ametsoc.org/Ams/publications/author-information/latex-author-info/preparing-a-latex-manuscript-for-submission/",
+      "template_url": "https://www.ametsoc.org/AMS/publications/author-information/latex-author-info/",
+      "aliases": [
+        "AMS meteorology",
+        "JCLI",
+        "Journal of Climate",
+        "Monthly Weather Review",
+        "ametsoc"
+      ],
+      "note": "Author guidance specifies v6.2 for new submissions since September 2026. Use pdfLaTeX; line numbering is built into the class and PSTricks and psfrag are unsupported."
+    },
+    {
+      "id": "copernicus-journals",
+      "title": "Copernicus Publications / EGU journals",
+      "sector": "Earth and environmental sciences",
+      "publisher": "Copernicus Publications",
+      "scope": "Atmospheric chemistry, climate, hydrology, geoscience and biogeoscience.",
+      "status": "official-template",
+      "author_url": "https://publications.copernicus.org/for_authors/manuscript_preparation.html",
+      "template_url": "https://publications.copernicus.org/Copernicus_LaTeX_Package.zip",
+      "aliases": [
+        "Copernicus",
+        "EGU",
+        "ACP",
+        "Atmospheric Chemistry and Physics",
+        "Biogeosciences",
+        "HESS"
+      ],
+      "note": "The publisher's manuscript-preparation page provides the official LaTeX ZIP. Use template.tex and the target journal's one-column review settings; do not add unsupported packages because the paper is converted to XML."
+    },
+    {
+      "id": "aea-aer",
+      "title": "American Economic Review and AEA journals",
+      "sector": "Economics",
+      "publisher": "American Economic Association",
+      "scope": "Economics and economic policy; select the exact AER or AEJ variant.",
+      "status": "official-template",
+      "author_url": "https://www.aeaweb.org/journals/aer/accepted-article-guidelines",
+      "template_url": "https://www.aeaweb.org/journals/templates",
+      "aliases": [
+        "AER",
+        "AEA",
+        "AEJ",
+        "AER: Insights",
+        "AEA Papers and Proceedings"
+      ],
+      "note": "The AEA provides official LaTeX and Word options; its template page says to use review mode and include auxiliary and bibliography files where applicable. Check the target journal's own instructions."
+    },
+    {
+      "id": "econometrica",
+      "title": "Econometrica",
+      "sector": "Economics",
+      "publisher": "The Econometric Society / Wiley",
+      "scope": "Theoretical and empirical economics, and econometrics.",
+      "status": "official-template",
+      "author_url": "https://www.e-publications.org/ecta/support/",
+      "template_url": "https://github.com/vtex-soft/texsupport.econometricsociety-ecta",
+      "aliases": [
+        "ECTA",
+        "econsocart",
+        "Econometric Society"
+      ],
+      "note": "The Society's LaTeX support page points to VTeX’s official author package. Begin with ecta_template.tex and the journal-specific econsocart files."
+    },
+    {
+      "id": "jpe",
+      "title": "Journal of Political Economy",
+      "sector": "Economics",
+      "publisher": "University of Chicago Press",
+      "scope": "General-interest economics, theory and empirical research.",
+      "status": "author-guidance",
+      "author_url": "https://www.journals.uchicago.edu/journals/jpe/instruct",
+      "template_url": null,
+      "aliases": [
+        "JPE",
+        "Journal of Political Economy"
+      ],
+      "note": "The instructions prefer a PDF and also accept LaTeX through Editorial Manager. A publisher LaTeX upload guide is not a journal template."
+    },
+    {
+      "id": "quantitative-economics",
+      "title": "Quantitative Economics",
+      "sector": "Economics",
+      "publisher": "The Econometric Society / Wiley",
+      "scope": "Quantitative empirical, computational and applied economic research.",
+      "status": "official-template",
+      "author_url": "https://e-publications.org/es/support/",
+      "template_url": "https://github.com/vtex-soft/texsupport.econometricsociety-qe",
+      "aliases": [
+        "QE",
+        "Quantitative Economics",
+        "econsocart"
+      ],
+      "note": "Use the QE package listed by the Society, not the Econometrica bundle even though the class filenames overlap."
+    },
+    {
+      "id": "qje",
+      "title": "The Quarterly Journal of Economics",
+      "sector": "Economics",
+      "publisher": "Oxford University Press",
+      "scope": "General-interest economics.",
+      "status": "author-guidance",
+      "author_url": "https://academic.oup.com/qje/pages/Instructions_To_Authors",
+      "template_url": null,
+      "aliases": [
+        "QJE",
+        "Quarterly Journal of Economics"
+      ],
+      "note": "Initial submissions may use TeX but are submitted as a numbered, double-spaced PDF. Native source is requested on acceptance. No QJE-specific official LaTeX package was verified."
+    },
+    {
+      "id": "restud",
+      "title": "The Review of Economic Studies",
+      "sector": "Economics",
+      "publisher": "Oxford University Press / Review of Economic Studies",
+      "scope": "General-interest theoretical and applied economics.",
+      "status": "author-guidance",
+      "author_url": "https://www.restud.com/restud/submissions/",
+      "template_url": null,
+      "aliases": [
+        "REStud",
+        "RESTUD",
+        "Review of Economic Studies"
+      ],
+      "note": "Follow the journal's submission and accepted-paper instructions. No current journal-specific publisher LaTeX package was verified."
+    },
+    {
+      "id": "asce-journals",
+      "title": "ASCE journals · ascelike-new",
+      "sector": "Engineering and applied science",
+      "publisher": "American Society of Civil Engineers",
+      "scope": "ASCE journal submissions, not ASCE conference proceedings.",
+      "status": "official-template",
+      "author_url": "https://ascelibrary.org/author-center/preparing-manuscript",
+      "template_url": "https://www.overleaf.com/latex/templates/template-for-preparing-your-submission-to-the-american-society-of-civil-engineers-asce/pbwcqsvndpty",
+      "aliases": [
+        "ASCE",
+        "Journal of Structural Engineering",
+        "Journal of Geotechnical and Geoenvironmental Engineering",
+        "Journal of Construction Engineering and Management",
+        "ascelike-new"
+      ],
+      "note": "Publisher-approved Overleaf template uses the Journal class option; check the target journal’s submission rules."
+    },
+    {
+      "id": "asme-journal",
+      "title": "ASME journal papers · asmejour",
+      "sector": "Engineering and applied science",
+      "publisher": "American Society of Mechanical Engineers",
+      "scope": "ASME journals; the society points to the maintainer’s journal class.",
+      "status": "official-template",
+      "author_url": "https://www.asme.org/publications-submissions/journals/information-for-authors",
+      "template_url": "https://iel.ucdavis.edu/code/ASME/",
+      "aliases": [
+        "ASME",
+        "Journal of Mechanical Design",
+        "Journal of Applied Mechanics",
+        "Journal of Heat and Mass Transfer",
+        "asmejour"
+      ],
+      "note": "The linked journal template is endorsed by ASME but maintained independently; it is not the ASME conference proceedings class."
+    },
+    {
+      "id": "cambridge-flow",
+      "title": "Flow research article LaTeX template",
+      "sector": "Engineering and applied science",
+      "publisher": "Cambridge University Press",
+      "scope": "Flow research articles",
+      "status": "official-template",
+      "author_url": "https://www.cambridge.org/core/journals/flow/information/author-instructions/preparing-your-materials",
+      "template_url": "https://www.cambridge.org/core/services/aop-file-manager/file/639af5b3102feb0011ba5424",
+      "aliases": [
+        "Flow",
+        "Cambridge Flow"
+      ],
+      "note": "Journal-provided research article template. Do not substitute the JFM class."
+    },
+    {
+      "id": "ieee-journal",
+      "title": "IEEE journals and transactions · Template Selector",
+      "sector": "Engineering and applied science",
+      "publisher": "IEEE",
+      "scope": "IEEE journals, transactions, and letters; templates vary by venue.",
+      "status": "official-template",
+      "author_url": "https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/authoring-tools-and-templates/tools-for-ieee-authors/ieee-article-templates/",
+      "template_url": "https://template-selector.ieee.org/",
+      "aliases": [
+        "IEEE",
+        "IEEE Transactions",
+        "IEEE Access",
+        "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "TPAMI",
+        "IEEE Transactions on Information Theory",
+        "IEEE Signal Processing Letters"
+      ],
+      "note": "Choose Journals and the exact title in the selector. The local starter is a generic IEEE example, not proof that every journal accepts it.",
+      "local_path": "ieee.zip"
+    },
+    {
+      "id": "cambridge-jfm",
+      "title": "Journal of Fluid Mechanics LaTeX template",
+      "sector": "Engineering and applied science",
+      "publisher": "Cambridge University Press",
+      "scope": "JFM research manuscripts",
+      "status": "official-template",
+      "author_url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/information/author-instructions/preparing-your-materials",
+      "template_url": "https://www.cambridge.org/core/services/aop-file-manager/file/6336d49bb048e80011023dc6",
+      "aliases": [
+        "JFM",
+        "Journal of Fluid Mechanics",
+        "jfm.cls"
+      ],
+      "note": "Download linked by the journal; follow the relevant article type including JFM Rapids requirements. Not the separate Flow template."
+    },
+    {
+      "id": "mla-style",
+      "title": "MLA Style Center: manuscript formatting",
+      "sector": "Humanities and law",
+      "publisher": "Modern Language Association",
+      "scope": "Humanities manuscript formatting reference; this is not a journal venue.",
+      "status": "author-guidance",
+      "author_url": "https://style.mla.org/mla-format/",
+      "template_url": null,
+      "aliases": [
+        "MLA",
+        "MLA 9",
+        "MLA Style",
+        "Works Cited"
+      ],
+      "note": "Use MLA's own guide and sample papers to check formatting and citations. MLA's reference template is not an official LaTeX document class."
+    },
+    {
+      "id": "cambridge-law-journal",
+      "title": "The Cambridge Law Journal",
+      "sector": "Humanities and law",
+      "publisher": "Cambridge University Press",
+      "scope": "Legal scholarship, articles and case notes.",
+      "status": "author-guidance",
+      "author_url": "https://www.cambridge.org/core/journals/cambridge-law-journal/information/author-instructions/preparing-your-materials",
+      "template_url": null,
+      "aliases": [
+        "CLJ",
+        "Cambridge Law Journal",
+        "legal scholarship"
+      ],
+      "note": "Use the journal's own article instructions, including its 80–100-word abstract and house style. No Cambridge Law Journal-specific LaTeX template was verified."
+    },
+    {
+      "id": "cell-press",
+      "title": "Cell Press",
+      "sector": "Life sciences and biomedicine",
+      "publisher": "Cell Press (Elsevier)",
+      "scope": "Optional publisher article templates; target-journal instructions govern",
+      "status": "author-guidance",
+      "author_url": "https://www.linkedin.com/pulse/thorough-lightning-fast-extremely-professional-how-author-feedback-ghq4e",
+      "template_url": null,
+      "aliases": [
+        "Cell",
+        "Cell Reports",
+        "Neuron"
+      ],
+      "note": "Cell Press publicly confirms offering optional LaTeX templates, but its template page blocked automated inspection. The linked evidence is publisher-authored; verify the current download and exact journal’s coverage before using any class.",
+      "publisher_template_page": "https://www.cell.com/article-templates"
+    },
+    {
+      "id": "elife",
+      "title": "eLife",
+      "sector": "Life sciences and biomedicine",
+      "publisher": "eLife Sciences Publications",
+      "scope": "Journal-authored manuscript style; optional",
+      "status": "official-template",
+      "author_url": "https://elifesciences.org/about/submit-your-research",
+      "template_url": "https://www.overleaf.com/latex/templates/elife-latex-template/csqxykvsnyxm",
+      "aliases": [
+        "eLife reviewed preprint",
+        "elife.cls"
+      ],
+      "note": "Official Overleaf template co-authored with eLife (elife.cls v1.11; CC BY 4.0 listing). It predates the current Reviewed Preprint workflow; use the current eLife submission guide, not the template’s legacy direct-submit claims."
+    },
+    {
+      "id": "frontiers",
+      "title": "Frontiers",
+      "sector": "Life sciences and biomedicine",
+      "publisher": "Frontiers",
+      "scope": "Publisher LaTeX templates; reference style depends on journal",
+      "status": "official-template",
+      "author_url": "https://www.frontiersin.org/guidelines/author-guidelines",
+      "template_url": "https://www.frontiersin.org/design/zip/Frontiers_LaTeX_Templates.zip",
+      "aliases": [
+        "Frontiers in Public Health",
+        "Frontiers in Medicine",
+        "Frontiers in Immunology",
+        "Frontiers in Neuroscience"
+      ],
+      "note": "The publisher's ZIP downloaded and passed archive validation; it includes Harvard/Vancouver manuscript classes and versions of the supplement template. Upload TeX, PDF and bibliography files as applicable. Package logos/class terms were not established; download from Frontiers."
+    },
+    {
+      "id": "mdpi",
+      "title": "MDPI article templates",
+      "sector": "Life sciences and biomedicine",
+      "publisher": "MDPI",
+      "scope": "Publisher class and ACS, APA and Chicago packages; choose the target journal’s style",
+      "status": "official-template",
+      "author_url": "https://www.mdpi.com/authors/latex",
+      "template_url": "https://www.overleaf.com/latex/templates/mdpi-article-template/fcpwsspfzsph",
+      "aliases": [
+        "Cells",
+        "Biology",
+        "Healthcare",
+        "IJERPH",
+        "International Journal of Environmental Research and Public Health"
+      ],
+      "note": "The publisher’s guidance links separate archive variants and the Overleaf project. Follow the journal’s instructions for the class option and citation style; submit editable source and figures as requested."
+    },
+    {
+      "id": "plos-one",
+      "title": "PLOS One",
+      "sector": "Life sciences and biomedicine",
+      "publisher": "PLOS",
+      "scope": "Journal manuscript; shared PLOS LaTeX package",
+      "status": "official-template",
+      "author_url": "https://journals.plos.org/plosone/s/latex",
+      "template_url": "https://journals.plos.org/plosone/s/file?id=1457%2FPLOS_latex_template.zip",
+      "aliases": [
+        "PLOS ONE",
+        "PLoS ONE"
+      ],
+      "note": "The publisher's ZIP downloaded and passed archive validation. It contains the manuscript sample, sample bibliography and plos2025.bst. Use its compiled PDF initially and submit editable source at revision; the full package is linked rather than redistributed."
+    },
+    {
+      "id": "royal-society-b",
+      "title": "Proceedings of the Royal Society B",
+      "sector": "Life sciences and biomedicine",
+      "publisher": "The Royal Society",
+      "scope": "Proceedings B biological sciences submissions.",
+      "status": "official-template",
+      "author_url": "https://royalsociety.org/journals/authors/author-guidelines/",
+      "template_url": "https://www.overleaf.com/latex/templates/proceedings-of-the-royal-society-b/phmvbghcjgpg",
+      "aliases": [
+        "Proceedings B",
+        "Proc Roy Soc B",
+        "PRSB"
+      ],
+      "note": "Use the Proceedings B adaptation in the publisher’s collection, not the generic format for its sister journals."
+    },
+    {
+      "id": "degruyter-anona",
+      "title": "Advances in Nonlinear Analysis LaTeX template",
+      "sector": "Mathematics",
+      "publisher": "De Gruyter Brill",
+      "scope": "Advances in Nonlinear Analysis; not a publisher-wide class mandate",
+      "status": "official-template",
+      "author_url": "https://www.degruyterbrill.com/journal/key/anona/html",
+      "template_url": "https://www.degruyterbrill.com/publication/journal_key/ANONA/downloadAsset/ANONA_LaTeX%20Template.zip",
+      "aliases": [
+        "ANONA",
+        "Adv Nonlinear Anal",
+        "Advances in Nonlinear Analysis",
+        "De Gruyter Brill"
+      ],
+      "note": "Target journal publishes its own download. Other De Gruyter Brill journals may use different files or article-type rules."
+    },
+    {
+      "id": "ams-journal-packages",
+      "title": "AMS journals · journal-specific author packages",
+      "sector": "Mathematics",
+      "publisher": "American Mathematical Society",
+      "scope": "AMS journals with publication-specific classes (e.g. JAMS and Bulletin).",
+      "status": "official-template",
+      "author_url": "https://tug.ctan.org/info/amscls-doc/Author_Handbook_Journals.pdf",
+      "template_url": "https://www.ams.org/authors/journalpackages",
+      "aliases": [
+        "AMS",
+        "Journal of the American Mathematical Society",
+        "JAMS",
+        "Bulletin of the American Mathematical Society",
+        "Proceedings of the American Mathematical Society",
+        "Transactions of the American Mathematical Society",
+        "amsart"
+      ],
+      "note": "Select your journal package. The local amsart demo is a design-compatible generic article, not the target-specific class.",
+      "local_path": "amsart.zip"
+    },
+    {
+      "id": "siam-journals",
+      "title": "SIAM journals · SIAM LaTeX macros",
+      "sector": "Mathematics",
+      "publisher": "Society for Industrial and Applied Mathematics",
+      "scope": "SIAM standard journal macros, with separate multimedia macros for applicable online journals.",
+      "status": "official-template",
+      "author_url": "https://epubs.siam.org/journal-authors",
+      "template_url": "https://epubs.siam.org/journal-authors",
+      "aliases": [
+        "SIAM",
+        "SINUM",
+        "SIAM Journal on Numerical Analysis",
+        "SIOPT",
+        "SIAM Journal on Optimization",
+        "SIAP",
+        "SIAM Journal on Applied Mathematics",
+        "SIAM Review",
+        "siamart"
+      ],
+      "note": "In SIAM Macros pick standard or multimedia as instructed; the author page includes example article and optional supplement files."
+    },
+    {
+      "id": "cambridge-journal-latex",
+      "title": "Cambridge Core LaTeX preparation guidance",
+      "sector": "Multidisciplinary",
+      "publisher": "Cambridge University Press",
+      "scope": "General publisher guidance; classes are journal-specific",
+      "status": "author-guidance",
+      "author_url": "https://www.cambridge.org/core/services/aop-file-manager/file/5d68e82813eb30f37948f285/Cambridge-Core-author-guide-Submitting-LaTex-files-updated.pdf",
+      "template_url": null,
+      "aliases": [
+        "Cambridge Core",
+        "Cambridge University Press",
+        "CUP journals"
+      ],
+      "note": "Find the target journal’s Instructions for Contributors. Do not use Large1, JFM or Flow automatically."
+    },
+    {
+      "id": "elsevier-cas",
+      "title": "Elsevier Complex Article Service (CAS)",
+      "sector": "Multidisciplinary",
+      "publisher": "Elsevier",
+      "scope": "Single-column and double-column CAS workflows where journal instructions specify them",
+      "status": "official-template",
+      "author_url": "https://www.elsevier.com/researcher/author/policies-and-guidelines/latex-instructions",
+      "template_url": "https://ctan.org/pkg/els-cas-templates",
+      "aliases": [
+        "cas-sc",
+        "cas-dc",
+        "Elsevier CAS"
+      ],
+      "note": "Use the format specified by the journal; CAS does not replace standard elsarticle for all titles.",
+      "local_path": "papers/els-cas-templates"
+    },
+    {
+      "id": "elsevier-elsarticle",
+      "title": "Elsevier journal articles (elsarticle)",
+      "sector": "Multidisciplinary",
+      "publisher": "Elsevier",
+      "scope": "Standard Elsevier article submission class",
+      "status": "official-template",
+      "author_url": "https://www.elsevier.com/publishing/publish-in-a-journal/manuscript-preparation",
+      "template_url": "https://ctan.org/pkg/elsarticle",
+      "aliases": [
+        "elsarticle",
+        "Elsevier journal article"
+      ],
+      "note": "Use the target journal to choose numerical or author–year citations; CAS is a separate single/double-column template family.",
+      "local_path": "elsarticle-academic-journal.zip"
+    },
+    {
+      "id": "emerald-journals",
+      "title": "Emerald journal manuscript guidance",
+      "sector": "Multidisciplinary",
+      "publisher": "Emerald Publishing",
+      "scope": "General guidance for Emerald journal submissions",
+      "status": "author-guidance",
+      "author_url": "https://emeraldpublishinggroup.freshdesk.com/support/solutions/articles/36000215573-can-i-prepare-my-manuscript-in-latex-",
+      "template_url": null,
+      "aliases": [
+        "Emerald",
+        "Emerald Publishing",
+        "Emerald journals"
+      ],
+      "note": "Publisher states it does not supply a general LaTeX article template. Follow target journal upload and reference requirements rather than inventing an Emerald class."
+    },
+    {
+      "id": "national-science-review",
+      "title": "National Science Review",
+      "sector": "Multidisciplinary",
+      "publisher": "Oxford University Press / Chinese Academy of Sciences",
+      "scope": "National Science Review submissions using LaTeX.",
+      "status": "official-template",
+      "author_url": "https://academic.oup.com/nsr/pages/Manuscript_Instructions",
+      "template_url": "https://static.primary.prod.gcms.the-infra.com/static/site/nsr/document/NSR_Author.zip?node=085b5d5f31238dd3a59a",
+      "aliases": [
+        "NSR",
+        "国家科学评论"
+      ],
+      "note": "The author page expressly recommends its own TeX download. If the static URL moves, obtain the current ZIP via Manuscript Instructions."
+    },
+    {
+      "id": "nature",
+      "title": "Nature",
+      "sector": "Multidisciplinary",
+      "publisher": "Springer Nature",
+      "scope": "Flagship Nature primary research; not a proxy for the whole Nature Portfolio.",
+      "status": "author-guidance",
+      "author_url": "https://www.nature.com/nature/for-authors/initial-submission",
+      "template_url": null,
+      "aliases": [
+        "Nature journal",
+        "Nature flagship"
+      ],
+      "note": "Submit a compiled PDF at initial submission if writing in LaTeX; Nature accepts source at acceptance. Follow its final instructions rather than choosing a generic class by brand."
+    },
+    {
+      "id": "nature-communications",
+      "title": "Nature Communications author instructions",
+      "sector": "Multidisciplinary",
+      "publisher": "Springer Nature",
+      "scope": "Initial and revised research manuscripts for Nature Communications",
+      "status": "author-guidance",
+      "author_url": "https://www.nature.com/ncomms/submit/how-to-submit",
+      "template_url": null,
+      "aliases": [
+        "Nat Commun",
+        "Nature Communications"
+      ],
+      "note": "Use journal-specific submission instructions; final publication layout is applied during production. The Springer Nature package is an optional family starting point only if compatible with these instructions, not a Nature Communications layout."
+    },
+    {
+      "id": "oup-general-template",
+      "title": "Oxford University Press General Template",
+      "sector": "Multidisciplinary",
+      "publisher": "Oxford University Press",
+      "scope": "Journal titles listed by Oxford Academic as supported by the general template",
+      "status": "official-template",
+      "author_url": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript",
+      "template_url": "https://ctan.org/pkg/oup-authoring-template",
+      "aliases": [
+        "OUP",
+        "Oxford Academic",
+        "oup-authoring-template"
+      ],
+      "note": "Class version 1.5 (July 2026). Select traditional, contemporary or modern and the target title’s size only if specified. Where the journal provides no class, OUP advises article.cls and that journal’s referencing system.",
+      "local_path": "papers/oup-general-template"
+    },
+    {
+      "id": "pnas",
+      "title": "PNAS",
+      "sector": "Multidisciplinary",
+      "publisher": "National Academy of Sciences",
+      "scope": "PNAS research report; the author centre also links distinct brief-report, invited, mathematics and SI templates.",
+      "status": "official-template",
+      "author_url": "https://www.pnas.org/author-center/submitting-your-manuscript",
+      "template_url": "https://www.overleaf.com/latex/templates/template-for-preparing-your-research-report-submission-to-pnas-using-overleaf-2025/whbdryzwztnd",
+      "aliases": [
+        "Proceedings of the National Academy of Sciences",
+        "PNAS Research Report"
+      ],
+      "note": "Initial submissions are format-neutral. At revision, check the publication-ready source rules; use the exact article-type template, not the PNAS Nexus template.",
+      "related_templates": [
+        {
+          "scope": "Single-column mathematics",
+          "url": "https://www.overleaf.com/latex/templates/pnas-latex-template-for-preparing-single-column-mathematics-articles-on-overleaf-2023/drfxwmkrtdhr"
+        },
+        {
+          "scope": "Invited submissions",
+          "url": "https://www.overleaf.com/latex/templates/pnas-latex-template-for-preparing-invited-submissions-on-overleaf-2025/pdtvjfpyzjtp"
+        },
+        {
+          "scope": "Supporting information only",
+          "url": "https://www.overleaf.com/latex/templates/pnas-template-for-supplementary-information/wqfsfqwyjtsd"
+        }
+      ]
+    },
+    {
+      "id": "pnas-nexus",
+      "title": "PNAS Nexus",
+      "sector": "Multidisciplinary",
+      "publisher": "National Academy of Sciences / Oxford University Press",
+      "scope": "PNAS Nexus articles only.",
+      "status": "official-template",
+      "author_url": "https://academic.oup.com/pnasnexus/pages/general-instructions",
+      "template_url": "https://www.overleaf.com/latex/templates/pnas-nexus/wfqcdvjdrqmz",
+      "aliases": [
+        "NAS PNAS Nexus"
+      ],
+      "note": "The journal prefers its own LaTeX template; provide editable source, support files and a PDF. This is not the flagship PNAS template."
+    },
+    {
+      "id": "royal-society-open-science",
+      "title": "Royal Society Open Science",
+      "sector": "Multidisciplinary",
+      "publisher": "The Royal Society",
+      "scope": "Royal Society Open Science submissions.",
+      "status": "official-template",
+      "author_url": "https://royalsociety.org/journals/authors/author-guidelines/",
+      "template_url": "https://www.overleaf.com/latex/templates/royal-society-open-science-template/mxtbwxgrjmtj",
+      "aliases": [
+        "RSOS"
+      ],
+      "note": "Distinct from the Proceedings A and B templates. Recheck journal and article-type instructions."
+    },
+    {
+      "id": "sage-journals",
+      "title": "Sage Journals LaTeX bundle",
+      "sector": "Multidisciplinary",
+      "publisher": "Sage",
+      "scope": "Sage journals that explicitly accept LaTeX submissions",
+      "status": "official-template",
+      "author_url": "https://www.sagepub.com/journals/information-for-authors/preparing-your-manuscript",
+      "template_url": "https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/sage-latex-template.zip",
+      "aliases": [
+        "SAGE Journals",
+        "sagej",
+        "Sage Publications"
+      ],
+      "note": "Use the sagej class and only the reference style specified by the target journal. Journal-level instructions override the general bundle."
+    },
+    {
+      "id": "science-family",
+      "title": "Science family (AAAS)",
+      "sector": "Multidisciplinary",
+      "publisher": "AAAS",
+      "scope": "Science and Science-family journals where their instructions point to the AAAS template.",
+      "status": "official-template",
+      "author_url": "https://www.science.org/content/page/preparing-manuscripts-using-latex",
+      "template_url": "https://www.overleaf.com/latex/templates/latex-template-for-science-family-journals/kjytmmfyxthd",
+      "aliases": [
+        "Science",
+        "Science Advances",
+        "Science Robotics",
+        "Science Immunology",
+        "Science Translational Medicine",
+        "Science Signaling",
+        "AAAS"
+      ],
+      "note": "The hosted template is credited to AAAS and points to AAAS’s own downloads; the publisher page showed a cookie gate on automated open. Confirm the target title’s file format and supplementary-material rules."
+    },
+    {
+      "id": "scientific-reports",
+      "title": "Scientific Reports",
+      "sector": "Multidisciplinary",
+      "publisher": "Springer Nature",
+      "scope": "Scientific Reports articles and registered reports; check article-type preparation requirements.",
+      "status": "official-template",
+      "author_url": "https://www.nature.com/srep/author-instructions/submission-guidelines",
+      "template_url": "https://www.springernature.com/gp/authors/campaigns/latex-author-support",
+      "aliases": [
+        "Sci Rep",
+        "Scientific Reports Nature"
+      ],
+      "note": "The journal explicitly encourages the Springer Nature journal article template for LaTeX. This is a shared authoring template, not the published layout."
+    },
+    {
+      "id": "springer-nature-sn-jnl",
+      "title": "Springer Nature journal article template",
+      "sector": "Multidisciplinary",
+      "publisher": "Springer Nature",
+      "scope": "Springer, Nature Portfolio and BMC journal article submissions; subject to individual journal instructions",
+      "status": "official-template",
+      "author_url": "https://www.springernature.com/gp/authors/campaigns/latex-author-support",
+      "template_url": "https://www.overleaf.com/latex/templates/springer-nature-latex-template/myxmhdsbzkyd",
+      "aliases": [
+        "sn-jnl",
+        "Springer Nature journals",
+        "BMC journals",
+        "BioMed Central",
+        "UAIS"
+      ],
+      "note": "December 2024 authoring package, not a reproduction of final published layouts. Do not use it as a substitute for the flagship Nature or other journal-specific guidelines. The class header restricts standalone redistribution; use the official ZIP or linked Overleaf project."
+    },
+    {
+      "id": "taylor-francis-interact",
+      "title": "Taylor & Francis Interact",
+      "sector": "Multidisciplinary",
+      "publisher": "Taylor & Francis",
+      "scope": "Selected journals whose author instructions specify Interact",
+      "status": "official-template",
+      "author_url": "https://authorservices.taylorandfrancis.com/publishing-your-research/writing-your-paper/formatting-and-templates/",
+      "template_url": "https://www.overleaf.com/latex/templates/taylor-and-francis-latex-template-for-authors-interact-layout-plus-nlm-reference-style/bngwgqnxcxrp",
+      "aliases": [
+        "Interact",
+        "interact.cls",
+        "Taylor and Francis",
+        "T&F"
+      ],
+      "note": "Linked example uses NLM; select the variant (NLM, APA, Chicago or another) requested on the exact journal page. Do not assume Interact or a particular style is required for format-free submissions."
+    },
+    {
+      "id": "wiley-njd",
+      "title": "Wiley New Journal Design",
+      "sector": "Multidisciplinary",
+      "publisher": "Wiley",
+      "scope": "Journal manuscripts for titles using Wiley New Journal Design (NJD)",
+      "status": "official-template",
+      "author_url": "https://authorservices-ppd.wiley.com/author-resources/Journal-Authors/Prepare/new-journal-design.html",
+      "template_url": "https://authorservices-ppd.wiley.com/author-resources/Journal-Authors/Prepare/new-journal-design.html",
+      "aliases": [
+        "Wiley NJD",
+        "WileyNJDv5",
+        "New Journal Design"
+      ],
+      "note": "Publisher page provides the WileyNJDv5 ZIP and supported journal/style list. For non-NJD titles, follow their own instructions. Some titles require PDF for initial review and TeX only later. Download from the publisher; not bundled here."
+    },
+    {
+      "id": "aas-aastex",
+      "title": "AAS Journals · AASTeX",
+      "sector": "Physics, astronomy and optics",
+      "publisher": "American Astronomical Society",
+      "scope": "ApJ, ApJL, ApJS, AJ, PSJ and RNAAS.",
+      "status": "official-template",
+      "author_url": "https://journals.aas.org/aastexguide/",
+      "template_url": "https://journals.aas.org/aastex-package-for-manuscript-preparation/",
+      "aliases": [
+        "AAS",
+        "AASTeX",
+        "Astrophysical Journal",
+        "ApJ",
+        "Astrophysical Journal Letters",
+        "ApJL",
+        "Astrophysical Journal Supplement Series",
+        "ApJS",
+        "Astronomical Journal",
+        "AJ",
+        "Planetary Science Journal",
+        "PSJ",
+        "Research Notes of the AAS",
+        "RNAAS"
+      ],
+      "note": "Start from the current AASTeX sample and the review mode selected by your journal; this is not the A&A class.",
+      "local_path": "papers/aastex"
+    },
+    {
+      "id": "aip-revtex",
+      "title": "AIP Publishing journals · REVTeX 4.2",
+      "sector": "Physics, astronomy and optics",
+      "publisher": "AIP Publishing",
+      "scope": "AIP journals that specify the REVTeX aip substyle.",
+      "status": "official-template",
+      "author_url": "https://journals.aps.org/revtex/revtex-faq",
+      "template_url": "https://journals.aps.org/revtex",
+      "aliases": [
+        "AIP",
+        "Applied Physics Letters",
+        "APL",
+        "Journal of Applied Physics",
+        "JAP",
+        "Journal of Chemical Physics",
+        "JCP",
+        "Physics of Fluids",
+        "Review of Scientific Instruments"
+      ],
+      "note": "The APS-maintained distribution provides a separate aiptemplate.tex; use the individual journal’s options.",
+      "local_path": "papers/revtex"
+    },
+    {
+      "id": "aps-revtex",
+      "title": "APS journals · REVTeX 4.2",
+      "sector": "Physics, astronomy and optics",
+      "publisher": "American Physical Society",
+      "scope": "APS journals, including the Physical Review family and Reviews of Modern Physics.",
+      "status": "official-template",
+      "author_url": "https://journals.aps.org/revtex/revtex-faq",
+      "template_url": "https://journals.aps.org/revtex",
+      "aliases": [
+        "APS",
+        "Physical Review Letters",
+        "PRL",
+        "Physical Review A",
+        "Physical Review B",
+        "Physical Review C",
+        "Physical Review D",
+        "Physical Review E",
+        "Physical Review X",
+        "PRX",
+        "PRX Quantum",
+        "Reviews of Modern Physics",
+        "Physical Review Research"
+      ],
+      "note": "Start from apstemplate.tex with the target journal option, not the AIP sample.",
+      "local_path": "papers/revtex"
+    },
+    {
+      "id": "aanda-aa",
+      "title": "Astronomy & Astrophysics · A&A macro package",
+      "sector": "Physics, astronomy and optics",
+      "publisher": "EDP Sciences",
+      "scope": "The journal Astronomy & Astrophysics only.",
+      "status": "official-template",
+      "author_url": "https://www.aanda.org/doc_journal/instructions/aadoc.pdf",
+      "template_url": "https://www.aanda.org/for-authors/latex-issues/technical-background-information",
+      "aliases": [
+        "A&A",
+        "Astronomy and Astrophysics",
+        "Astronomy & Astrophysics",
+        "aa.cls"
+      ],
+      "note": "The publisher author guide identifies the macro download page; check that page for the current class before submission."
+    },
+    {
+      "id": "chinese-physics-b",
+      "title": "Chinese Physics B",
+      "sector": "Physics, astronomy and optics",
+      "publisher": "Chinese Physical Society / IOP Publishing",
+      "scope": "Chinese Physics B manuscript template only.",
+      "status": "official-template",
+      "author_url": "https://editorial.iphy.ac.cn/journalx_cpb/basicinfo/viewHtmlFile.action?id=23",
+      "template_url": "https://cpb.iphy.ac.cn/fileCPB/common/img/2022851525469.zip",
+      "aliases": [
+        "Chin Phys B",
+        "中国物理B",
+        "CPB"
+      ],
+      "note": "The journal provides a LaTeX ZIP but explicitly does not require its template. Treat the author centre as the stable route if the ZIP moves."
+    },
+    {
+      "id": "iop-iopjournal",
+      "title": "IOP Publishing · iopjournal",
+      "sector": "Physics, astronomy and optics",
+      "publisher": "IOP Publishing",
+      "scope": "IOP journals using common IOP LaTeX guidance, unless journal-level instructions differ.",
+      "status": "official-template",
+      "author_url": "https://publishingsupport.iopscience.iop.org/publishing-support/authors/authoring-for-journals/writing-journal-article/",
+      "template_url": "https://publishingsupport.iopscience.iop.org/questions/latex-template/",
+      "aliases": [
+        "IOP",
+        "IOPscience",
+        "Journal of Physics A",
+        "New Journal of Physics",
+        "Classical and Quantum Gravity",
+        "Plasma Physics and Controlled Fusion"
+      ],
+      "note": "Publisher supplies iopjournal.cls and accepts several TeX variants; check single- versus double-anonymous review."
+    },
+    {
+      "id": "optica-universal",
+      "title": "Optica Publishing Group · universal manuscript",
+      "sector": "Physics, astronomy and optics",
+      "publisher": "Optica Publishing Group",
+      "scope": "Optica journal articles using the universal submission template, subject to journal and article-type exceptions.",
+      "status": "official-template",
+      "author_url": "https://opg.optica.org/content/author/portal/item/style-optica-styleguide/",
+      "template_url": "https://opg.optica.org/content/author/portal/item/templates-default/",
+      "aliases": [
+        "Optica",
+        "Optics Express",
+        "Applied Optics",
+        "Optics Letters",
+        "Biomedical Optics Express",
+        "Optical Materials Express",
+        "Optica Quantum",
+        "Optica Continuum",
+        "Photonics Research",
+        "JOSA A",
+        "JOSA B"
+      ],
+      "note": "Letters and memoranda may need a title-specific length-check template. The universal manuscript is not a conference template."
+    },
+    {
+      "id": "royal-society-a",
+      "title": "Proceedings of the Royal Society A",
+      "sector": "Physics, astronomy and optics",
+      "publisher": "The Royal Society",
+      "scope": "Proceedings A physical sciences research and reviews.",
+      "status": "official-template",
+      "author_url": "https://royalsociety.org/journals/authors/author-guidelines/",
+      "template_url": "https://www.overleaf.com/latex/templates/proceedings-of-the-royal-society-a-latex-template/zskbvgrsmmcv",
+      "aliases": [
+        "Proceedings A",
+        "Proc Roy Soc A",
+        "PRSA"
+      ],
+      "note": "Royal Society publisher template, developed by Techset. At acceptance provide editable source rather than only a PDF."
+    },
+    {
+      "id": "quantum-journal",
+      "title": "Quantum · quantumarticle",
+      "sector": "Physics, astronomy and optics",
+      "publisher": "Quantum",
+      "scope": "The journal Quantum only.",
+      "status": "official-template",
+      "author_url": "https://quantum-journal.org/instructions/authors/",
+      "template_url": "https://quantum-journal.org/quantumarticle/",
+      "aliases": [
+        "Quantum",
+        "quantumarticle"
+      ],
+      "note": "Do not use for PRX Quantum, Quantum Science and Technology, or other journals with similar titles.",
+      "local_path": "papers/quantumarticle"
+    },
+    {
+      "id": "american-psychologist",
+      "title": "American Psychologist",
+      "sector": "Psychology and behaviour",
+      "publisher": "American Psychological Association",
+      "scope": "Psychology research, policy, practice and public interest.",
+      "status": "author-guidance",
+      "author_url": "https://www.apa.org/pubs/journals/amp/submit",
+      "template_url": null,
+      "aliases": [
+        "APA",
+        "APA Style",
+        "APA 7",
+        "American Psychologist"
+      ],
+      "note": "The APA guidelines accept a TeX ZIP with an accompanying PDF and require APA 7 style. The community-maintained apa7 class is not an official APA journal template."
+    },
+    {
+      "id": "aerj",
+      "title": "American Educational Research Journal",
+      "sector": "Social sciences and education",
+      "publisher": "American Educational Research Association / Sage",
+      "scope": "Empirical and theoretical research in education.",
+      "status": "author-guidance",
+      "author_url": "https://journals.sagepub.com/author-instructions/AER",
+      "template_url": null,
+      "aliases": [
+        "AERJ",
+        "American Educational Research Journal"
+      ],
+      "note": "The journal accepts LaTeX files with the corresponding PDF. Follow the journal's review and anonymisation requirements; that file support is not an official journal-specific TeX template."
+    },
+    {
+      "id": "political-analysis",
+      "title": "Political Analysis",
+      "sector": "Social sciences and education",
+      "publisher": "Cambridge University Press / Society for Political Methodology",
+      "scope": "Research methods for the study of politics.",
+      "status": "official-template",
+      "author_url": "https://www.cambridge.org/core/journals/political-analysis/information/author-instructions/preparing-your-materials",
+      "template_url": "https://www.overleaf.com/latex/templates/template-for-submission-to-political-analysis/csxqmspqzntv",
+      "aliases": [
+        "Political Analysis",
+        "political methodology",
+        "Cambridge medium"
+      ],
+      "note": "Cambridge links to an Overleaf template. Submitted manuscripts should be 12-point and double-spaced with page numbers but no author-added line numbers. Do not change the template's settings."
+    },
+    {
+      "id": "smr",
+      "title": "Sociological Methods & Research",
+      "sector": "Social sciences and education",
+      "publisher": "Sage",
+      "scope": "Qualitative, quantitative and survey methods for social science.",
+      "status": "official-template",
+      "author_url": "https://journals.sagepub.com/author-instructions/smr",
+      "template_url": "https://www.overleaf.com/read/xjmnqjcfvvck#7a4095",
+      "aliases": [
+        "SMR",
+        "Sociological Methods and Research"
+      ],
+      "note": "The publisher links directly to an SMR-specific LaTeX template and asks authors to upload the title page and main manuscript separately. Include bibliography files where used."
+    }
+  ]
+}

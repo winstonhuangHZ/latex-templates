@@ -1,11 +1,22 @@
 ---
 name: latex-template-selector
-description: Select and reuse an existing LaTeX template for a paper, book, thesis, presentation, poster, CV, or teaching document. Use when a task calls for a LaTeX template choice or matching an academic layout, not for ordinary LaTeX edits to an already chosen template.
+description: Select and reuse an existing LaTeX template for a named journal, paper, book, thesis, presentation, poster, CV, or teaching document. Use when a task calls for a LaTeX template choice or matching an academic layout, not for ordinary LaTeX edits to an already chosen template.
 ---
 
 # Select a LaTeX template
 
 Prefer an existing template to designing one from scratch. Use the brief to identify document type, required venue or institution, language, available engine, and visual preferences. A supplied template or current submission requirement outranks any library recommendation.
+
+## Named journal or publisher
+
+Check the [official journal index](references/journal-index.json) **before** the generic template index. Look up an exact title or alias:
+
+```sh
+python3 <skill-directory>/scripts/find_template.py --journal "PNAS Nexus"
+python3 <skill-directory>/scripts/find_template.py --journal --sector mathematics --official-only
+```
+
+Open the current `author_url` for the exact journal, article type and submission stage before editing. An `official-template` is supplied or explicitly endorsed by the publisher; that does not mean it is required, bundled, or build-tested. An `author-guidance` record does not recommend a LaTeX template and may specify a different format. `local_path`, if present, is a reusable starting copy, not necessarily the latest or the target journal's exact class. If the lookup has no result or returns more than one venue for a shared class alias, check the exact title’s author page; do not infer venue compliance from its publisher or from a similar title.
 
 ## Find candidates
 
