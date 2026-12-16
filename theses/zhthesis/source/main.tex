@@ -1,0 +1,69 @@
+% ------------------------------------------------------------------------------
+% ZhThesis: A modern LaTeX template for Chinese academic theses
+%
+% Repository:
+%   https://github.com/yixnhuang/zhthesis
+%
+% Copyright (c) 2026 Yixuan Huang
+%
+% Distributed under the LaTeX Project Public License, version 1.3c or later.
+% This work has the LPPL maintenance status "maintained".
+% The Current Maintainer of this work is Yixuan Huang.
+% See LICENSE for the complete terms.
+%
+% Contact:
+%   The most recent contact information can be found at:
+%   https://yixuanhuang.com
+%
+%   English email communication is preferred.
+% ------------------------------------------------------------------------------
+
+\documentclass{zhthesis}
+
+% ------------------------------------------------------------------------------
+% Thesis metadata
+% ------------------------------------------------------------------------------
+
+\titlename{XX大学毕业设计（论文）}   % University banner, cover and page header
+\title{Thesis Title}                % Thesis title, also the PDF title
+\school{School Name}                % 学院（系）
+\class{Class Information}           % 专业班级
+\author{Author Name}                % 学生姓名, also the PDF author
+\supervisor{Supervisor Name}        % 指导教师
+
+% ------------------------------------------------------------------------------
+% Bibliography database
+% ------------------------------------------------------------------------------
+
+\addbibresource{references.bib}
+
+\begin{document}
+
+% Cover page, originality statement and copyright authorisation.
+\maketitle
+
+% Chinese and English abstracts, with their keyword lines.
+\include{texs/00_abstract}
+
+% Table of contents. Page numbering switches to Arabic after this point.
+\tableofcontents
+
+% Body chapters. Each file starts with a \section, which is the chapter level
+% of this class and is numbered 第 N 章.
+\include{texs/01_intro}
+\include{texs/02_problem}
+\include{texs/03_structural}
+\include{texs/04_algorithm}
+\include{texs/05_experiments}
+\include{texs/06_conclusion}
+
+% References. Only entries cited with \cite are printed.
+\printbibliography
+
+% Acknowledgement.
+\include{texs/20_acknowledgement}
+
+% Appendices. Remove this line if the thesis has none.
+\include{texs/30_appendices}
+
+\end{document}

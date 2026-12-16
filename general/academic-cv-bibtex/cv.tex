@@ -1,0 +1,126 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{academiccv}
+\usepackage{needspace}
+
+% Optional profile links for names in publications.bib.
+\cvbiblink{Jim}{Lemon}{https://example.org}
+\cvbiblink{Greg}{Henderson}{https://example.org}
+\cvbiblink{Rowan}{Shaw}{https://example.org}
+\cvbiblink{Glen}{Morton}{https://example.org}
+\cvbiblink{Gus}{Ellery}{https://example.org}
+\cvbiblink{Sidney}{Weller}{https://example.org}
+
+% Define shortcuts for links that appear several times.
+\newcommand{\JimLemon}{\href{https://example.org}{Jim Lemon}}
+\newcommand{\GregHenderson}{\href{https://example.org}{Greg Henderson}}
+\newcommand{\RowanShaw}{\href{https://example.org}{Rowan Shaw}}
+
+\begin{document}
+
+% Fictional sample CV.
+% Optional version month, name, affiliation and address, contact details.
+% Use \\ for line breaks in the last two fields.
+\cvheader[\cvcurrentmonth]
+  {Piers McCaffrey}
+  {Department of Music \cvbullet{} Mersey Institute of Performing Arts\\
+   Liverpool, United Kingdom\\
+   \textit{Fictional example}}
+  {\href{mailto:piers.mccaffrey@example.org}{piers.mccaffrey@example.org}\\
+   \href{https://example.org}{www.example.org}\\
+   Citizenship: British}
+
+\section{Education}
+
+% Title, institution or details, dates, note beneath the dates.
+\cventry{PhD in Music (part-time)}
+  {Woolton College of Music, Liverpool, UK\par
+   \cvbullet{} \textit{Advisors}: \JimLemon, \GregHenderson, and \RowanShaw}
+  {1972 -- 1979}{}
+\cventry{Master of Music in Composition}
+  {Woolton College of Music, Liverpool, UK}{1967 -- 1969}{}
+\cventry{Certificate in Studio Engineering (part-time)}
+  {St John's Wood School of Recording, London, UK}{1963 -- 1965}{}
+\cventry{Diploma in Music and Performance}
+  {Mount Street School of Music, Liverpool, UK}{1957 -- 1960}{}
+
+\section{Research Interests}
+
+\cvtext{Collaborative songwriting \hfill \cvbullet{} \hfill
+  Melodic bass lines \hfill \cvbullet{} \hfill Analogue recording}
+
+\section{Publications}
+
+% Include all entries in publications.bib, sorted by year with the newest first.
+\nocite{*}
+\bibliographystyle{academiccv}
+\bibliography{publications}
+
+\section{Professional Experience}
+
+\cventry{Emeritus Lecturer in Music}
+  {Mersey Institute of Performing Arts, Liverpool, UK}{2012 -- present}{}
+\cventry{Founding Lecturer in Songwriting}
+  {Mersey Institute of Performing Arts, Liverpool, UK}{1996 -- 2012}{}
+\cventry{Bandleader and Co-producer, Airfoils}
+  {Co-founded with Linda McCaffrey (keys and vocals) and Daniel Lyle (guitar)}{1971 -- 1981}{}
+\cventry{Songwriter and Studio Arranger}
+  {EMI Studios, Abbey Road, London, UK}{1966 -- 1970}{}
+\cventry{Touring Guitarist, Bassist, and Vocalist}
+  {Liverpool and Hamburg club dates (1960--1962), moving to violin bass in 1961\par
+   \cvbullet{} \emph{The Ed Sullivan Show}, New York (9 February 1964)}
+  {1960 -- 1966}{}
+
+% Reserve room for the short conference section in this example.
+\Needspace{10\baselineskip}
+\section{Conferences, seminars, and summer schools}
+
+\cvsubheading{Presenter}
+\cvtext{\textbf{2008}: Liverpool Sound Symposium (June), St. Pauli Recording Forum, Hamburg (September)}
+\cvtext{\textbf{1996}: Opening masterclass, Mersey Institute of Performing Arts, Liverpool (June)}
+
+\cvsubheading{Attendee}
+\cventry{Songwriting Retreat, Rishikesh, India}
+  {\footnotesize
+   \cvbullet{} Modal melody and drone accompaniment\par
+   \cvbullet{} Acoustic guitar and group singing}
+  {Spring 1968}{}
+
+\section{Teaching Experience}
+
+\cventry{Here Comes the Countermelody (graduate level)}
+  {Mersey Institute of Performing Arts, Liverpool, UK}{2004 -- 2012}{}
+\cventry{Getting Back to Ensemble Playing}
+  {Mersey Institute of Performing Arts, Liverpool, UK}{1999 -- 2008}{}
+\cventry{Across the Barline}
+  {Woolton College of Music, Liverpool, UK}{1987 -- 1995}{}
+
+\section{Departmental and Professional Service}
+
+\cvsubheading{Refereeing}
+\cvtext{\emph{Backbeat Review}}
+
+\cvsubheading{Organising}
+\cventry{Come Together Songwriting Exchange}{Paired student writers with local recording groups}{2002 -- 2011}{}
+\cventry{Four-Track Recording Workshop}{}{1997 -- 2003}{}
+\cventry{Mersey Oratorio Workshop}{Co-led with Clive Draper after the Liverpool Cathedral premiere}{1991}{}
+
+\cvsubheading{Other}
+\cventry{Curator, Linda McCaffrey Photography Archive}{Catalogued photographs from recording sessions and tours}{1999 -- 2009}{}
+
+\section{Scholarships and Awards}
+
+\cventry{Mersey Institute: {\normalfont Penny Lane Award for Community Music}}{}{2008}{}
+\cventry{Cavern Music Society: {\normalfont Blackbird Prize for Guitar Composition}}{}{1997}{}
+\cventry{Mount Street School of Music: {\normalfont Golden Slumbers Prize for Vocal Arrangement}}{}{1982}{}
+\cventry{Woolton College of Music: {\normalfont Two of Us Fellowship in Collaborative Composition}}{}{1972 -- 1979}{}
+\cventry{St John's Wood School of Recording: {\normalfont Studio Engineering Bursary}}{}{1963 -- 1965}{}
+\cventry{Mount Street School of Music: {\normalfont Performance Scholarship}}{}{1957 -- 1960}{}
+
+\section{Skills}
+
+\cvdetail{Instruments}{Voice, melodic bass, slide guitar, and drums\par Piano and hand percussion}
+\cvdetail{Production}{Vocal arrangement, four-track recording, and tape editing}
+\cvdetail{Software}{Waves Abbey Road plug-ins (REDD Consoles, J37 Tape, and Reel ADT)}
+\cvdetail{Languages}{English (native), Scouse (native dialect)}
+
+\end{document}

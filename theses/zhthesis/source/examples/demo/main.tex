@@ -1,0 +1,56 @@
+% ------------------------------------------------------------------------------
+% ZhThesis — worked example
+%
+% Everything in this example is invented. "示例大学", the author, the supervisor
+% and every number, figure and result below describe no real person, institution
+% or study. The example exists only to show the class typesetting a thesis at a
+% realistic density, and it is what the preview images in docs/ are rendered
+% from.
+%
+% Compile with XeLaTeX from this directory:
+%
+%     xelatex -output-directory=build main.tex
+%
+% The class option `nobib` is set because this example cites nothing; remove it
+% and add `\printbibliography` to typeset a GB/T 7714 reference list, which
+% needs biber (see the README).
+% ------------------------------------------------------------------------------
+
+\documentclass[nobib]{zhthesis}
+
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta, positioning, calc}
+
+% Say in the file itself what this document is, so a PDF that travels away
+% from the repository still carries the disclaimer.
+\hypersetup{pdfsubject={ZhThesis worked example. All content is invented and
+  describes no real person, institution or study.}}
+
+\titlename{示例大学毕业设计（论文）}
+\title{面向室内移动机器人的多传感器融合定位与路径规划方法研究}
+\school{机械与动力工程学院}
+\class{机器人工程 2022 级 1 班}
+\author{李文轩}
+\supervisor{陈立群\quad 教授}
+
+\begin{document}
+
+\maketitle
+
+\include{texs/00_abstract}
+
+\tableofcontents
+
+\include{texs/01_intro}
+\include{texs/02_problem}
+\include{texs/03_structural}
+\include{texs/04_algorithm}
+\include{texs/05_experiments}
+\include{texs/06_conclusion}
+
+\include{texs/20_acknowledgement}
+\include{texs/30_appendices}
+
+\end{document}

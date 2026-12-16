@@ -1,0 +1,64 @@
+\section{问题描述与建模}
+
+\subsection{符号约定}
+
+记世界坐标系为 $\mathcal{W}$，机体坐标系为 $\mathcal{B}$。机器人在 $k$ 时刻的
+状态定义为
+\begin{equation}
+    \mathbf{x}_k =
+    \begin{bmatrix}
+        \mathbf{p}_k^\top & \mathbf{v}_k^\top & \mathbf{q}_k^\top
+        & \mathbf{b}_{a,k}^\top & \mathbf{b}_{g,k}^\top
+    \end{bmatrix}^\top \in \mathbb{R}^{16},
+    \label{eq:state}
+\end{equation}
+其中 $\mathbf{p}_k \in \mathbb{R}^3$ 为位置，$\mathbf{v}_k \in \mathbb{R}^3$ 为
+速度，$\mathbf{q}_k$ 为姿态四元数，$\mathbf{b}_{a,k}$ 与 $\mathbf{b}_{g,k}$ 分别
+为加速度计与陀螺仪的零偏。
+
+\subsection{观测模型}
+
+惯性测量单元以 $200\,\mathrm{Hz}$ 输出比力与角速度，其测量方程为
+\begin{equation}
+    \tilde{\mathbf{a}}_k = \mathbf{R}_k^\top(\mathbf{a}_k - \mathbf{g})
+        + \mathbf{b}_{a,k} + \mathbf{n}_a,
+    \qquad
+    \tilde{\boldsymbol{\omega}}_k = \boldsymbol{\omega}_k
+        + \mathbf{b}_{g,k} + \mathbf{n}_g,
+    \label{eq:imu}
+\end{equation}
+其中 $\mathbf{n}_a \sim \mathcal{N}(\mathbf{0}, \sigma_a^2 \mathbf{I})$，
+$\mathbf{n}_g \sim \mathcal{N}(\mathbf{0}, \sigma_g^2 \mathbf{I})$。
+
+激光雷达的观测以扫描匹配残差的形式引入。设当前帧点云为 $\mathcal{P}_k$，
+局部地图为 $\mathcal{M}$，则残差为点到面距离之和
+\begin{equation}
+    r_{\mathrm{L}}(\mathbf{x}_k) = \sum_{i=1}^{N}
+        \mathbf{n}_i^\top \left( \mathbf{R}_k \mathbf{p}_i + \mathbf{t}_k
+        - \mathbf{m}_i \right),
+    \label{eq:lidar}
+\end{equation}
+其中 $\mathbf{m}_i$ 与 $\mathbf{n}_i$ 为对应平面上的一点及其法向量。
+
+\begin{assumption}
+    在一次扫描的时间窗内，机器人的角速度变化足够小，可以用线性插值补偿运动
+    畸变。
+\end{assumption}
+
+\begin{definition}
+    称一个场景在方向 $\mathbf{d}$ 上\textbf{几何退化}，若对该方向的单位平移，
+    式~\eqref{eq:lidar} 的残差变化小于噪声水平 $\epsilon$。
+\end{definition}
+
+\subsection{可观性分析}
+
+将退化方向记为矩阵 $\mathbf{H}_{\mathrm{L}}$ 的零空间。当零空间非平凡时，仅靠
+激光观测无法唯一确定位姿；此时必须由视觉或惯性观测提供互补的约束。
+
+\begin{proposition}
+    若视觉观测的雅可比 $\mathbf{H}_{\mathrm{V}}$ 在 $\mathbf{H}_{\mathrm{L}}$
+    的零空间上满秩，则融合系统在该方向上可观。
+\end{proposition}
+
+这一结论给出了本文融合策略的依据：退化并非全局性质，而是方向性的，因此正确的
+做法不是丢弃整帧激光观测，而是按方向调整其权重。

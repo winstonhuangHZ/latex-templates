@@ -1,0 +1,54 @@
+\begin{abstract}
+
+室内环境中缺乏卫星导航信号，移动机器人只能依靠自身携带的传感器估计位姿。
+单一传感器各有短板：激光雷达在走廊、大厅等几何结构重复的场景中容易产生匹配
+退化，视觉里程计则在光照突变和弱纹理表面上迅速发散。本文围绕这一问题，研究
+面向室内移动机器人的多传感器融合定位与路径规划方法。
+
+本文的主要工作包括三个方面。第一，建立了激光雷达、单目相机与惯性测量单元
+的统一观测模型，并给出各观测源的噪声假设与可观性条件。第二，提出一种基于
+误差状态卡尔曼滤波的紧耦合融合框架，通过对激光匹配残差的协方差进行在线估计，
+在几何退化场景中自动降低激光观测的权重。第三，在融合定位的基础上设计了一种
+考虑定位不确定度的路径规划方法，将位姿协方差引入代价函数，使机器人在定位精度
+较差的区域主动绕行至特征丰富的走廊一侧。
+
+在自建的四层办公楼数据集上进行了验证。实验结果表明，与仅使用激光雷达的基线
+方法相比，本文方法将闭环前的平均绝对轨迹误差由 $0.42\,\mathrm{m}$ 降低到
+$0.18\,\mathrm{m}$；在人为遮挡视觉输入的对照组中，系统仍能保持连续输出，未出现
+定位丢失。规划模块使机器人在退化走廊中的定位方差下降约 $37\%$，代价是路径长度
+增加 $4.6\%$。
+
+\keywords{移动机器人；多传感器融合；状态估计；路径规划；室内定位}
+
+\end{abstract}
+
+\begin{enabstract}
+
+Indoor environments provide no satellite navigation signal, so a mobile robot
+must estimate its own pose from the sensors it carries. Each sensor has a
+characteristic failure mode: LiDAR scan matching degenerates in corridors and
+halls whose geometry repeats, while visual odometry diverges quickly under
+sudden illumination changes and on weakly textured surfaces. This thesis studies
+multi-sensor fusion for localisation and path planning on indoor mobile robots.
+
+The work has three parts. First, a unified observation model is established for
+a 2D LiDAR, a monocular camera and an inertial measurement unit, together with
+the noise assumptions and observability conditions of each source. Second, a
+tightly coupled error-state Kalman filter is proposed; it estimates the
+covariance of the scan-matching residual online and automatically down-weights
+the LiDAR observation in geometrically degenerate scenes. Third, a planner is
+built on top of the fused estimate that carries the pose covariance into its
+cost function, so that the robot prefers to travel along the feature-rich side
+of a corridor where localisation would otherwise be poor.
+
+The method was evaluated on a self-collected four-floor office dataset. Compared
+with a LiDAR-only baseline, the mean absolute trajectory error before loop
+closure fell from $0.42\,\mathrm{m}$ to $0.18\,\mathrm{m}$, and the system kept
+producing a continuous estimate in a control group where the visual input was
+deliberately occluded. The planner reduced the localisation variance in the
+degenerate corridor by about $37\%$ at the cost of a $4.6\%$ longer path.
+
+\enkeywords{mobile robot; multi-sensor fusion; state estimation; path planning;
+indoor localisation}
+
+\end{enabstract}
