@@ -1,0 +1,38 @@
+\documentclass[11pt]{cauchy}
+
+% \usepackage{mpt-core}
+% \usepackage{mpt-thm}
+% \numberwithin{equation}{section}
+
+% \usepackage{graphicx}
+
+\input{additional/metadata.tex}
+\begin{document}
+
+\input{additional/fulltitle}
+\frontmatter
+\tableofcontents
+% \listoffigures
+% \listoftables
+% \clearpage
+
+\input{additional/abstract}
+\input{additional/acknowledgements}
+
+\mainmatter
+\input{chapters/rockyroads}
+\input{chapters/greektoys}
+\appendix
+\input{chapters/linearsunflowers}
+
+\clearpage
+\nocite{*}
+\bibliographystyle{naturemag}
+% \renewcommand{\refname}{References}
+\phantomsection\addcontentsline{toc}{section}{\refname}
+{\small\bibliography{references}}
+
+\backmatter
+\input{additional/aboutauthor}
+
+\end{document}

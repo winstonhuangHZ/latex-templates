@@ -1,0 +1,27 @@
+# LaTeX build by-products
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+temp_build.*
+
+# Verification scratch files (see cv/docs/verification.md)
+stext.xml
+trace.xml
+before.txt
+after.txt
+
+# Environment and OS
+.env
+.DS_Store
+venv/
+.venv/
+.idea/
+*.swp

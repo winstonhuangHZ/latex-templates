@@ -1,0 +1,31 @@
+\ifshow
+	\newenvironment{answer}{\begingroup \color{NavyBlue} \vspace{1em}}{\vspace{1em}\endgroup}
+	\newenvironment{floatInSolutions}[3][5.5in]{\begin{textblock*}{#1}(#2,#3) \begingroup \color{NavyBlue}}{\endgroup \end{textblock*}}
+	\newenvironment{showInSolutions}{\begingroup \color{NavyBlue}}{\endgroup}
+	\newenvironment{mcbox}[3][16]{\begin{pspicture}(0, 0)\psframe[linecolor = NavyBlue](0, #2)(#1, #3)}{\end{pspicture}}
+	\newcommand{\exercisesOrSolutions}{Solutions}
+	\newcommand{\correctOption}{\item[\rlap{$\bigcirc$}\hspace{0.035in}\textcolor{NavyBlue}{$\bullet$}\ ]}
+	\newcommand{\incorrectOption}{\item [\rlap{$\bigcirc$}\hspace{0.035in}\textcolor{white}{$\bullet$}\ ]}
+		\newcommand{\correctCheckbox}{\item[\rlap{$\square$}\ \textcolor{NavyBlue}{$\bullet$}\ ]}
+	\newcommand{\incorrectCheckbox}{\item [\rlap{$\square$}\ \textcolor{white}{$\bullet$}\ ]}
+	\excludecomment{setup}
+	
+\else
+	\newenvironment{setup}{}
+	\excludecomment{answer}
+	\excludecomment{floatInSolutions}
+	\excludecomment{showInSolutions}
+	\excludecomment{mcbox}
+	\newcommand{\exercisesOrSolutions}{Exercises}
+	\newcommand{\correctOption}{\item[$\bigcirc$]}
+	\newcommand{\incorrectOption}{\item[$\bigcirc$]}
+	\newcommand{\correctCheckbox}{\item[$\square$]}
+	\newcommand{\incorrectCheckbox}{\item[$\square$]}
+\fi
+
+\title{Lecture \lectureNumber \ \exercisesOrSolutions{}: \topic{}}
+\date{Unit \unitNumber{}: \unitTitle}
+\author{Stanford University | \course{} | Christopher Makler}
+\begin{document}
+\maketitle
+\begin{enumerate}[label=\bfseries Ex \lectureNumber{}.\arabic*:]

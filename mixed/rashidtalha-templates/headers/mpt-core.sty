@@ -1,0 +1,226 @@
+\ProvidesPackage{mpt-core}[2026/05/07 v3 Collection of useful mathematical commands, macros, etc]
+
+\RequirePackage{mathtools}
+\RequirePackage{amssymb}
+\RequirePackage{esint}
+
+% Suggested for the user: mpt-ext.sty
+
+%------------------------------------------------------------
+% SETS, GROUPS, RINGS, FIELDS, ALGEBRAS
+%------------------------------------------------------------
+\newcommand{\Po}{\operatorname{\mathcal{P}}} % Powerset
+
+% Number sets
+\let\P\relax
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\A}{\mathbb{A}}
+\newcommand{\RP}{\mathbb{R}\mathrm{P}}
+\newcommand{\CP}{\mathbb{C}\mathrm{P}}
+\newcommand{\P}{\mathbb{P}}
+
+% Matrix groups
+\newcommand{\Mat}{\mathrm{M}}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\Orth}{\mathrm{O}}
+\newcommand{\SO}{\mathrm{SO}}
+\newcommand{\Spin}{\mathrm{Spin}}
+\newcommand{\Sp}{\mathrm{Sp}}
+\newcommand{\U}{\mathrm{U}}
+\newcommand{\SU}{\mathrm{SU}}
+\newcommand{\PGL}{\mathrm{PGL}}
+\newcommand{\PSL}{\mathrm{PSL}}
+\newcommand{\PSO}{\mathrm{PSO}}
+\newcommand{\PSU}{\mathrm{PSU}}
+
+% Matrix algebras, categories
+\newcommand{\lie}[1]{\mathfrak{#1}}
+\newcommand{\cat}[1]{\mathsf{#1}} % categories
+
+%------------------------------------------------------------
+% VARIOUS BRACKETS
+%------------------------------------------------------------
+% Set brackets
+\newcommand\SetSymbol[1][]{\nonscript\:#1\vert\allowbreak\nonscript\:\mathopen{}}
+\providecommand\st{}
+\DeclarePairedDelimiterX{\set}[1]{\lbrace}{\rbrace}{\renewcommand\st{\SetSymbol[\delimsize]}#1}
+\DeclarePairedDelimiterX{\gen}[1]{\langle}{\rangle}{\renewcommand\st{\SetSymbol[\delimsize]}#1}
+
+% General
+\DeclarePairedDelimiterX{\paren}[1]{\lparen}{\rparen}{\ifblank{#1}{\:\dots\:}{#1}}
+\DeclarePairedDelimiterX{\cparen}[1]{\lbrace}{\rbrace}{\ifblank{#1}{\:\dots\:}{#1}}
+\DeclarePairedDelimiterX{\bparen}[1]{\lbrack}{\rbrack}{\ifblank{#1}{\:\dots\:}{#1}}
+
+\DeclarePairedDelimiterX{\abs}[1]{\lvert}{\rvert}{\ifblank{#1}{\:\cdot\:}{#1}}
+\DeclarePairedDelimiterX{\norm}[1]{\lVert}{\rVert}{\ifblank{#1}{\:\cdot\:}{#1}}
+\DeclarePairedDelimiterX{\inner}[1]{\langle}{\rangle}{\ifblank{#1}{\:\cdot\:,\:\cdot\:}{#1}}
+\DeclarePairedDelimiterX{\mean}[1]{\langle}{\rangle}{\ifblank{#1}{\:\cdot\:}{#1}}
+\DeclarePairedDelimiterX{\ceil}[1]{\lceil}{\rceil}{\ifblank{#1}{\:\cdot\:}{#1}}
+\DeclarePairedDelimiterX{\floor}[1]{\lfloor}{\rfloor}{\ifblank{#1}{\:\cdot\:}{#1}}
+
+%------------------------------------------------------------
+% FUNCTIONS
+%------------------------------------------------------------
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\cosec}{\operatorname{cosec}}
+\newcommand{\cosech}{\operatorname{cosech}}
+
+% Alternative inverse trigonometric functions
+\newcommand{\asin}{\operatorname{sin}^{-1}}
+\newcommand{\acos}{\operatorname{cos}^{-1}}
+\newcommand{\atan}{\operatorname{tan}^{-1}}
+\newcommand{\acot}{\operatorname{cot}^{-1}}
+\newcommand{\acsc}{\operatorname{csc}^{-1}}
+\newcommand{\asec}{\operatorname{sec}^{-1}}
+
+% Alternative inverse hyperbolic functions
+\newcommand{\asinh}{\operatorname{sinh}^{-1}}
+\newcommand{\acosh}{\operatorname{cosh}^{-1}}
+\newcommand{\atanh}{\operatorname{tanh}^{-1}}
+\newcommand{\acoth}{\operatorname{coth}^{-1}}
+\newcommand{\acsch}{\operatorname{csch}^{-1}}
+\newcommand{\asech}{\operatorname{sech}^{-1}}
+
+% Logarithm
+\newcommand{\Log}{\operatorname{Log}} % \log, \ln already defined
+\newcommand{\dLog}{\operatorname{Li}_{2}} % dilogarithm
+\newcommand{\pLog}{\operatorname{Li}} % polylogarithm
+
+% Other functions
+\newcommand{\erf}{\operatorname{erf}}
+\newcommand{\erfc}{\operatorname{erfc}}
+
+%------------------------------------------------------------
+% SYMBOLS RELATED TO GROUPS, RINGS, FIELDS, ALGEBRAS
+%------------------------------------------------------------
+\newcommand{\subgroup}{\mathrel{\leq}}
+\newcommand{\nsubgroup}{\mathrel{\trianglelefteq}}
+\let\cyclic\gen
+
+\newcommand{\gal}{\operatorname{Gal}}
+\newcommand{\fix}{\operatorname{Fix}}
+\newcommand{\characteristic}{\operatorname{char}}
+\newcommand{\chern}{\operatorname{ch}}
+
+\newcommand{\ch}{\operatorname{char}} % deprecated (for compatability only)
+
+%------------------------------------------------------------
+% VECTORS, TOPOLOGY, GEOMETRY, ANALYSIS
+%------------------------------------------------------------
+% Complex Analysis
+\let\Re\relax
+\let\Im\relax
+\newcommand{\Re}{\operatorname{Re}}
+\newcommand{\Im}{\operatorname{Im}}
+\newcommand{\conj}[1]{\overline{#1}}
+
+% Vectors
+\let\oldvec\vec
+\renewcommand{\vec}[1]{\boldsymbol{\mathbf{#1}}}
+\newcommand{\uvec}[1]{\boldsymbol{\mathbf{\hat{#1}}}}
+
+% Derivatives
+\newcommand{\curl}{\nabla\times}
+\newcommand{\grad}{\nabla}
+\newcommand{\alemb}{\square}
+
+% Topological Operators
+\newcommand{\interior}[1]{\mathrm{Int}_{#1}}
+\newcommand{\varinterior}[1]{{#1}^{\circ}}
+
+\newcommand{\closure}[1]{\mathrm{Cl}_{#1}}
+\newcommand{\varclosure}[1]{\overline{#1}}
+
+\newcommand{\exterior}[1]{\mathrm{Ext}_{#1}}
+\newcommand{\boundary}{\partial}
+
+\newcommand{\frontier}[1]{\mathrm{Fr}_{#1}} % deprecated (for compatability only)
+
+%------------------------------------------------------------
+% OPERATORS, RELATIONS
+%------------------------------------------------------------
+% Common operators
+\let\textd\d
+\renewcommand{\d}{\mathrm{d}} % upright dx
+\newcommand{\pd}{\partial} % shortcut for the \partial
+\newcommand{\dual}{^{\scriptscriptstyle\vee}}
+\newcommand{\hodge}{{\star}}
+\newcommand{\lied}[1]{\mathcal{L}_{#1}} % lie derivative
+\newcommand{\compose}{\circ} % composition of functions
+
+% Relations
+\newcommand{\qeq}{\overset{?}{=}}
+\newcommand{\isom}{\mathrel{\cong}} % isomorphism
+\newcommand{\homeo}{\mathrel{\cong}} % homeomorphism
+\newcommand{\homt}{\mathrel{\simeq}} % homotopy
+
+\newcommand{\res}{\operatorname*{res}} % Residue
+\newcommand{\colim}{\operatorname*{colim}}
+
+\newcommand{\adj}{\operatorname{adj}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\ad}{\operatorname{ad}}
+\newcommand{\Ann}{\operatorname{Ann}}
+\newcommand{\Arg}{\operatorname{Arg}} % \arg already defined
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\codim}{\operatorname{codim}}
+\newcommand{\coker}{\operatorname{coker}}
+\newcommand{\convex}{\operatorname{conv}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\diam}{\operatorname{diam}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Hol}{\operatorname{Hol}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\img}{\operatorname{im}} % Image
+\newcommand{\Inn}{\operatorname{Inn}}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\orb}{\operatorname{Orb}}
+\newcommand{\proj}{\operatorname{proj}}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\rank}{\operatorname{rank}} % Rank
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\sign}{\operatorname{sgn}}
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\spn}{\operatorname{span}}
+\newcommand{\stab}{\operatorname{Stab}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Tr}{\operatorname{Tr}} % Trace
+% Already defined: \dim, \ker, \det
+
+%------------------------------------------------------------
+% ABBREVIATIONS AND SUCH
+%------------------------------------------------------------
+\let\polishL\L
+\let\hungarianH\H
+
+\newcommand{\B}{\mathcal{B}}
+\newcommand{\D}{\mathcal{D}}
+\newcommand{\M}{\mathcal{M}}
+\newcommand{\Oo}{\mathcal{O}}
+
+\renewcommand{\L}{\mathcal{L}}
+\renewcommand{\H}{\mathcal{H}}
+\newcommand{\V}{\mathcal{V}}
+\newcommand{\X}{\mathfrak{X}}
+
+\let\Lag\L
+\let\Leb\L
+\let\Hil\H
+
+\newcommand{\id}{\mathrm{id}} % Identity element/map
+\newcommand{\Id}{\mathrm{Id}} % Identity element/map (another one)
+
+\newcommand{\Der}{\mathrm{Der}}
+\DeclareDocumentCommand{\pt}{s}{\IfBooleanTF{#1}{\mathrm{pt}}{\{\mathrm{pt}\}}} % Point
+
+%------------------------------------------------------------
+% GENERAL MACROS
+%------------------------------------------------------------
+\newcommand{\keyword}[1]{\textsf{#1}}
