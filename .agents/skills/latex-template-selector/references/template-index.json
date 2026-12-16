@@ -1,0 +1,1498 @@
+{
+  "schema": 1,
+  "templates": [
+    {
+      "title": "Elsevier CAS · Single and double column",
+      "path": "papers/els-cas-templates",
+      "category": "Papers and proceedings",
+      "summary": "Elsevier’s CAS article layouts with graphical abstracts, author details and highlights. Separate from elsarticle.",
+      "when": "An Elsevier submission whose journal requests CAS rather than elsarticle.",
+      "look": "Publisher-style front matter with superscript affiliations, a left-side keyword panel and an abstract to its right. The pictured sample is the single-column variant.",
+      "collection": "curated",
+      "preview": "papers/els-cas-templates/upstream/cas-sc-sample.pdf",
+      "visual_basis": "sample preview",
+      "id": "els-cas-templates",
+      "license": "LPPL 1.3c",
+      "upstream": "https://ctan.org/pkg/els-cas-templates",
+      "version": "2.4",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "papers/els-cas-templates/upstream/cas-sc-sample.tex",
+          "engines": [
+            "pdflatex"
+          ],
+          "verified": true,
+          "build_status": "Built single-column (7 pages) and double-column (6 pages) samples with BibTeX"
+        }
+      ]
+    },
+    {
+      "title": "GI · Lecture Notes in Informatics",
+      "path": "papers/lni",
+      "category": "Papers and proceedings",
+      "summary": "A compact German or English computer science proceedings starter for GI, not Springer LNCS.",
+      "when": "A German Informatics Society (GI) LNI proceedings submission, not Springer LNCS.",
+      "look": "Compact serif text, a bold left-aligned title, numbered headings and a ruled affiliation-footnote area.",
+      "collection": "curated",
+      "preview": "papers/lni/preview.pdf",
+      "visual_basis": "sample preview",
+      "id": "lni",
+      "license": "LPPL 1.3c or later",
+      "upstream": "https://ctan.org/pkg/lni",
+      "version": "2.0",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "papers/lni/upstream/lni-author-template.tex",
+          "engines": [
+            "pdflatex"
+          ],
+          "verified": true,
+          "build_status": "Built 1 page"
+        }
+      ]
+    },
+    {
+      "title": "Proceedings of Machine Learning Research",
+      "path": "papers/jmlr",
+      "category": "Papers and proceedings",
+      "summary": "A machine learning proceedings example with algorithms, tables and figures. Not for submissions to the Journal of Machine Learning Research.",
+      "when": "A PMLR proceedings paper with tables and algorithms. Not the JMLR journal submission template.",
+      "look": "One-column serif layout with a small proceedings header, centred title, author affiliations and numbered sections.",
+      "collection": "curated",
+      "preview": "papers/jmlr/upstream/pmlr-sample.pdf",
+      "visual_basis": "sample preview",
+      "id": "jmlr",
+      "license": "LPPL 1.3 or later",
+      "upstream": "https://ctan.org/pkg/jmlr",
+      "version": "1.30",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "papers/jmlr/upstream/pmlr-sample.tex",
+          "engines": [
+            "pdflatex"
+          ],
+          "verified": true,
+          "build_status": "Built 11 pages with BibTeX and a bibliography filename alias"
+        }
+      ]
+    },
+    {
+      "title": "Quantum · Research article",
+      "path": "papers/quantumarticle",
+      "category": "Papers and proceedings",
+      "summary": "A quantum science paper with figures, equations and appendices.",
+      "when": "A paper for Quantum or a draft intentionally following its journal style.",
+      "look": "Dense two-column prose with a full-width title, purple accents and a lightly ruled footer.",
+      "collection": "curated",
+      "preview": "papers/quantumarticle/upstream/quantum-template.pdf",
+      "visual_basis": "sample preview",
+      "id": "quantumarticle",
+      "license": "LPPL 1.3c or later",
+      "upstream": "https://ctan.org/pkg/quantumarticle",
+      "version": "6.1",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "papers/quantumarticle/upstream/quantum-template.tex",
+          "engines": [
+            "pdflatex"
+          ],
+          "verified": true,
+          "build_status": "Built 5 pages"
+        }
+      ]
+    },
+    {
+      "title": "REVTeX · APS and AIP",
+      "path": "papers/revtex",
+      "category": "Papers and proceedings",
+      "summary": "Physics articles with structured affiliations, equations and journal-specific layouts.",
+      "when": "A physics manuscript for an APS, AIP or other venue that specifies REVTeX.",
+      "look": "The APS sample has a centred author block, full-width abstract and dense two-column serif text with Roman-numbered sections.",
+      "collection": "curated",
+      "preview": "papers/revtex/upstream/sample/aps/apssamp.pdf",
+      "visual_basis": "sample preview",
+      "id": "revtex",
+      "license": "LPPL 1.3c or later",
+      "upstream": "https://ctan.org/pkg/revtex",
+      "version": "4.2f",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "papers/revtex/upstream/sample/aps/apstemplate.tex",
+          "engines": [
+            "pdflatex"
+          ],
+          "verified": true,
+          "build_status": "Built APS starter (1 page) and AIP starter (2 pages)"
+        }
+      ]
+    },
+    {
+      "title": "中文教材 · Chinese textbook",
+      "path": "books/cntextbook",
+      "category": "Books and monographs",
+      "summary": "A Chinese mathematics textbook with a Song-style body, numbered examples, theorems and exercises. The B5 sample includes two calculus chapters and can switch to A4.",
+      "when": "A Chinese-language maths textbook or lecture notes with worked examples and exercises.",
+      "look": "A cream, muted-red cover with a fine plotted curve and dark spine; the interior uses Song-style body text and numbered examples.",
+      "collection": "curated",
+      "preview": "books/cntextbook/source/main.pdf",
+      "visual_basis": "sample preview",
+      "id": "cntextbook",
+      "license": "MIT",
+      "upstream": "https://github.com/SuiYueMengHen/cntextbook",
+      "version": "2662b44c4a3037f13ce01aea52e99a59f4079105",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "books/cntextbook/source/main.tex",
+          "engines": [
+            "xelatex"
+          ],
+          "verified": false,
+          "build_status": "Source checked; not compiled locally"
+        }
+      ]
+    },
+    {
+      "title": "Mimosis · KOMA-Script thesis",
+      "path": "theses/mimosis",
+      "category": "Theses and dissertations",
+      "summary": "A restrained, two-sided dissertation built on KOMA-Script scrbook, with a title page, glossary, index and numerical references.",
+      "when": "A book-like dissertation when your institution allows a flexible house style.",
+      "look": "Bookish serif typography, large chapter numerals, small-cap headings, generous margins and facing-page running heads.",
+      "collection": "curated",
+      "preview": "https://pseudomanifold.github.io/latex-mimosis/Thesis.pdf#page=9",
+      "visual_basis": "maintainer example; may differ from pinned source",
+      "id": "mimosis",
+      "license": "MIT",
+      "upstream": "https://github.com/Pseudomanifold/latex-mimosis",
+      "version": "54e43088a06a1808c7914540a7b7cd9f38fad326",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "theses/mimosis/source/Thesis.tex",
+          "engines": [
+            "lualatex"
+          ],
+          "verified": false,
+          "build_status": "Source checked; not compiled locally"
+        }
+      ]
+    },
+    {
+      "title": "SJTUThesis · 上海交通大学学位论文示例",
+      "path": "theses/sjtuthesis",
+      "category": "Theses and dissertations",
+      "summary": "A Shanghai Jiao Tong University thesis example with bilingual metadata, a nomenclature list, equations, figure data and appendices.",
+      "when": "A Shanghai Jiao Tong University thesis draft; confirm the current school rules before depositing.",
+      "look": "Institutional thesis layout with separate Chinese and English front matter, numbered chapters and GB/T reference styling; described from the source.",
+      "collection": "curated",
+      "preview": "https://ctan.org/pkg/sjtutex",
+      "visual_basis": "class documentation, not a compiled preview",
+      "id": "sjtuthesis",
+      "license": "Apache-2.0",
+      "upstream": "https://github.com/sjtug/SJTUThesis",
+      "version": "507a8c89ce5dbf9c7784facc3061da6deb6ff054",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "theses/sjtuthesis/source/main.tex",
+          "engines": [
+            "xelatex"
+          ],
+          "verified": false,
+          "build_status": "Source checked; not compiled locally"
+        }
+      ]
+    },
+    {
+      "title": "ZhThesis · 中文毕业论文",
+      "path": "theses/zhthesis",
+      "category": "Theses and dissertations",
+      "summary": "A Chinese undergraduate thesis with Chinese and English abstracts, GB/T 7714 references and a separate worked example containing tables, diagrams and an algorithm.",
+      "when": "A Chinese undergraduate thesis with bilingual abstracts and no required institution-specific class.",
+      "look": "Monochrome Chinese body pages with running heads, numbered subsections, ruled tables and centred figure captions.",
+      "collection": "curated",
+      "preview": "theses/zhthesis/source/docs/preview/page-09-figure.png",
+      "visual_basis": "sample preview",
+      "id": "zhthesis",
+      "license": "LPPL-1.3c-or-later",
+      "upstream": "https://github.com/yixnhuang/zhthesis",
+      "version": "fff55cd0b267c79c730a82c15bf968cb3b457c55",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "theses/zhthesis/source/main.tex",
+          "engines": [
+            "xelatex"
+          ],
+          "verified": false,
+          "build_status": "Source checked; not compiled locally"
+        }
+      ]
+    },
+    {
+      "title": "Auriga presentation and speaker notes",
+      "path": "presentations/auriga",
+      "category": "Talks and slides",
+      "summary": "A wide, minimalist Beamer deck with separate slide files, a chart, a code sample and an optional presenter view.",
+      "when": "A research talk with plots, code and optional speaker notes.",
+      "look": "Minimal white widescreen slides with bold sans-serif headings and fine coloured chart lines.",
+      "collection": "curated",
+      "preview": "presentations/auriga/preview.pdf",
+      "visual_basis": "sample preview",
+      "id": "auriga",
+      "license": "MIT",
+      "upstream": "https://github.com/anishathalye/auriga",
+      "version": "9114ec924f3c58205ac3e2c829e2649d3407d0bb",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "presentations/auriga/p.tex",
+          "engines": [
+            "xelatex"
+          ],
+          "verified": true,
+          "build_status": "Built both versions with XeLaTeX · 8 pages each"
+        }
+      ]
+    },
+    {
+      "title": "Beamer’s 20-minute conference talk",
+      "path": "presentations/beamer-conference-20min",
+      "category": "Talks and slides",
+      "summary": "Till Tantau’s official conference scaffold includes a timed outline, staged reveals and a short reference slide.",
+      "when": "A timed academic talk where a conventional conference deck is preferable.",
+      "look": "Blue title bars, dark navigation strips, white content and progressive bullet reveals.",
+      "collection": "curated",
+      "preview": "presentations/beamer-conference-20min/preview.pdf",
+      "visual_basis": "sample preview",
+      "id": "beamer-conference-20min",
+      "license": "GPL-2.0-only with template exception",
+      "upstream": "https://github.com/josephwright/beamer",
+      "version": "e9e99b8fdc3084d9f118a761264be37184899e4b",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "presentations/beamer-conference-20min/doc/solutions/conference-talks/conference-ornate-20min.en.tex",
+          "engines": [
+            "pdflatex"
+          ],
+          "verified": true,
+          "build_status": "Built using a Latin Modern font override · 23 pages including overlays"
+        },
+        {
+          "label": "portable adaptation",
+          "entry": "presentations/beamer-conference-20min/conference-portable.tex",
+          "engines": [
+            "pdflatex",
+            "xelatex"
+          ],
+          "verified": true,
+          "build_status": "Built with pdfLaTeX and XeLaTeX · 23 overlay pages (not 23 distinct slides) each"
+        }
+      ]
+    },
+    {
+      "title": "Gemini research poster",
+      "path": "posters/gemini",
+      "category": "Posters",
+      "summary": "A landscape poster with three columns, a vector plot, a table, diagram blocks and references.",
+      "when": "An A0 conference poster that needs a lot of figures and structured text.",
+      "look": "A wide blue title band over three landscape columns, with lightly coloured blocks and room for large plots.",
+      "collection": "curated",
+      "preview": "posters/gemini/preview.pdf",
+      "visual_basis": "sample preview",
+      "id": "gemini",
+      "license": "MIT",
+      "upstream": "https://github.com/anishathalye/gemini",
+      "version": "8a8d4d40765d60ff2f2a9b98c7d9211b8ac8b46b",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "posters/gemini/poster.tex",
+          "engines": [
+            "xelatex"
+          ],
+          "verified": true,
+          "build_status": "Built with XeLaTeX and BibTeX · 1 A0 page"
+        }
+      ]
+    },
+    {
+      "title": "Academic CV with a publication database",
+      "path": "general/academic-cv-bibtex",
+      "category": "CVs and professional documents",
+      "summary": "An A4 academic CV with dated appointments and a newest-first bibliography driven by a separate BibTeX file.",
+      "when": "An academic CV with a growing publication list you want to maintain in BibTeX.",
+      "look": "Compact serif text, thin section rules, dates in the right margin and indented publication entries.",
+      "collection": "curated",
+      "preview": "general/academic-cv-bibtex/preview.pdf",
+      "visual_basis": "sample preview",
+      "id": "academic-cv-bibtex",
+      "license": "MIT + plain.bst notice",
+      "upstream": "https://github.com/pdavidboll/academic-cv-template",
+      "version": "139490b0d30be41cbbc2a5b1f32db1e150b80f28",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "general/academic-cv-bibtex/cv.tex",
+          "engines": [
+            "pdflatex"
+          ],
+          "verified": false,
+          "build_status": "Upstream preview · 2 pages; local build blocked by tracklang"
+        }
+      ]
+    },
+    {
+      "title": "Jake’s one-page résumé",
+      "path": "general/jakes-resume",
+      "category": "CVs and professional documents",
+      "summary": "An industry résumé that puts experience, projects and technical skills ahead of a full publication list.",
+      "when": "A concise résumé for internships or industry applications, rather than a long publication CV.",
+      "look": "A large centred name, small-cap section headings, thin rules and tightly spaced bullet points.",
+      "collection": "curated",
+      "preview": "general/jakes-resume/preview.pdf",
+      "visual_basis": "sample preview",
+      "id": "jakes-resume",
+      "license": "MIT",
+      "upstream": "https://github.com/jakegut/resume",
+      "version": "3e64a933141a7cda3a328f0743f73a201628a4ba",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "general/jakes-resume/resume.tex",
+          "engines": [
+            "pdflatex"
+          ],
+          "verified": true,
+          "build_status": "Built with pdfLaTeX · 1 US Letter page"
+        },
+        {
+          "label": "portable adaptation",
+          "entry": "general/jakes-resume/resume-portable.tex",
+          "engines": [
+            "pdflatex",
+            "xelatex"
+          ],
+          "verified": true,
+          "build_status": "Built with pdfLaTeX and XeLaTeX · 1 US Letter page each"
+        }
+      ]
+    },
+    {
+      "title": "One-page academic CV",
+      "path": "general/academic-cv-single",
+      "category": "CVs and professional documents",
+      "summary": "A single-file, one-page academic CV with manual citations, research interests, education and projects.",
+      "when": "A one-page academic profile with a short manual publication list.",
+      "look": "A left-aligned name and contact block, ruled sections and right-aligned dates on a compact serif page.",
+      "collection": "curated",
+      "preview": "general/academic-cv-single/preview.pdf",
+      "visual_basis": "sample preview",
+      "id": "academic-cv-single",
+      "license": "MIT",
+      "upstream": "https://github.com/fluxmx/CV-Academic-Template",
+      "version": "ee30a181ad3fe6009a6e5851ef9cf27a3b6b2bf8",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "general/academic-cv-single/cv-template.tex",
+          "engines": [
+            "xelatex"
+          ],
+          "verified": false,
+          "build_status": "Upstream preview · 1 page; local build requires Times New Roman"
+        },
+        {
+          "label": "portable adaptation",
+          "entry": "general/academic-cv-single/cv-portable.tex",
+          "engines": [
+            "pdflatex",
+            "xelatex"
+          ],
+          "verified": true,
+          "build_status": "Built with pdfLaTeX and XeLaTeX · 1 A4 page each"
+        }
+      ]
+    },
+    {
+      "title": "Computing lab report",
+      "path": "reports/network-lab-report",
+      "category": "Reports and proposals",
+      "summary": "A short computing report with a numbered Python listing, a results table and a network download graph.",
+      "when": "A computing or engineering lab write-up with code, tables and a results plot.",
+      "look": "Wide letter-paper text block with numbered headings, monospaced line-numbered listings and simple horizontal rules.",
+      "collection": "curated",
+      "preview": "reports/network-lab-report/preview.pdf",
+      "visual_basis": "sample preview",
+      "id": "network-lab-report",
+      "license": "GPL-2.0-only",
+      "upstream": "https://github.com/zappala/latex-report-template",
+      "version": "abb1dcaf1c371db0d6b4ab343801df746af49e00",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "reports/network-lab-report/report.tex",
+          "engines": [
+            "pdflatex"
+          ],
+          "verified": true,
+          "build_status": "Built twice with pdfLaTeX · 2 pages"
+        },
+        {
+          "label": "portable adaptation",
+          "entry": "reports/network-lab-report/report-portable.tex",
+          "engines": [
+            "pdflatex",
+            "xelatex"
+          ],
+          "verified": true,
+          "build_status": "Both engines: 2 US Letter pages; extracted text matched."
+        }
+      ]
+    },
+    {
+      "title": "Graduate statement of purpose",
+      "path": "reports/personal-statement",
+      "category": "Reports and proposals",
+      "summary": "A two-page personal statement with a small-caps heading, contact line and double-spaced body.",
+      "when": "A graduate statement of purpose with no mandated cover sheet.",
+      "look": "A restrained serif page with a small-cap title, slim horizontal rule, contact byline and generous line spacing.",
+      "collection": "curated",
+      "preview": "reports/personal-statement/preview.pdf",
+      "visual_basis": "sample preview",
+      "id": "personal-statement",
+      "license": "MIT",
+      "upstream": "https://github.com/AravindVasudev/Statement-of-Purpose",
+      "version": "c6af167ac11e5311095348828c8d29bb10310483",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "reports/personal-statement/SOP-1.tex",
+          "engines": [
+            "xelatex"
+          ],
+          "verified": true,
+          "build_status": "Built twice with XeLaTeX · 2 pages"
+        },
+        {
+          "label": "portable adaptation",
+          "entry": "reports/personal-statement/portable/main.tex",
+          "engines": [
+            "pdflatex",
+            "xelatex"
+          ],
+          "verified": true,
+          "build_status": "Both engines: two successful passes, 2 A4 pages, embedded Latin Modern"
+        }
+      ]
+    },
+    {
+      "title": "Research.gov project description (unofficial sample)",
+      "path": "reports/nsf-description",
+      "category": "Reports and proposals",
+      "summary": "A proposal layout with equations, numbered sections, footnotes, tables and references.",
+      "when": "A draft project description when you need a place to start, not a guarantee of NSF compliance.",
+      "look": "Plain single-column serif text with numbered headings, centred display equations and small footnotes.",
+      "collection": "curated",
+      "preview": "reports/nsf-description/preview.pdf",
+      "visual_basis": "sample preview",
+      "id": "nsf-description",
+      "license": "AGPL-3.0-only",
+      "upstream": "https://github.com/nsf-open/nsf-proposal-latex-samples",
+      "version": "5643c7403de95d5570f2a44e60d0d84bef1d12d9",
+      "variants": [
+        {
+          "label": "upstream example",
+          "entry": "reports/nsf-description/nsf-sample-1.tex",
+          "engines": [
+            "xelatex"
+          ],
+          "verified": true,
+          "build_status": "Built twice with XeLaTeX · 4 pages"
+        }
+      ]
+    },
+    {
+      "path": "books/classicthesis",
+      "title": "Classic Thesis",
+      "summary": "Book and dissertation style inspired by The Elements of Typographic Style; several variants are included.",
+      "when": "A restrained academic book or independently formatted thesis without a mandatory house style.",
+      "look": "Compact serif text, wide margins, spaced small-cap chapter titles and large pale chapter numbers.",
+      "preview": "books/classicthesis/Examples/classicthesis-book.pdf",
+      "visual_basis": "Rendered existing example, page 3.",
+      "category": "Books and monographs",
+      "collection": "original",
+      "id": "original-books-classicthesis",
+      "variants": [
+        {
+          "label": "original folder",
+          "entry": "books/classicthesis",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "books/elegantbook",
+      "title": "ElegantBook",
+      "summary": "English- or Chinese-language book class with front matter and academic environments.",
+      "when": "Maths or science textbooks, course books and independent monographs.",
+      "look": "The English example specifies an illustrated cover, logo and teal divider; the class supports an alternate Chinese language mode.",
+      "visual_basis": "Source only: elegantbook-en.tex; no rendered document preview in the repository.",
+      "category": "Books and monographs",
+      "collection": "original",
+      "id": "original-books-elegantbook",
+      "variants": [
+        {
+          "label": "original folder",
+          "entry": "books/elegantbook",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "books/kaobook",
+      "title": "kaobook",
+      "summary": "KOMA-Script book and report class built around a usable outer margin.",
+      "when": "Books whose sidenotes, citations, captions, small figures or chapter mini-contents should sit alongside the text.",
+      "look": "Serif main column, a wide second margin and oversized chapter numbers separated by a vertical rule.",
+      "preview": "books/kaobook/examples/minimal_book/main.pdf",
+      "visual_basis": "Rendered existing sample, pages 6 and 8; README for optional features.",
+      "category": "Books and monographs",
+      "collection": "original",
+      "id": "original-books-kaobook",
+      "variants": [
+        {
+          "label": "original folder",
+          "entry": "books/kaobook",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "books/latex-cookbook",
+      "title": "LaTeX Cookbook",
+      "summary": "A complete technical example plus reusable recipes for equations, tables, citations, code, plots and diagrams.",
+      "when": "Look up a specific LaTeX technique or start a technical book with many figures and code examples.",
+      "look": "The bundled component examples show ruled scientific tables, annotated diagrams and figures. The preview is a table, not a book spread.",
+      "preview": "books/latex-cookbook/images/bitmaps/readme/tables.png",
+      "visual_basis": "Existing rendered component example; no complete book PDF in the repository.",
+      "category": "Books and monographs",
+      "collection": "original",
+      "id": "original-books-latex-cookbook",
+      "variants": [
+        {
+          "label": "original folder",
+          "entry": "books/latex-cookbook",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "books/tufte-latex",
+      "title": "Tufte-LaTeX",
+      "summary": "Book and handout classes based on Edward Tufte’s approach to integrating text, graphics and notes.",
+      "when": "Illustrated non-fiction, visual essays or handouts where figures and notes belong in the margin.",
+      "look": "Quiet serif type and a broad side margin with small figures, captions and sidenotes. Large graphics can extend beyond the text column.",
+      "preview": "books/tufte-latex/sample-book.pdf",
+      "visual_basis": "Rendered existing sample, pages 17 and 23.",
+      "category": "Books and monographs",
+      "collection": "original",
+      "id": "original-books-tufte-latex",
+      "variants": [
+        {
+          "label": "original folder",
+          "entry": "books/tufte-latex",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "elsevier-book.zip",
+      "title": "Elsevier book",
+      "summary": "Multi-file book example with front matter, chapters, appendices and several book-layout options.",
+      "when": "Structure a scholarly monograph or edited volume where an Elsevier book model is desired.",
+      "look": "Publisher-style title and contents pages, distinct chapter openers and model-dependent page and heading typography.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Books and monographs",
+      "collection": "original",
+      "id": "original-elsevier-book",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "elsevier-book.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "theses/cleanthesis",
+      "title": "Clean Thesis",
+      "summary": "A thesis design layer with a complete specimen document.",
+      "when": "A modern-looking research thesis where your university permits its own layout.",
+      "look": "Serif body text and generous margins, with a compact sans-serif chapter title, oversized blue chapter number and thin blue vertical rule.",
+      "preview": "theses/cleanthesis/my-thesis.pdf",
+      "visual_basis": "Rendered existing thesis specimen, page 11.",
+      "category": "Theses and dissertations",
+      "collection": "original",
+      "id": "original-theses-cleanthesis",
+      "variants": [
+        {
+          "label": "original folder",
+          "entry": "theses/cleanthesis",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "theses/hagenberg-thesis",
+      "title": "Hagenberg Thesis",
+      "summary": "English/German thesis, proposal and internship-report classes with tutorials and university front-page themes.",
+      "when": "Hagenberg/FH Upper Austria workflows, or a documented reference for English and German thesis formatting.",
+      "look": "The manual has conventional serif pages, running section headings and tables. Final thesis covers are theme-dependent.",
+      "preview": "theses/hagenberg-thesis/doc/hagenberg-thesis.pdf",
+      "visual_basis": "Rendered existing package manual, pages 14–15; not a sample thesis cover.",
+      "category": "Theses and dissertations",
+      "collection": "original",
+      "id": "original-theses-hagenberg-thesis",
+      "variants": [
+        {
+          "label": "original folder",
+          "entry": "theses/hagenberg-thesis",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "masters-doctoral-thesis.zip",
+      "title": "Master's or doctoral thesis",
+      "summary": "Stock book-class scaffold with declaration, abstract, lists, separate chapters and appendix files.",
+      "when": "Start a long thesis when the institution permits a generic LaTeX scaffold.",
+      "look": "A4, two-sided serif book layout with formal front matter, opening-page chapter titles and appendices.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Theses and dissertations",
+      "collection": "original",
+      "id": "original-masters-doctoral-thesis",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "masters-doctoral-thesis.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "stanford-thesis.zip",
+      "title": "Stanford-style thesis",
+      "summary": "Legacy suthesis-2e example with committee information, abstract and separate thesis chapters.",
+      "when": "Inspect a Stanford-style academic manuscript; check current requirements before using it for submission.",
+      "look": "Formal title and preface pages followed by conventional 12-point thesis chapters, with bibliography at the end.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Theses and dissertations",
+      "collection": "original",
+      "id": "original-stanford-thesis",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "stanford-thesis.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "papers/acmart",
+      "title": "ACM acmart",
+      "summary": "The Association for Computing Machinery’s article class, with manuscript, journal and conference variants.",
+      "when": "ACM submissions: select the exact class option mandated by the venue.",
+      "look": "The sigconf example pairs a full-width title and author block with tight, two-column serif text, a teaser figure and ACM publication metadata.",
+      "preview": "papers/acmart/samples/sigconf.pdf",
+      "visual_basis": "Rendered existing conference sample, page 1.",
+      "category": "Papers and proceedings",
+      "collection": "original",
+      "id": "original-papers-acmart",
+      "variants": [
+        {
+          "label": "original folder",
+          "entry": "papers/acmart",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "papers/elegantpaper",
+      "title": "ElegantPaper",
+      "summary": "Standard-article-based working-paper class with English and Chinese language conventions.",
+      "when": "A departmental or independent draft, especially in economics, with no publisher-specific requirements.",
+      "look": "The English source specifies an 11-point article with title and affiliations, abstract, keywords and a section hierarchy.",
+      "visual_basis": "Source only: elegantpaper-en.tex; no rendered document preview in the repository.",
+      "category": "Papers and proceedings",
+      "collection": "original",
+      "id": "original-papers-elegantpaper",
+      "variants": [
+        {
+          "label": "original folder",
+          "entry": "papers/elegantpaper",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "acs-publications.zip",
+      "title": "ACS chemistry article",
+      "summary": "achemso manuscript with a JACS-style journal preset, an experimental section and a sample bibliography.",
+      "when": "Start a chemistry manuscript when the target ACS journal accepts this class; check its latest author instructions.",
+      "look": "Academic article with a prominent title and author block, abstract and conventional scientific section hierarchy.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Papers and proceedings",
+      "collection": "original",
+      "id": "original-acs-publications",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "acs-publications.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "amsart.zip",
+      "title": "AMS mathematics article",
+      "summary": "AMS article with theorem examples and a bibliography.",
+      "when": "Draft a proof-oriented paper or notes in the AMS house style.",
+      "look": "Restrained serif mathematics layout with numbered results, distinct proof text and a compact author block.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Papers and proceedings",
+      "collection": "original",
+      "id": "original-amsart",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "amsart.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "amsproc-proceedings.zip",
+      "title": "AMS proceedings paper",
+      "summary": "amsproc example with preliminaries, a main result and bibliography.",
+      "when": "Prepare a mathematics proceedings contribution when the editor specifies the AMS class.",
+      "look": "Compact serif proceedings style with a conventional title and numbered theorem structure.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Papers and proceedings",
+      "collection": "original",
+      "id": "original-amsproc-proceedings",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "amsproc-proceedings.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "apa7.zip",
+      "title": "APA 7 journal article",
+      "summary": "APA 7 sample in the journal layout, not the student-paper layout.",
+      "when": "Mock up a psychology or social-science paper in journal style; use the intended variant when a course or publisher specifies one.",
+      "look": "Two columns, running head and APA-style section and citation conventions.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Papers and proceedings",
+      "collection": "original",
+      "id": "original-apa7",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "apa7.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "arxiv-style.zip",
+      "title": "arXiv-style preprint",
+      "summary": "Independent, NeurIPS-derived arxiv.sty applied to an ordinary article with abstract, keywords and references.",
+      "when": "Circulate a technical preprint or working paper without adopting a journal's house style; not an arXiv requirement.",
+      "look": "Single-column technical manuscript with a prominent ruled title area, grouped affiliations and numbered sections.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Papers and proceedings",
+      "collection": "original",
+      "id": "original-arxiv-style",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "arxiv-style.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "elsarticle-academic-journal.zip",
+      "title": "Elsevier journal article",
+      "summary": "elsarticle sample in 5p two-column mode with a sample bibliography.",
+      "when": "Draft an article for a venue that calls for an Elsevier layout; change the class options to match its requirements.",
+      "look": "Compact two-column Times-like layout below article front matter and an abstract.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Papers and proceedings",
+      "collection": "original",
+      "id": "original-elsarticle-academic-journal",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "elsarticle-academic-journal.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "ieee.zip",
+      "title": "IEEE conference paper",
+      "summary": "IEEEtran conference-mode sample with abstract, results and references.",
+      "when": "Prepare an engineering or computing conference manuscript when the venue calls for IEEE style.",
+      "look": "Dense two-column conference layout with a wide title and author area; compact headings and numbered references.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Papers and proceedings",
+      "collection": "original",
+      "id": "original-ieee",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "ieee.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "mla-paper.zip",
+      "title": "MLA 9 paper",
+      "summary": "Student essay example with MLA 9 heading conventions and a manually formatted Works Cited section.",
+      "when": "Submit a literature or other humanities essay that calls for MLA paper formatting.",
+      "look": "Double-spaced Times-like text, left-aligned identity block, plain centred title, surname/page header and hanging bibliography indents.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Papers and proceedings",
+      "collection": "original",
+      "id": "original-mla-paper",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "mla-paper.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "simple-article.zip",
+      "title": "Simple mathematical article",
+      "summary": "General technical article with theorem, algorithm, figure, appendix and citation examples.",
+      "when": "Share a mathematical draft or lightweight paper when no publisher layout is required.",
+      "look": "Plain A4, one-inch margins, theorem and proof typography, and a CC BY-SA footer from the downloaded example.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Papers and proceedings",
+      "collection": "original",
+      "id": "original-simple-article",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "simple-article.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "amurmaple-beamer.zip",
+      "title": "Amurmaple slides",
+      "summary": "Amurmaple-theme deck demo with an agenda, results table and phased rollout slide.",
+      "when": "Present a project update or experiment with a mix of bullets, data and comparisons.",
+      "look": "Colour-accented Beamer theme; the sample includes table and side-by-side content layouts.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Slides and posters",
+      "collection": "original",
+      "id": "original-amurmaple-beamer",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "amurmaple-beamer.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "arguelles-beamer.zip",
+      "title": "Argüelles slides",
+      "summary": "Argüelles-themed talk about scientific typography, with table and comparison examples.",
+      "when": "Present a content-heavy seminar or teaching talk when readability matters more than decoration.",
+      "look": "Understated typographic theme with clear text hierarchy; the sample illustrates a two-column Do/Avoid comparison.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Slides and posters",
+      "collection": "original",
+      "id": "original-arguelles-beamer",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "arguelles-beamer.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "jambro-beamer.zip",
+      "title": "Jambro annotation slides",
+      "summary": "Field-survey presentation with highlighted text, memo callouts and handwritten-style notes.",
+      "when": "Teach, review or explain findings where annotations are a meaningful part of the presentation.",
+      "look": "Blue-toned headings on white, pale callout bubbles, yellow highlighting and notebook-like asides.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Slides and posters",
+      "collection": "original",
+      "id": "original-jambro-beamer",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "jambro-beamer.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "simpleplus-beamer.zip",
+      "title": "SimplePlus slides",
+      "summary": "Minimal Beamer deck with an agenda, timeline table and two-column help slide.",
+      "when": "Deliver a concise technical briefing or release walkthrough where slides should not compete with content.",
+      "look": "Simple theme with distinct title and section pages; example alternates short lists, tables and paired blocks.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Slides and posters",
+      "collection": "original",
+      "id": "original-simpleplus-beamer",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "simpleplus-beamer.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "scientific-poster-klb2.zip",
+      "title": "KLB2 scientific poster",
+      "summary": "A0 Beamerposter example with modular sections, an explanatory graphic and numerical results.",
+      "when": "Present methods and findings on a poster legible at a conference session.",
+      "look": "Full-width navy headline band over three columns of white panels, with navy headings and warm accent colour.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Slides and posters",
+      "collection": "original",
+      "id": "original-scientific-poster-klb2",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "scientific-poster-klb2.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "teaching/econlatex",
+      "title": "EconLaTeX",
+      "summary": "Reusable economics-course wrappers for notes, recap sheets, exercises, sections and exams.",
+      "when": "A course with recurring lecture and unit labels; use the companion master setup rather than compiling individual fragments.",
+      "look": "The sources specify course mastheads, ruled summary notices, numbered exercise lists and optional navy marks for solutions.",
+      "visual_basis": "Source only: ExamTemplate.tex and LectureSummaryTemplate.tex; no rendered document preview in the repository.",
+      "category": "Teaching and assessments",
+      "collection": "original",
+      "id": "original-teaching-econlatex",
+      "variants": [
+        {
+          "label": "original folder",
+          "entry": "teaching/econlatex",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "teaching/elegantnote",
+      "title": "ElegantNote",
+      "summary": "English/Chinese note-taking class with reading presets for tablets, screens and print.",
+      "when": "Shareable study notes with equations or figures, especially for screen-first reading.",
+      "look": "The English source selects a pale-blue background, blue accents, a centred logo and large type on a 4:3 page. A4 is also available.",
+      "visual_basis": "Source only: elegantnote-en.tex; no rendered document preview in the repository.",
+      "category": "Teaching and assessments",
+      "collection": "original",
+      "id": "original-teaching-elegantnote",
+      "variants": [
+        {
+          "label": "original folder",
+          "entry": "teaching/elegantnote",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "teaching/exam",
+      "title": "exam document class",
+      "summary": "Documented assessment class for nested questions, marks, grading tables and switchable solutions.",
+      "when": "Student exam and answer-key PDFs generated from the same source, with controlled writing space.",
+      "look": "Worked examples in the guide show straightforward serif exam sheets, numbered questions, point values and blank or ruled answer areas.",
+      "preview": "teaching/exam/examdoc.pdf",
+      "visual_basis": "Existing rendered examples in the guide, pages 7–8 and 11.",
+      "category": "Teaching and assessments",
+      "collection": "original",
+      "id": "original-teaching-exam",
+      "variants": [
+        {
+          "label": "original folder",
+          "entry": "teaching/exam",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "teaching/kyleyhw-templates",
+      "title": "Kyleyhw’s lecture and exercise templates",
+      "summary": "Instructor and student notes, linked exercises and mark schemes, plus a separate CV example.",
+      "when": "Teaching notes organised around learning objectives and examples, or worksheets with navigable answers.",
+      "look": "A blue title and short metadata line on an uncluttered cover; later pages use serif text, subtle rules and bold lead-ins.",
+      "preview": "teaching/kyleyhw-templates/lecture-notes/template.pdf",
+      "visual_basis": "Rendered existing lecture sample, pages 1 and 3; README for the other variants.",
+      "category": "Teaching and assessments",
+      "collection": "original",
+      "id": "original-teaching-kyleyhw-templates",
+      "variants": [
+        {
+          "label": "original folder",
+          "entry": "teaching/kyleyhw-templates",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "exam-lite.zip",
+      "title": "Exam Lite",
+      "summary": "Timed algorithms exam example with instructions, marks and writing space.",
+      "when": "Prepare a printable exam or midterm, including point values and candidate instructions.",
+      "look": "Logoless front matter with exam metadata and instructions; numbered questions show marks and leave room for written answers.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Teaching and assessments",
+      "collection": "original",
+      "id": "original-exam-lite",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "exam-lite.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "fphw-assignment.zip",
+      "title": "FPHW assignment",
+      "summary": "Worked rotational dynamics problem set with course metadata and solution sections.",
+      "when": "Prepare or submit STEM homework with displayed derivations and conceptual prompts.",
+      "look": "Course/title block, boxed question statements and worked equations separated by visible solution headings.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Teaching and assessments",
+      "collection": "original",
+      "id": "original-fphw-assignment",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "fphw-assignment.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "math-homework.zip",
+      "title": "Mathematics homework",
+      "summary": "Artem Mavrin's homework class with course metadata, stated problems and worked linear algebra proofs.",
+      "when": "Write proof-based problem sets with clearly separated questions and solutions.",
+      "look": "Course and assignment information in the opening header, followed by numbered problems, displayed equations and QED markers.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Teaching and assessments",
+      "collection": "original",
+      "id": "original-math-homework",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "math-homework.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "reports/lab-report",
+      "title": "Lab Report",
+      "summary": "Editable experiment-report starter with a worked digital-logic report and BibTeX references.",
+      "when": "Course labs where purpose, procedure, results, diagrams and equations need a compact structure.",
+      "look": "Centred course and experiment headings, numbered serif sections, and sample result pages that pair colour-coded diagrams with equations.",
+      "preview": "reports/lab-report/files/lab-report/BBM233_EXPERIMENT_3.pdf",
+      "visual_basis": "Rendered existing worked report, pages 1 and 4.",
+      "category": "Reports",
+      "collection": "original",
+      "id": "original-reports-lab-report",
+      "variants": [
+        {
+          "label": "original folder",
+          "entry": "reports/lab-report",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "corporate-quarterly-financial-statement.zip",
+      "title": "Quarterly financial statement",
+      "summary": "Quarterly management report with indicators, financial tables, cash bridge and outlook.",
+      "when": "Build an internal finance pack or sample investor update; not a substitute for required filings.",
+      "look": "Chaptered report with navy and green accents, subdued tinted panels and tabular financial data.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Reports",
+      "collection": "original",
+      "id": "original-corporate-quarterly-financial-statement",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "corporate-quarterly-financial-statement.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "general/moderncv",
+      "title": "moderncv",
+      "summary": "Customisable CV and matching cover-letter class with multiple styles, colours and icon choices.",
+      "when": "A cohesive application suite with structured education and experience entries.",
+      "look": "The included source selects an A4 sans-serif contemporary CV in cerulean, with a contact header and tighter margins. Other styles can be selected.",
+      "preview": "general/moderncv/manual/moderncv_userguide.pdf",
+      "visual_basis": "Source and existing option guide; the link is a guide, not a sample CV.",
+      "category": "CVs, letters, and front matter",
+      "collection": "original",
+      "id": "original-general-moderncv",
+      "variants": [
+        {
+          "label": "original folder",
+          "entry": "general/moderncv",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "cover-letter-simple.zip",
+      "title": "Simple cover letter",
+      "summary": "Short job-application letter with editable sender details and prompts for relevant achievements.",
+      "when": "Send a tailored job or internship application letter.",
+      "look": "Spare business-letter layout with a forest-green sender name, generous margins and a standard closing.",
+      "visual_basis": "Source only; not previewed",
+      "category": "CVs, letters, and front matter",
+      "collection": "original",
+      "id": "original-cover-letter-simple",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "cover-letter-simple.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "professional-formal-letter.zip",
+      "title": "Professional formal letter",
+      "summary": "KOMA-Script business letter with sender contacts, recipient address and subject.",
+      "when": "Send a formal business request or administrative letter where postal alignment matters.",
+      "look": "DIN-style sender and recipient placement, a prominent subject line and margin folding marks.",
+      "visual_basis": "Source only; not previewed",
+      "category": "CVs, letters, and front matter",
+      "collection": "original",
+      "id": "original-professional-formal-letter",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "professional-formal-letter.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "recommendation-formal-letter.zip",
+      "title": "Formal recommendation letter",
+      "summary": "Sample referee's letter to a fellowship selection committee.",
+      "when": "Write a reference that connects first-hand examples to an academic or professional opportunity.",
+      "look": "Traditional letter layout with address and signature blocks, broad margins and neutral body typography.",
+      "visual_basis": "Source only; not previewed",
+      "category": "CVs, letters, and front matter",
+      "collection": "original",
+      "id": "original-recommendation-formal-letter",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "recommendation-formal-letter.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "academic-title-page.zip",
+      "title": "Academic title page",
+      "summary": "Standalone academic title page using the standard article class and titling.",
+      "when": "Give a course paper, project or report a separate cover without changing its body layout.",
+      "look": "Centred bold title, smaller author and affiliation lines, then the date; the contents start on a new page.",
+      "visual_basis": "Source only; not previewed",
+      "category": "CVs, letters, and front matter",
+      "collection": "original",
+      "id": "original-academic-title-page",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "academic-title-page.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "classic-lined-title-page.zip",
+      "title": "Classic lined preprint masthead",
+      "summary": "A preprint front matter example using hep-title and titling, with author affiliations and an abstract.",
+      "when": "Give a lab working paper or physics preprint a series identity while keeping an article body.",
+      "look": "Centred small-caps series line framed by thin rules, followed by a conventional scientific title and author block.",
+      "visual_basis": "Source only; not previewed",
+      "category": "CVs, letters, and front matter",
+      "collection": "original",
+      "id": "original-classic-lined-title-page",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "classic-lined-title-page.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "dortmund-title-page-starter.zip",
+      "title": "Dortmund-style project cover",
+      "summary": "Adaptable project cover and follow-on document information page, drawn in TikZ.",
+      "when": "Give a portfolio piece or project report a stronger cover; not a university submission form.",
+      "look": "Full navy cover, gold band across the top, white title text and a short vertical rule; plain second page.",
+      "visual_basis": "Source only; not previewed",
+      "category": "CVs, letters, and front matter",
+      "collection": "original",
+      "id": "original-dortmund-title-page-starter",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "dortmund-title-page-starter.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "mixed/rashidtalha-templates",
+      "title": "Rashid Talha’s LaTeX templates",
+      "summary": "Article, book, notes, letter and Beamer classes, plus maths and physics macros.",
+      "when": "Penrose for an essay, Salam for sidenotes, Cauchy for a longer report, or Dulmen/Trieste for slides.",
+      "look": "Design varies by class. Penrose has a centred title and author block, wide white margins and numbered serif headings.",
+      "preview": "mixed/rashidtalha-templates/classes-active/penrose/main.pdf",
+      "visual_basis": "Rendered Penrose example, page 1; README for the alternatives.",
+      "category": "Mixed collections and other examples",
+      "collection": "original",
+      "id": "original-mixed-rashidtalha-templates",
+      "variants": [
+        {
+          "label": "original folder",
+          "entry": "mixed/rashidtalha-templates",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "mixed/wisdomfusion",
+      "title": "WisdomFusion’s XeLaTeX templates",
+      "summary": "Chinese and English typesetting examples for programming books, technical tutorials and notes.",
+      "when": "Programming texts with lots of code and callouts. Check font rights and replace any fonts you cannot redistribute.",
+      "look": "The book mixes Chinese prose and Latin identifiers, with a ruled chapter opener and framed, syntax-coloured listings.",
+      "preview": "mixed/wisdomfusion/progbookcn/book-sample.pdf",
+      "visual_basis": "Rendered existing book sample, pages 11 and 13; README flags bundled font restrictions.",
+      "category": "Mixed collections and other examples",
+      "collection": "original",
+      "id": "original-mixed-wisdomfusion",
+      "variants": [
+        {
+          "label": "original folder",
+          "entry": "mixed/wisdomfusion",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "cuisine-recipe-steps.zip",
+      "title": "Step-by-step recipe sheet",
+      "summary": "Recipe card example with ingredients aligned to the instructions that use them.",
+      "when": "Share a short recipe or a set of instructions where readers should not have to look back to an ingredients page.",
+      "look": "Ingredients and quantities sit beside the relevant method steps; recipe headings give servings and cooking time.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Mixed collections and other examples",
+      "collection": "original",
+      "id": "original-cuisine-recipe-steps",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "cuisine-recipe-steps.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "newspaper.zip",
+      "title": "Community newspaper",
+      "summary": "Newspaper-style community issue with masthead metadata, bylines and a data table.",
+      "when": "Design a community paper or a news-style report where issue identity and bylines matter.",
+      "look": "Traditional masthead above a compact three-column body with headlines, bylines and editorial subheads.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Mixed collections and other examples",
+      "collection": "original",
+      "id": "original-newspaper",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "newspaper.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "pretty-recipe-cookbook.zip",
+      "title": "Pretty Recipe cookbook",
+      "summary": "Chaptered collection with recipe attribution, cook/prep time, ingredients and numbered method.",
+      "when": "Collect family recipes or assemble a compact themed cookbook rather than a single recipe sheet.",
+      "look": "Half-letter pages, linked contents and chapter dividers; each recipe includes a structured ingredients area and an oven-temperature callout where applicable.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Mixed collections and other examples",
+      "collection": "original",
+      "id": "original-pretty-recipe-cookbook",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "pretty-recipe-cookbook.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    },
+    {
+      "path": "short-three-column-newsletter.zip",
+      "title": "Short three-column newsletter",
+      "summary": "Local association bulletin with edition metadata, a full-width lead story and short follow-up pieces.",
+      "when": "Publish a compact club, school or neighbourhood update that readers can scan quickly.",
+      "look": "Green masthead and rule, a full-width lead, then three narrow columns separated by thin vertical rules.",
+      "visual_basis": "Source only; not previewed",
+      "category": "Mixed collections and other examples",
+      "collection": "original",
+      "id": "original-short-three-column-newsletter",
+      "variants": [
+        {
+          "label": "original archive",
+          "entry": "short-three-column-newsletter.zip",
+          "engines": [],
+          "verified": false,
+          "build_status": "Engine and fresh build not verified in this index."
+        }
+      ]
+    }
+  ],
+  "library": "winstonhuangHZ/latex-templates",
+  "path_base": "library repository root"
+}

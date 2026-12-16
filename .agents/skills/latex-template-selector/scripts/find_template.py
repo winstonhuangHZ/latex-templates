@@ -1,0 +1,76 @@
+"""Offline shortlist for the bundled template index. Does not build or fetch files."""
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+import re
+import unicodedata
+
+INDEX = Path(__file__).resolve().parents[1] / "references" / "template-index.json"
+ENGINES = ("pdflatex", "xelatex", "lualatex")
+STOP = {"a", "an", "and", "for", "in", "of", "the", "to", "use", "with", "template", "latex"}
+
+
+def terms(text):
+    cleaned = "".join(ch for ch in unicodedata.normalize("NFKD", text.casefold())
+                      if not unicodedata.combining(ch))
+    words = set(re.findall(r"[a-z0-9]+", cleaned)) - STOP
+    for chunk in re.findall(r"[\u3400-\u9fff]+", cleaned):
+        words.update([chunk] if len(chunk) < 2 else [chunk[i:i+2] for i in range(len(chunk)-1)])
+    return words
+
+
+def recommend(rows, query="", category=None, engines=(), verified_only=False,
+              limit=5, template_id=None):
+    query_terms = terms(query)
+    matches = []
+    for row in rows:
+        if template_id and row["id"] != template_id:
+            continue
+        if category and not terms(category) <= terms(row["category"]):
+            continue
+        variants = row["variants"]
+        if engines or verified_only:
+            variants = [
+                v for v in variants
+                if set(engines) <= {e.casefold() for e in v["engines"]}
+                and (not verified_only or v["verified"])
+            ]
+            if not variants:
+                continue
+        by_field = [(6, row["title"] + " " + row["id"]),
+                    (3, row["summary"] + " " + row["when"]),
+                    (2, row["category"]),
+                    (1, row["look"])]
+        score = sum(weight * len(query_terms & terms(field)) for weight, field in by_field)
+        if query_terms and score == 0 and not template_id:
+            continue
+        if query_terms:
+            score += 2 * max(0, len(query_terms & terms(" ".join(f for _, f in by_field))) - 1)
+        matches.append((score, row["collection"] == "curated", row["title"].casefold(),
+                        {**row, "variants": variants}))
+    matches.sort(key=lambda x: (-x[0], -int(x[1]), x[2]))
+    return [x[3] for x in matches[:limit]]
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("query", nargs="?", default="", help="Brief keywords or Chinese text")
+    p.add_argument("--id", dest="template_id", help="Exact index ID")
+    p.add_argument("--category", help="Words from the document category")
+    p.add_argument("--engine", type=str.casefold, choices=ENGINES, action="append", default=[],
+                   help="Repeat to require every selected engine in one variant")
+    p.add_argument("--verified-only", action="store_true", help="Require a local smoke-tested variant")
+    p.add_argument("--limit", type=int, default=5)
+    args = p.parse_args()
+    if not 1 <= args.limit <= 20:
+        p.error("--limit must be between 1 and 20; read the index for the full corpus")
+    items = json.loads(INDEX.read_text(encoding="utf-8"))["templates"]
+    results = recommend(items, args.query, args.category, args.engine,
+                        args.verified_only, args.limit, args.template_id)
+    print(json.dumps(results, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()

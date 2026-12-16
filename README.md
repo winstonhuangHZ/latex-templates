@@ -4,6 +4,12 @@ A collection of existing LaTeX templates with source files, real examples and in
 
 [Template selection guide](catalog/choosing.md) · [Original collection](catalog/original-collection.md) · [Machine-readable catalogue](catalog/templates.json)
 
+## For agents
+
+Use [`$latex-template-selector`](.agents/skills/latex-template-selector/SKILL.md) when starting a LaTeX document rather than designing a new template. The [agent index](.agents/skills/latex-template-selector/references/template-index.json) covers 66 templates with their purpose, use case, appearance, sample links and build evidence.
+
+The skill lives in `.agents/skills/` for project discovery. If you copy the skill into another project, keep its index and search script together and point the agent at an authorised checkout of this library for source files.
+
 ## Curated additions
 
 Each folder records the upstream revision, licence, sample entry point and build status. Source bundles are kept separately from generated previews. Copy a template to your own project before you edit it.
