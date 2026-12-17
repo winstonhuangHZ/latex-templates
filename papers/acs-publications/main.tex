@@ -1,0 +1,74 @@
+%% ACS Publications starter — achemso document class.
+%%
+%% achemso is NOT included in this download: it ships with every modern TeX
+%% distribution (and with latextemplates.com's compiler), so bundling a copy
+%% would only risk pinning you to an older version than your own system
+%% already has.
+%%
+%% Class documentation: texdoc achemso   |   https://ctan.org/pkg/achemso
+%% Licence: achemso is LPPL-1.3c, (c) Joseph Wright.
+%%
+%% The `journal' option below selects the target ACS journal's abbreviation
+%% (used for citation style and some formatting defaults) — see the achemso
+%% documentation for the full list of six-letter CODEN codes. `journal=achemso`
+%% works generically for any ACS journal if you do not yet know your target.
+\documentclass[journal=jacsat,manuscript=article]{achemso}
+
+\usepackage[T1]{fontenc}
+
+%% Author list and affiliations. \altaffiliation, \email and \phone attach to
+%% the PRECEDING \author. \affiliation applies to every author since the last
+%% \affiliation, so co-authors at the same institution do not need to repeat it.
+\author{Ada Lovelace}
+\affiliation[Analytical Engines Laboratory]{Department of Chemistry, Institute of Analytical Engines, London, United Kingdom}
+\email{ada.lovelace@example.edu}
+
+\author{Second Author}
+\affiliation[Another University]{Department of Chemistry, Another University, Springfield, USA}
+
+\alsoaffiliation[Analytical Engines Laboratory]{Department of Chemistry, Institute of Analytical Engines, London, United Kingdom}
+
+\title{Your Title Here}
+
+\abbreviations{IR,NMR,UV}
+\keywords{first keyword, second keyword, third keyword}
+
+\begin{document}
+
+\begin{abstract}
+  Replace this with your abstract. A good abstract states the problem, what
+  you did, and what you found --- in that order, and without citations.
+\end{abstract}
+
+\section{Introduction}
+Start here. Cite things like this~\cite{knuth1984texbook}.
+
+\section{Experimental Section}
+Describe your materials and methods.
+
+\section{Results and Discussion}
+\begin{table}
+  \caption{A caption goes above the table.}
+  \label{tab:example}
+  \begin{tabular}{lrr}
+    \hline
+    Condition & Count & Rate \\
+    \hline
+    Baseline  & 120   & 0.42 \\
+    Ours      & 118   & 0.71 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+Table~\ref{tab:example} shows the numbers.
+
+\section{Conclusion}
+Say what it means.
+
+\begin{acknowledgement}
+Optional funding and thanks go here.
+\end{acknowledgement}
+
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,65 @@
+%% AMS article starter — amsart document class.
+%%
+%% The amsart class itself is NOT included in this download: it ships with
+%% every modern TeX distribution (and with latextemplates.com's compiler), so
+%% bundling a copy would only risk pinning you to an older version than your
+%% own system already has.
+%%
+%% Class documentation: texdoc amsart   |   https://ctan.org/pkg/amscls
+%% Licence: amsart (part of amscls) is LPPL-1.3c, (c) American Mathematical
+%% Society.
+\documentclass{amsart}
+
+\usepackage{amsmath,amssymb,amsthm}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\title{Your Title Here}
+
+\author{Ada Lovelace}
+\address{Institute of Analytical Engines, London, United Kingdom}
+\email{ada@example.edu}
+
+\author{Second Author}
+\address{Another University, Springfield, USA}
+\email{second@example.org}
+
+\subjclass[2020]{Primary 00A00; Secondary 00A01}
+\keywords{first keyword, second keyword, third keyword}
+
+\begin{document}
+
+\begin{abstract}
+Replace this with your abstract. A good abstract states the problem, what
+you did, and what you found --- in that order, and without citations.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+Start here. Cite things like this~\cite{knuth1984texbook}.
+
+\section{Main results}
+\label{sec:results}
+
+\begin{theorem}
+\label{thm:main}
+State your main result here.
+\end{theorem}
+
+\begin{proof}
+Prove it here.
+\end{proof}
+
+\begin{lemma}
+A supporting lemma, referenced from Theorem~\ref{thm:main}.
+\end{lemma}
+
+\section{Conclusion}
+Say what it means.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+
+\end{document}

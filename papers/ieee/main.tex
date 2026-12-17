@@ -1,0 +1,86 @@
+%% IEEE journal / conference paper — IEEEtran document class.
+%%
+%% IEEEtran is NOT included in this download: it ships with every modern TeX
+%% distribution (and with latextemplates.com's compiler), so bundling a copy
+%% would pin you to an older version than your own system already has.
+%%
+%% Class documentation: texdoc IEEEtran   |   https://ctan.org/pkg/ieeetran
+%% Licence: IEEEtran is LPPL-1.3, (c) Michael Shell.
+%%
+%% Format options:
+%%   conference   IEEE conference proceedings (default here)
+%%   journal      IEEE transactions and journals
+%%   technote     brief technical notes
+%%   peerreview   double-blind review copy with a cover page
+%% Add `draftcls` while writing for double-spaced single-column output.
+\documentclass[conference]{IEEEtran}
+
+\usepackage{amsmath}
+\usepackage{graphicx}
+%% IEEE's own preference for citation handling.
+\usepackage{cite}
+
+\begin{document}
+
+\title{Your Title Here}
+
+%% IEEE puts each author's affiliation inline; blocks are separated by \and.
+\author{
+  \IEEEauthorblockN{Ada Lovelace}
+  \IEEEauthorblockA{
+    \textit{Institute of Analytical Engines} \\
+    London, United Kingdom \\
+    ada@example.edu
+  }
+  \and
+  \IEEEauthorblockN{Second Author}
+  \IEEEauthorblockA{
+    \textit{Another University} \\
+    Springfield, USA \\
+    second@example.org
+  }
+}
+
+\maketitle
+
+\begin{abstract}
+Replace this with your abstract. State the problem, what you did, and what you
+found --- in that order, and without citations.
+\end{abstract}
+
+\begin{IEEEkeywords}
+first keyword, second keyword, third keyword
+\end{IEEEkeywords}
+
+\section{Introduction}
+Start here. Cite things like this~\cite{knuth1984texbook}, and refer to
+Section~\ref{sec:method} by label.
+
+\section{Method}
+\label{sec:method}
+Describe what you did.
+
+\begin{table}[t]
+  \caption{A caption goes above the table.}
+  \label{tab:example}
+  \centering
+  \begin{tabular}{lrr}
+    \hline
+    Condition & Count & Rate \\
+    \hline
+    Baseline  & 120   & 0.42 \\
+    Ours      & 118   & 0.71 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\section{Results}
+Table~\ref{tab:example} shows the numbers.
+
+\section{Conclusion}
+Say what it means.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

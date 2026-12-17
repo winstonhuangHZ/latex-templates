@@ -4,6 +4,10 @@ A collection of existing LaTeX templates with source files, real examples and in
 
 [Template selection guide](catalog/choosing.md) · [Original collection](catalog/original-collection.md) · [Machine-readable catalogue](catalog/templates.json)
 
+## Browse the original templates
+
+All 31 original root ZIPs are now editable folders. Browse [books](books/), [theses](theses/), [papers](papers/), [slides](presentations/), [posters](posters/), [teaching](teaching/), [reports](reports/), [general templates](general/), [recipes](recipes/), or [editorial layouts](editorial/). The [original collection](catalog/original-collection.md) links directly to each starting file.
+
 ## For agents
 
 Use [`$latex-template-selector`](.agents/skills/latex-template-selector/SKILL.md) when starting a LaTeX document rather than designing a new template. The [agent index](.agents/skills/latex-template-selector/references/template-index.json) covers 66 templates with their purpose, use case, appearance, sample links and build evidence.

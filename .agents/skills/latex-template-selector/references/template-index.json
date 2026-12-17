@@ -624,7 +624,7 @@
       ]
     },
     {
-      "path": "elsevier-book.zip",
+      "path": "books/elsevier-book",
       "title": "Elsevier book",
       "summary": "Multi-file book example with front matter, chapters, appendices and several book-layout options.",
       "when": "Structure a scholarly monograph or edited volume where an Elsevier book model is desired.",
@@ -635,8 +635,8 @@
       "id": "original-elsevier-book",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "elsevier-book.zip",
+          "label": "extracted original source",
+          "entry": "books/elsevier-book/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -686,7 +686,7 @@
       ]
     },
     {
-      "path": "masters-doctoral-thesis.zip",
+      "path": "theses/masters-doctoral-thesis",
       "title": "Master's or doctoral thesis",
       "summary": "Stock book-class scaffold with declaration, abstract, lists, separate chapters and appendix files.",
       "when": "Start a long thesis when the institution permits a generic LaTeX scaffold.",
@@ -697,8 +697,8 @@
       "id": "original-masters-doctoral-thesis",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "masters-doctoral-thesis.zip",
+          "label": "extracted original source",
+          "entry": "theses/masters-doctoral-thesis/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -706,7 +706,7 @@
       ]
     },
     {
-      "path": "stanford-thesis.zip",
+      "path": "theses/stanford-thesis",
       "title": "Stanford-style thesis",
       "summary": "Legacy suthesis-2e example with committee information, abstract and separate thesis chapters.",
       "when": "Inspect a Stanford-style academic manuscript; check current requirements before using it for submission.",
@@ -717,8 +717,8 @@
       "id": "original-stanford-thesis",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "stanford-thesis.zip",
+          "label": "extracted original source",
+          "entry": "theses/stanford-thesis/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -767,7 +767,7 @@
       ]
     },
     {
-      "path": "acs-publications.zip",
+      "path": "papers/acs-publications",
       "title": "ACS chemistry article",
       "summary": "achemso manuscript with a JACS-style journal preset, an experimental section and a sample bibliography.",
       "when": "Start a chemistry manuscript when the target ACS journal accepts this class; check its latest author instructions.",
@@ -778,8 +778,8 @@
       "id": "original-acs-publications",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "acs-publications.zip",
+          "label": "extracted original source",
+          "entry": "papers/acs-publications/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -787,7 +787,7 @@
       ]
     },
     {
-      "path": "amsart.zip",
+      "path": "papers/amsart",
       "title": "AMS mathematics article",
       "summary": "AMS article with theorem examples and a bibliography.",
       "when": "Draft a proof-oriented paper or notes in the AMS house style.",
@@ -798,8 +798,8 @@
       "id": "original-amsart",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "amsart.zip",
+          "label": "extracted original source",
+          "entry": "papers/amsart/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -807,7 +807,7 @@
       ]
     },
     {
-      "path": "amsproc-proceedings.zip",
+      "path": "papers/amsproc-proceedings",
       "title": "AMS proceedings paper",
       "summary": "amsproc example with preliminaries, a main result and bibliography.",
       "when": "Prepare a mathematics proceedings contribution when the editor specifies the AMS class.",
@@ -818,8 +818,8 @@
       "id": "original-amsproc-proceedings",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "amsproc-proceedings.zip",
+          "label": "extracted original source",
+          "entry": "papers/amsproc-proceedings/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -827,7 +827,7 @@
       ]
     },
     {
-      "path": "apa7.zip",
+      "path": "papers/apa7",
       "title": "APA 7 journal article",
       "summary": "APA 7 sample in the journal layout, not the student-paper layout.",
       "when": "Mock up a psychology or social-science paper in journal style; use the intended variant when a course or publisher specifies one.",
@@ -838,8 +838,8 @@
       "id": "original-apa7",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "apa7.zip",
+          "label": "extracted original source",
+          "entry": "papers/apa7/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -847,7 +847,7 @@
       ]
     },
     {
-      "path": "arxiv-style.zip",
+      "path": "papers/arxiv-style",
       "title": "arXiv-style preprint",
       "summary": "Independent, NeurIPS-derived arxiv.sty applied to an ordinary article with abstract, keywords and references.",
       "when": "Circulate a technical preprint or working paper without adopting a journal's house style; not an arXiv requirement.",
@@ -858,8 +858,8 @@
       "id": "original-arxiv-style",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "arxiv-style.zip",
+          "label": "extracted original source",
+          "entry": "papers/arxiv-style/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -867,7 +867,7 @@
       ]
     },
     {
-      "path": "elsarticle-academic-journal.zip",
+      "path": "papers/elsarticle-academic-journal",
       "title": "Elsevier journal article",
       "summary": "elsarticle sample in 5p two-column mode with a sample bibliography.",
       "when": "Draft an article for a venue that calls for an Elsevier layout; change the class options to match its requirements.",
@@ -878,8 +878,8 @@
       "id": "original-elsarticle-academic-journal",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "elsarticle-academic-journal.zip",
+          "label": "extracted original source",
+          "entry": "papers/elsarticle-academic-journal/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -887,7 +887,7 @@
       ]
     },
     {
-      "path": "ieee.zip",
+      "path": "papers/ieee",
       "title": "IEEE conference paper",
       "summary": "IEEEtran conference-mode sample with abstract, results and references.",
       "when": "Prepare an engineering or computing conference manuscript when the venue calls for IEEE style.",
@@ -898,8 +898,8 @@
       "id": "original-ieee",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "ieee.zip",
+          "label": "extracted original source",
+          "entry": "papers/ieee/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -907,7 +907,7 @@
       ]
     },
     {
-      "path": "mla-paper.zip",
+      "path": "papers/mla-paper",
       "title": "MLA 9 paper",
       "summary": "Student essay example with MLA 9 heading conventions and a manually formatted Works Cited section.",
       "when": "Submit a literature or other humanities essay that calls for MLA paper formatting.",
@@ -918,8 +918,8 @@
       "id": "original-mla-paper",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "mla-paper.zip",
+          "label": "extracted original source",
+          "entry": "papers/mla-paper/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -927,7 +927,7 @@
       ]
     },
     {
-      "path": "simple-article.zip",
+      "path": "papers/simple-article",
       "title": "Simple mathematical article",
       "summary": "General technical article with theorem, algorithm, figure, appendix and citation examples.",
       "when": "Share a mathematical draft or lightweight paper when no publisher layout is required.",
@@ -938,8 +938,8 @@
       "id": "original-simple-article",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "simple-article.zip",
+          "label": "extracted original source",
+          "entry": "papers/simple-article/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -947,7 +947,7 @@
       ]
     },
     {
-      "path": "amurmaple-beamer.zip",
+      "path": "presentations/amurmaple-beamer",
       "title": "Amurmaple slides",
       "summary": "Amurmaple-theme deck demo with an agenda, results table and phased rollout slide.",
       "when": "Present a project update or experiment with a mix of bullets, data and comparisons.",
@@ -958,8 +958,8 @@
       "id": "original-amurmaple-beamer",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "amurmaple-beamer.zip",
+          "label": "extracted original source",
+          "entry": "presentations/amurmaple-beamer/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -967,7 +967,7 @@
       ]
     },
     {
-      "path": "arguelles-beamer.zip",
+      "path": "presentations/arguelles-beamer",
       "title": "Argüelles slides",
       "summary": "Argüelles-themed talk about scientific typography, with table and comparison examples.",
       "when": "Present a content-heavy seminar or teaching talk when readability matters more than decoration.",
@@ -978,8 +978,8 @@
       "id": "original-arguelles-beamer",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "arguelles-beamer.zip",
+          "label": "extracted original source",
+          "entry": "presentations/arguelles-beamer/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -987,7 +987,7 @@
       ]
     },
     {
-      "path": "jambro-beamer.zip",
+      "path": "presentations/jambro-beamer",
       "title": "Jambro annotation slides",
       "summary": "Field-survey presentation with highlighted text, memo callouts and handwritten-style notes.",
       "when": "Teach, review or explain findings where annotations are a meaningful part of the presentation.",
@@ -998,8 +998,8 @@
       "id": "original-jambro-beamer",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "jambro-beamer.zip",
+          "label": "extracted original source",
+          "entry": "presentations/jambro-beamer/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -1007,7 +1007,7 @@
       ]
     },
     {
-      "path": "simpleplus-beamer.zip",
+      "path": "presentations/simpleplus-beamer",
       "title": "SimplePlus slides",
       "summary": "Minimal Beamer deck with an agenda, timeline table and two-column help slide.",
       "when": "Deliver a concise technical briefing or release walkthrough where slides should not compete with content.",
@@ -1018,8 +1018,8 @@
       "id": "original-simpleplus-beamer",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "simpleplus-beamer.zip",
+          "label": "extracted original source",
+          "entry": "presentations/simpleplus-beamer/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -1027,7 +1027,7 @@
       ]
     },
     {
-      "path": "scientific-poster-klb2.zip",
+      "path": "posters/scientific-poster-klb2",
       "title": "KLB2 scientific poster",
       "summary": "A0 Beamerposter example with modular sections, an explanatory graphic and numerical results.",
       "when": "Present methods and findings on a poster legible at a conference session.",
@@ -1038,8 +1038,8 @@
       "id": "original-scientific-poster-klb2",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "scientific-poster-klb2.zip",
+          "label": "extracted original source",
+          "entry": "posters/scientific-poster-klb2/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -1129,7 +1129,7 @@
       ]
     },
     {
-      "path": "exam-lite.zip",
+      "path": "teaching/exam-lite",
       "title": "Exam Lite",
       "summary": "Timed algorithms exam example with instructions, marks and writing space.",
       "when": "Prepare a printable exam or midterm, including point values and candidate instructions.",
@@ -1140,8 +1140,8 @@
       "id": "original-exam-lite",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "exam-lite.zip",
+          "label": "extracted original source",
+          "entry": "teaching/exam-lite/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -1149,7 +1149,7 @@
       ]
     },
     {
-      "path": "fphw-assignment.zip",
+      "path": "teaching/fphw-assignment",
       "title": "FPHW assignment",
       "summary": "Worked rotational dynamics problem set with course metadata and solution sections.",
       "when": "Prepare or submit STEM homework with displayed derivations and conceptual prompts.",
@@ -1160,8 +1160,8 @@
       "id": "original-fphw-assignment",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "fphw-assignment.zip",
+          "label": "extracted original source",
+          "entry": "teaching/fphw-assignment/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -1169,7 +1169,7 @@
       ]
     },
     {
-      "path": "math-homework.zip",
+      "path": "teaching/math-homework",
       "title": "Mathematics homework",
       "summary": "Artem Mavrin's homework class with course metadata, stated problems and worked linear algebra proofs.",
       "when": "Write proof-based problem sets with clearly separated questions and solutions.",
@@ -1180,8 +1180,8 @@
       "id": "original-math-homework",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "math-homework.zip",
+          "label": "extracted original source",
+          "entry": "teaching/math-homework/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -1210,7 +1210,7 @@
       ]
     },
     {
-      "path": "corporate-quarterly-financial-statement.zip",
+      "path": "reports/corporate-quarterly-financial-statement",
       "title": "Quarterly financial statement",
       "summary": "Quarterly management report with indicators, financial tables, cash bridge and outlook.",
       "when": "Build an internal finance pack or sample investor update; not a substitute for required filings.",
@@ -1221,8 +1221,8 @@
       "id": "original-corporate-quarterly-financial-statement",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "corporate-quarterly-financial-statement.zip",
+          "label": "extracted original source",
+          "entry": "reports/corporate-quarterly-financial-statement/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -1251,7 +1251,7 @@
       ]
     },
     {
-      "path": "cover-letter-simple.zip",
+      "path": "general/cover-letter-simple",
       "title": "Simple cover letter",
       "summary": "Short job-application letter with editable sender details and prompts for relevant achievements.",
       "when": "Send a tailored job or internship application letter.",
@@ -1262,8 +1262,8 @@
       "id": "original-cover-letter-simple",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "cover-letter-simple.zip",
+          "label": "extracted original source",
+          "entry": "general/cover-letter-simple/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -1271,7 +1271,7 @@
       ]
     },
     {
-      "path": "professional-formal-letter.zip",
+      "path": "general/professional-formal-letter",
       "title": "Professional formal letter",
       "summary": "KOMA-Script business letter with sender contacts, recipient address and subject.",
       "when": "Send a formal business request or administrative letter where postal alignment matters.",
@@ -1282,8 +1282,8 @@
       "id": "original-professional-formal-letter",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "professional-formal-letter.zip",
+          "label": "extracted original source",
+          "entry": "general/professional-formal-letter/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -1291,7 +1291,7 @@
       ]
     },
     {
-      "path": "recommendation-formal-letter.zip",
+      "path": "general/recommendation-formal-letter",
       "title": "Formal recommendation letter",
       "summary": "Sample referee's letter to a fellowship selection committee.",
       "when": "Write a reference that connects first-hand examples to an academic or professional opportunity.",
@@ -1302,8 +1302,8 @@
       "id": "original-recommendation-formal-letter",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "recommendation-formal-letter.zip",
+          "label": "extracted original source",
+          "entry": "general/recommendation-formal-letter/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -1311,7 +1311,7 @@
       ]
     },
     {
-      "path": "academic-title-page.zip",
+      "path": "general/academic-title-page",
       "title": "Academic title page",
       "summary": "Standalone academic title page using the standard article class and titling.",
       "when": "Give a course paper, project or report a separate cover without changing its body layout.",
@@ -1322,8 +1322,8 @@
       "id": "original-academic-title-page",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "academic-title-page.zip",
+          "label": "extracted original source",
+          "entry": "general/academic-title-page/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -1331,7 +1331,7 @@
       ]
     },
     {
-      "path": "classic-lined-title-page.zip",
+      "path": "general/classic-lined-title-page",
       "title": "Classic lined preprint masthead",
       "summary": "A preprint front matter example using hep-title and titling, with author affiliations and an abstract.",
       "when": "Give a lab working paper or physics preprint a series identity while keeping an article body.",
@@ -1342,8 +1342,8 @@
       "id": "original-classic-lined-title-page",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "classic-lined-title-page.zip",
+          "label": "extracted original source",
+          "entry": "general/classic-lined-title-page/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -1351,7 +1351,7 @@
       ]
     },
     {
-      "path": "dortmund-title-page-starter.zip",
+      "path": "general/dortmund-title-page-starter",
       "title": "Dortmund-style project cover",
       "summary": "Adaptable project cover and follow-on document information page, drawn in TikZ.",
       "when": "Give a portfolio piece or project report a stronger cover; not a university submission form.",
@@ -1362,8 +1362,8 @@
       "id": "original-dortmund-title-page-starter",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "dortmund-title-page-starter.zip",
+          "label": "extracted original source",
+          "entry": "general/dortmund-title-page-starter/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -1413,19 +1413,19 @@
       ]
     },
     {
-      "path": "cuisine-recipe-steps.zip",
+      "path": "recipes/cuisine-recipe-steps",
       "title": "Step-by-step recipe sheet",
       "summary": "Recipe card example with ingredients aligned to the instructions that use them.",
       "when": "Share a short recipe or a set of instructions where readers should not have to look back to an ingredients page.",
       "look": "Ingredients and quantities sit beside the relevant method steps; recipe headings give servings and cooking time.",
       "visual_basis": "Source only; not previewed",
-      "category": "Mixed collections and other examples",
+      "category": "Recipes and cookbooks",
       "collection": "original",
       "id": "original-cuisine-recipe-steps",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "cuisine-recipe-steps.zip",
+          "label": "extracted original source",
+          "entry": "recipes/cuisine-recipe-steps/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -1433,19 +1433,19 @@
       ]
     },
     {
-      "path": "newspaper.zip",
+      "path": "editorial/newspaper",
       "title": "Community newspaper",
       "summary": "Newspaper-style community issue with masthead metadata, bylines and a data table.",
       "when": "Design a community paper or a news-style report where issue identity and bylines matter.",
       "look": "Traditional masthead above a compact three-column body with headlines, bylines and editorial subheads.",
       "visual_basis": "Source only; not previewed",
-      "category": "Mixed collections and other examples",
+      "category": "Newspapers and newsletters",
       "collection": "original",
       "id": "original-newspaper",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "newspaper.zip",
+          "label": "extracted original source",
+          "entry": "editorial/newspaper/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -1453,19 +1453,19 @@
       ]
     },
     {
-      "path": "pretty-recipe-cookbook.zip",
+      "path": "recipes/pretty-recipe-cookbook",
       "title": "Pretty Recipe cookbook",
       "summary": "Chaptered collection with recipe attribution, cook/prep time, ingredients and numbered method.",
       "when": "Collect family recipes or assemble a compact themed cookbook rather than a single recipe sheet.",
       "look": "Half-letter pages, linked contents and chapter dividers; each recipe includes a structured ingredients area and an oven-temperature callout where applicable.",
       "visual_basis": "Source only; not previewed",
-      "category": "Mixed collections and other examples",
+      "category": "Recipes and cookbooks",
       "collection": "original",
       "id": "original-pretty-recipe-cookbook",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "pretty-recipe-cookbook.zip",
+          "label": "extracted original source",
+          "entry": "recipes/pretty-recipe-cookbook/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."
@@ -1473,19 +1473,19 @@
       ]
     },
     {
-      "path": "short-three-column-newsletter.zip",
+      "path": "editorial/short-three-column-newsletter",
       "title": "Short three-column newsletter",
       "summary": "Local association bulletin with edition metadata, a full-width lead story and short follow-up pieces.",
       "when": "Publish a compact club, school or neighbourhood update that readers can scan quickly.",
       "look": "Green masthead and rule, a full-width lead, then three narrow columns separated by thin vertical rules.",
       "visual_basis": "Source only; not previewed",
-      "category": "Mixed collections and other examples",
+      "category": "Newspapers and newsletters",
       "collection": "original",
       "id": "original-short-three-column-newsletter",
       "variants": [
         {
-          "label": "original archive",
-          "entry": "short-three-column-newsletter.zip",
+          "label": "extracted original source",
+          "entry": "editorial/short-three-column-newsletter/main.tex",
           "engines": [],
           "verified": false,
           "build_status": "Engine and fresh build not verified in this index."

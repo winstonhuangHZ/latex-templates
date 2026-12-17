@@ -1,0 +1,101 @@
+version = 3
+source_date_epoch = 1787809500
+
+[snapshot]
+id = "texmf-2025.2"
+root_digest = "sha256:de4cb2e0da7c123067d86fd5ceae67145fb01b99697781ba5afc7126128cc6b9"
+
+[toolchain]
+release = "volt-0.1.0-dev"
+bundles = {  }
+
+[project]
+schema = 1
+distribution = "texlive"
+release = "2026"
+channel = "stable"
+source_dir = "."
+extra_paths = []
+out_dir = "build"
+
+[output]
+name = "main"
+root = "main.tex"
+type = "pdf"
+engine = "pdftex"
+tex_format = "latex"
+bibliography = "none"
+index = "none"
+sync = ["synctex"]
+shell_escape = false
+tools = []
+reproducible = true
+runtimes = ["native-x86_64-linux", "browser"]
+
+[[file]]
+path = "texmf-dist/fonts/map/fontname/texfonts.map"
+digest = "sha256:d9693993efdc7d0b9ab3df777589995d43e24eeae95f12b6a230a19caadeaa42"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/cm/cmbx12.tfm"
+digest = "sha256:0eb2f13840155007c2d3c59b074322a3aa7358b9643aa314f3146468ae7f0806"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/cm/cmr12.tfm"
+digest = "sha256:1ce8af37ed38e93940829d3540e494eaaddc5201758d036b9074467e70a738dc"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/cm/cmr17.tfm"
+digest = "sha256:86b6e8a52aae6ad1655e32099e12bd2904b158aba4c8afb74143266d2d9cd18f"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/cm/cmtt10.tfm"
+digest = "sha256:11f3331c958b696fd484fe45c28285622617a2593d7a34511a1d6b279e1578a2"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb"
+digest = "sha256:c838238f31d86a9f198873dfaf501601a4fc966845b9c59e7dc251c4e85d1f1f"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb"
+digest = "sha256:fdcede8794018df5f2b58f0905fb20a2b418ed8f67b73ee12445855dfbe5b1be"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb"
+digest = "sha256:9b58bfa828b9553b7c8331cf26c45443b836f8aab62e820b40a5b65c8531dd42"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb"
+digest = "sha256:d6bdecc0378f3cd16683d1ac348bdbc4ccde9a552e87b53fe9e2de5cfc7aa61d"
+
+[[file]]
+path = "texmf-dist/ls-R"
+digest = "sha256:a19d58ae6a1fc91ccdb8b1854256b66c011b9e1156695b578826cfff3347ab10"
+
+[[file]]
+path = "texmf-dist/tex/latex/base/article.cls"
+digest = "sha256:f9c8770a909e5b6526eb72284e457cd379b9bedbf3b508a96bd7f922d4cb24ec"
+
+[[file]]
+path = "texmf-dist/tex/latex/base/size10.clo"
+digest = "sha256:2896162dd5ed894689ca1f336fe2e084007114dc07f8ab17203281911479548f"
+
+[[file]]
+path = "texmf-dist/tex/latex/l3backend/l3backend-pdftex.def"
+digest = "sha256:24c194c31928335f4e29eee52bd200efac11263d4b69ef7350ef989e55ffe111"
+
+[[file]]
+path = "texmf-dist/tex/latex/titling/titling.sty"
+digest = "sha256:3f0b5f2b4939b4c09e13aeebddbeea2c2eaafc1c0d10849a218d9977c8f83bbd"
+
+[[file]]
+path = "texmf-dist/web2c/texmf.cnf"
+digest = "sha256:13836992830cff05863fd6cbe6ad58dc819d85cafcff61c36df3df244d2cee78"
+
+[[file]]
+path = "texmf-local/ls-R"
+digest = "sha256:d13de77ada7778cf11a14b13febe40e2639b102137c4089228f684b0f552c6e2"
+
+[[file]]
+path = "texmf-var/fonts/map/pdftex/updmap/pdftex.map"
+digest = "sha256:273050039d8499da019d917c3dc78f966ccd56c8e392145db9c10f0df2d00bec"

@@ -1,6 +1,6 @@
 # Original collection
 
-These are the files already present in the initial import. Their paths and bytes have not been changed. The links below are an inventory, not an audit of the original builds or distribution terms.
+This inventories the original templates. The former root ZIPs have been extracted into category folders without editing their members. See [archive provenance](extracted-originals.json) for the original ZIP names, hashes, and starting files. This is not an audit of builds or distribution terms.
 
 ## Books and monographs
 
@@ -9,36 +9,36 @@ These are the files already present in the initial import. Their paths and bytes
 - [kaobook](../books/kaobook) · [example_and_documentation.pdf](../books/kaobook/example_and_documentation.pdf)
 - [latex-cookbook](../books/latex-cookbook) · [cookbook.tex](../books/latex-cookbook/cookbook.tex)
 - [tufte-latex](../books/tufte-latex) · [sample-book.tex](../books/tufte-latex/sample-book.tex) · [sample-book.pdf](../books/tufte-latex/sample-book.pdf) · [sample-handout.pdf](../books/tufte-latex/sample-handout.pdf)
-- [elsevier-book.zip](../elsevier-book.zip) (ZIP)
+- [elsevier-book](../books/elsevier-book) · [main.tex](../books/elsevier-book/main.tex)
 
 ## Theses and dissertations
 
 - [cleanthesis](../theses/cleanthesis) · [my-thesis.tex](../theses/cleanthesis/my-thesis.tex) · [my-thesis.pdf](../theses/cleanthesis/my-thesis.pdf)
 - [hagenberg-thesis](../theses/hagenberg-thesis) · [hagenberg-thesis-tutorial-en.pdf](../theses/hagenberg-thesis/doc/hagenberg-thesis-tutorial-en.pdf) · [hagenberg-thesis-tutorial-de.pdf](../theses/hagenberg-thesis/doc/hagenberg-thesis-tutorial-de.pdf)
-- [masters-doctoral-thesis.zip](../masters-doctoral-thesis.zip) (ZIP)
-- [stanford-thesis.zip](../stanford-thesis.zip) (ZIP)
+- [masters-doctoral-thesis](../theses/masters-doctoral-thesis) · [main.tex](../theses/masters-doctoral-thesis/main.tex)
+- [stanford-thesis](../theses/stanford-thesis) · [main.tex](../theses/stanford-thesis/main.tex)
 
 ## Papers and proceedings
 
 - [acmart](../papers/acmart) · [acmguide.pdf](../papers/acmart/acmguide.pdf)
 - [elegantpaper](../papers/elegantpaper) · [elegantpaper-en.tex](../papers/elegantpaper/elegantpaper-en.tex) · [elegantpaper-cn.tex](../papers/elegantpaper/elegantpaper-cn.tex)
-- [acs-publications.zip](../acs-publications.zip) (ZIP)
-- [amsart.zip](../amsart.zip) (ZIP)
-- [amsproc-proceedings.zip](../amsproc-proceedings.zip) (ZIP)
-- [apa7.zip](../apa7.zip) (ZIP)
-- [arxiv-style.zip](../arxiv-style.zip) (ZIP)
-- [elsarticle-academic-journal.zip](../elsarticle-academic-journal.zip) (ZIP)
-- [ieee.zip](../ieee.zip) (ZIP)
-- [mla-paper.zip](../mla-paper.zip) (ZIP)
-- [simple-article.zip](../simple-article.zip) (ZIP)
+- [acs-publications](../papers/acs-publications) · [main.tex](../papers/acs-publications/main.tex)
+- [amsart](../papers/amsart) · [main.tex](../papers/amsart/main.tex)
+- [amsproc-proceedings](../papers/amsproc-proceedings) · [main.tex](../papers/amsproc-proceedings/main.tex)
+- [apa7](../papers/apa7) · [main.tex](../papers/apa7/main.tex)
+- [arxiv-style](../papers/arxiv-style) · [main.tex](../papers/arxiv-style/main.tex)
+- [elsarticle-academic-journal](../papers/elsarticle-academic-journal) · [main.tex](../papers/elsarticle-academic-journal/main.tex)
+- [ieee](../papers/ieee) · [main.tex](../papers/ieee/main.tex)
+- [mla-paper](../papers/mla-paper) · [main.tex](../papers/mla-paper/main.tex)
+- [simple-article](../papers/simple-article) · [main.tex](../papers/simple-article/main.tex)
 
 ## Slides and posters
 
-- [amurmaple-beamer.zip](../amurmaple-beamer.zip) (ZIP)
-- [arguelles-beamer.zip](../arguelles-beamer.zip) (ZIP)
-- [jambro-beamer.zip](../jambro-beamer.zip) (ZIP)
-- [simpleplus-beamer.zip](../simpleplus-beamer.zip) (ZIP)
-- [scientific-poster-klb2.zip](../scientific-poster-klb2.zip) (ZIP)
+- [amurmaple-beamer](../presentations/amurmaple-beamer) · [main.tex](../presentations/amurmaple-beamer/main.tex)
+- [arguelles-beamer](../presentations/arguelles-beamer) · [main.tex](../presentations/arguelles-beamer/main.tex)
+- [jambro-beamer](../presentations/jambro-beamer) · [main.tex](../presentations/jambro-beamer/main.tex)
+- [simpleplus-beamer](../presentations/simpleplus-beamer) · [main.tex](../presentations/simpleplus-beamer/main.tex)
+- [scientific-poster-klb2](../posters/scientific-poster-klb2) · [main.tex](../posters/scientific-poster-klb2/main.tex)
 
 ## Teaching and assessments
 
@@ -46,30 +46,36 @@ These are the files already present in the initial import. Their paths and bytes
 - [elegantnote](../teaching/elegantnote) · [elegantnote-en.tex](../teaching/elegantnote/elegantnote-en.tex) · [elegantnote-cn.tex](../teaching/elegantnote/elegantnote-cn.tex)
 - [exam](../teaching/exam) · [examdoc.tex](../teaching/exam/examdoc.tex) · [examdoc.pdf](../teaching/exam/examdoc.pdf)
 - [kyleyhw-templates](../teaching/kyleyhw-templates) · [template.pdf](../teaching/kyleyhw-templates/exercises/template.pdf) · [template.pdf](../teaching/kyleyhw-templates/lecture-notes/template.pdf) · [template.pdf](../teaching/kyleyhw-templates/cv/template.pdf)
-- [exam-lite.zip](../exam-lite.zip) (ZIP)
-- [fphw-assignment.zip](../fphw-assignment.zip) (ZIP)
-- [math-homework.zip](../math-homework.zip) (ZIP)
+- [exam-lite](../teaching/exam-lite) · [main.tex](../teaching/exam-lite/main.tex)
+- [fphw-assignment](../teaching/fphw-assignment) · [main.tex](../teaching/fphw-assignment/main.tex)
+- [math-homework](../teaching/math-homework) · [main.tex](../teaching/math-homework/main.tex)
 
 ## Reports
 
 - [lab-report](../reports/lab-report)
-- [corporate-quarterly-financial-statement.zip](../corporate-quarterly-financial-statement.zip) (ZIP)
+- [corporate-quarterly-financial-statement](../reports/corporate-quarterly-financial-statement) · [main.tex](../reports/corporate-quarterly-financial-statement/main.tex)
 
 ## CVs, letters, and front matter
 
 - [moderncv](../general/moderncv) · [template.tex](../general/moderncv/template.tex)
-- [cover-letter-simple.zip](../cover-letter-simple.zip) (ZIP)
-- [professional-formal-letter.zip](../professional-formal-letter.zip) (ZIP)
-- [recommendation-formal-letter.zip](../recommendation-formal-letter.zip) (ZIP)
-- [academic-title-page.zip](../academic-title-page.zip) (ZIP)
-- [classic-lined-title-page.zip](../classic-lined-title-page.zip) (ZIP)
-- [dortmund-title-page-starter.zip](../dortmund-title-page-starter.zip) (ZIP)
+- [cover-letter-simple](../general/cover-letter-simple) · [main.tex](../general/cover-letter-simple/main.tex)
+- [professional-formal-letter](../general/professional-formal-letter) · [main.tex](../general/professional-formal-letter/main.tex)
+- [recommendation-formal-letter](../general/recommendation-formal-letter) · [main.tex](../general/recommendation-formal-letter/main.tex)
+- [academic-title-page](../general/academic-title-page) · [main.tex](../general/academic-title-page/main.tex)
+- [classic-lined-title-page](../general/classic-lined-title-page) · [main.tex](../general/classic-lined-title-page/main.tex)
+- [dortmund-title-page-starter](../general/dortmund-title-page-starter) · [main.tex](../general/dortmund-title-page-starter/main.tex)
 
 ## Mixed collections and other examples
 
 - [rashidtalha-templates](../mixed/rashidtalha-templates)
 - [wisdomfusion](../mixed/wisdomfusion)
-- [cuisine-recipe-steps.zip](../cuisine-recipe-steps.zip) (ZIP)
-- [newspaper.zip](../newspaper.zip) (ZIP)
-- [pretty-recipe-cookbook.zip](../pretty-recipe-cookbook.zip) (ZIP)
-- [short-three-column-newsletter.zip](../short-three-column-newsletter.zip) (ZIP)
+
+## Recipes and cookbooks
+
+- [cuisine-recipe-steps](../recipes/cuisine-recipe-steps) · [main.tex](../recipes/cuisine-recipe-steps/main.tex)
+- [pretty-recipe-cookbook](../recipes/pretty-recipe-cookbook) · [main.tex](../recipes/pretty-recipe-cookbook/main.tex)
+
+## Newspapers and newsletters
+
+- [newspaper](../editorial/newspaper) · [main.tex](../editorial/newspaper/main.tex)
+- [short-three-column-newsletter](../editorial/short-three-column-newsletter) · [main.tex](../editorial/short-three-column-newsletter/main.tex)

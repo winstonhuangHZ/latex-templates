@@ -1,0 +1,63 @@
+%% APA 7th edition article starter — apa7 document class.
+%%
+%% The apa7 class itself is NOT included in this download: it ships with
+%% every modern TeX distribution (and with latextemplates.com's compiler), so
+%% bundling a copy would only risk pinning you to an older version than your
+%% own system already has.
+%%
+%% Class documentation: texdoc apa7   |   https://ctan.org/pkg/apa7
+%% Licence: apa7 is LPPL-1.3c, (c) Daniel A. Weiss.
+%%
+%% [jou] selects the journal-article layout (two-column, running head) rather
+%% than the student/manuscript layouts apa7 also offers.
+%%
+%% The class defaults to biblatex+biber for references, but this starter
+%% selects [natbib] (with apacite underneath), because the compiler here runs
+%% the bibtex pass, not biber — asking for biblatex would leave citations
+%% unresolved with no biber step to resolve them.
+\documentclass[jou,natbib,a4paper]{apa7}
+
+\title{Your Title Here}
+\shorttitle{Short Title}
+\authorsnames[{1},{2}]{Ada Lovelace,Second Author}
+\authorsaffiliations{{Institute of Analytical Engines},{Another University}}
+
+\abstract{Replace this with your abstract. A good abstract states the
+problem, what you did, and what you found --- in that order, and without
+citations.}
+
+\keywords{first keyword, second keyword, third keyword}
+
+\begin{document}
+\maketitle
+
+\section{Introduction}
+Start here. Cite things like this \citep{knuth1984texbook}, or inline like
+\citet{knuth1984texbook} showed.
+
+\section{Method}
+\label{sec:method}
+Describe what you did.
+
+\begin{table}[htbp]
+  \caption{A caption goes above the table.}
+  \label{tab:example}
+  \begin{tabular}{lrr}
+    \hline
+    Condition & Count & Rate \\
+    \hline
+    Baseline  & 120   & 0.42 \\
+    Ours      & 118   & 0.71 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\section{Results}
+Table~\ref{tab:example} shows the numbers.
+
+\section{Discussion}
+Say what it means.
+
+\bibliography{references}
+
+\end{document}
