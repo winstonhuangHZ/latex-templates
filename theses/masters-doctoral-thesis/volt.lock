@@ -1,0 +1,635 @@
+version = 3
+source_date_epoch = 1700000000
+
+[snapshot]
+id = "texmf-2025.2"
+root_digest = "sha256:de4cb2e0da7c123067d86fd5ceae67145fb01b99697781ba5afc7126128cc6b9"
+
+[toolchain]
+release = "volt-0.1.0-dev"
+bundles = {  }
+
+[project]
+schema = 1
+distribution = "texlive"
+release = "2026"
+channel = "stable"
+source_dir = "."
+extra_paths = []
+out_dir = "build"
+
+[output]
+name = "main"
+root = "main.tex"
+type = "pdf"
+engine = "pdftex"
+tex_format = "latex"
+bibliography = "bibtex"
+index = "none"
+sync = ["synctex"]
+shell_escape = false
+tools = []
+reproducible = true
+runtimes = ["native-x86_64-linux", "browser"]
+
+[[file]]
+path = "texmf-dist/bibtex/bst/natbib/plainnat.bst"
+digest = "sha256:21eefa76f1c967f5074776fcef096c0f8f2b9e42347e84b62e1dbb121dcae486"
+package = "natbib"
+
+[[file]]
+path = "texmf-dist/fonts/enc/dvips/base/7t.enc"
+digest = "sha256:1e4164f78c08b9dbf1259742b8c818b6c6f3db54a01f3f98b608baf94f079885"
+package = "dvips"
+
+[[file]]
+path = "texmf-dist/fonts/enc/dvips/base/8r.enc"
+digest = "sha256:66dad15c944f0d457a095fd6e9dba30059a4882b1ffb1f4bf62850ce52c8f136"
+package = "dvips"
+
+[[file]]
+path = "texmf-dist/fonts/enc/dvips/base/ec.enc"
+digest = "sha256:bd865bb53fe3c2f479efa8e3d92e1027db5e64a1d7c0ced7884d6c9ee65c0b48"
+package = "dvips"
+
+[[file]]
+path = "texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc"
+digest = "sha256:0b8a4865363ad2acb3718af53a43a8b1a16a143900bba8e672813d4a6e07b4fc"
+package = "cm-super"
+
+[[file]]
+path = "texmf-dist/fonts/map/fontname/texfonts.map"
+digest = "sha256:d9693993efdc7d0b9ab3df777589995d43e24eeae95f12b6a230a19caadeaa42"
+package = "fontname"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/adobe/palatino/pplb8r.tfm"
+digest = "sha256:9970c402008734e6c0d306b76278957d2c1447caa2b1c94c2cf05918ab8a42c1"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/adobe/palatino/pplb8t.tfm"
+digest = "sha256:cc6be294c21937137f9696c9574603d79613d70acd6951c51a2cf887839e2102"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/adobe/palatino/pplr7t.tfm"
+digest = "sha256:0421852292fb6c7af0fdc2f55167b2ce8bd2e3fcdc0af341fefef5c6fe00236d"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/adobe/palatino/pplr8c.tfm"
+digest = "sha256:1f7f684c83ea56c81bdf1d128c58f8829ba5876219e24b31bf236c6ca28c58df"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/adobe/palatino/pplr8r.tfm"
+digest = "sha256:a4f7f8d46842a387d1b8222bf639fceb853b1044b5a14b37059e12a7e1d5095f"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/adobe/palatino/pplr8t.tfm"
+digest = "sha256:0801f188243761df0625155edb1cbb4b4f194968781f7bede7a53cca629ec6e1"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/adobe/palatino/pplrc8t.tfm"
+digest = "sha256:430e0e77334f5ab7081ba4b238def71f06a78be71ea04908300e4d43f6e4206a"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/adobe/palatino/pplri8r.tfm"
+digest = "sha256:f84c5ee62dab65954e4bc32c9bfce95ac76d0e25866b7282b3237136fbe0d675"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/adobe/palatino/pplri8t.tfm"
+digest = "sha256:207cb35fc63904ed78d59e400e30a619efa0e2be421a2616a4799a4183292e89"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ecrm1095.tfm"
+digest = "sha256:6a3850cd71bbb2f43d98b7eb6b47f925de25626f5f4a0648c2d9d7b4b774eb2a"
+package = "ec"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ectt1095.tfm"
+digest = "sha256:4cc390a771729bbd79f4773e607d12c49b79da3fe41133e480252818d1e61935"
+package = "ec"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/cm/cmex10.tfm"
+digest = "sha256:0890bccea1dd4d27f001ac30e86c63af35bc803e0557c35aafb1903c8d208e92"
+package = "cm"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/cm/cmmi10.tfm"
+digest = "sha256:e442c5487f84df70218ff37f775c87060856f5b6e04c011b6cadbbadfcf46645"
+package = "cm"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/cm/cmr10.tfm"
+digest = "sha256:87f2d8981927644cbecaf3d639e96e348ea4e7be49d8804468bd8ba9ff3f5244"
+package = "cm"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/cm/cmsy10.tfm"
+digest = "sha256:0ca13d421ac7133271aed7c935099ecf3d1d08ac9e15f81acb34a16564ab8a46"
+package = "cm"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/mathpazo/fplmr.tfm"
+digest = "sha256:5be32b63aaac25452859ffb6ed8bdd6bc729730f6808de90e750761b63beaf52"
+package = "mathpazo"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/mathpazo/fplmri.tfm"
+digest = "sha256:1f6f28415cf1c948e668b20ebd658b6d443c37b2cb6ff6b5d8a84d618f4ca7d7"
+package = "mathpazo"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/mathpazo/zplmr7m.tfm"
+digest = "sha256:44450eccf316fb430cff368df7884aa3b8027f80745b77f8b48ea9d53b66d7e4"
+package = "mathpazo"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/mathpazo/zplmr7t.tfm"
+digest = "sha256:bd6d165335291757670e8526361fe8880ebc5291a0d0b2f297e0f865e4c86eb4"
+package = "mathpazo"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/mathpazo/zplmr7v.tfm"
+digest = "sha256:e0d35a528c7bcce258e09c9a8d5fd82d552ccab33293dbfdd3b57def660f4ab3"
+package = "mathpazo"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/mathpazo/zplmr7y.tfm"
+digest = "sha256:f6ae57a90901e8eb4d5e3b5067fb6ed640b4660ab76cb617f3b9ffb07ef63aaf"
+package = "mathpazo"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb"
+digest = "sha256:791b31aa1db8608d0144b3a40fc0fe53383a60f6b00d0e8fd9f06ac4a11df8cb"
+package = "amsfonts"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb"
+digest = "sha256:fdcede8794018df5f2b58f0905fb20a2b418ed8f67b73ee12445855dfbe5b1be"
+package = "amsfonts"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb"
+digest = "sha256:62ee8cef552017551cd3e026a483e700730103eceaad959c87b7730017f59cff"
+package = "amsfonts"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/amsfonts/latxfont/line10.pfb"
+digest = "sha256:8bed0f3db560ddcd98fb1a1e9d58aed3ab2aef553c4364a32841b51ee5dc84a7"
+package = "amsfonts"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/cm-super/sftt1095.pfb"
+digest = "sha256:4cb1a499fede8a234ad9a0b377a2f45530bbca1ada3dd7a0ac827336a866c6a1"
+package = "cm-super"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/mathpazo/fplmri.pfb"
+digest = "sha256:924a3435b8d3e4254d202d369a046a182a3ca18252ac017c0f6ba9f40de967d9"
+package = "mathpazo"
+
+[[file]]
+path = "texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb"
+digest = "sha256:763886de629c882c76e3b5f26702664984ca4219067a6edd60b1d098c53d01f3"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/type1/urw/palatino/uplr8a.pfb"
+digest = "sha256:1fa269c3d9f9cce83a3d032dc58122a7d514a79e6027c86858d8f1761d47d1f4"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/type1/urw/palatino/uplri8a.pfb"
+digest = "sha256:47495953f98b3c05f123d4dfdd331e2db6884e61df76b05a5e085ac3910951cb"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/vf/adobe/palatino/pplb8t.vf"
+digest = "sha256:a6ad596e1607cd7410ad7d9db70d360dc8d5fb3ecd2a9759886317f020965172"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/vf/adobe/palatino/pplr7t.vf"
+digest = "sha256:83300c3d0fba85f3a970272217b5f9576262fe7fdb98599b81f9f8c3370cd464"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/vf/adobe/palatino/pplr8c.vf"
+digest = "sha256:c906c9b62dd9aa9f9b2d398ce72f5ac5f913f6f909c3780d077ced3a63746cb6"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/vf/adobe/palatino/pplr8t.vf"
+digest = "sha256:2127d57423514fda13c32a6fb8a77eb4bdbc97edd53694d50f94b8940727cd89"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/vf/adobe/palatino/pplrc8t.vf"
+digest = "sha256:292c7f6e76d49fee33a03c6fd02fb29fb7965bb1366ff37508531bc7c6cb5914"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/vf/adobe/palatino/pplri8t.vf"
+digest = "sha256:331a420533ecc5cfddd1eea2a80f7f7ceb59e4ffdf85f9eca54cd5844e79a5c6"
+package = "palatino"
+
+[[file]]
+path = "texmf-dist/fonts/vf/public/mathpazo/zplmr7m.vf"
+digest = "sha256:fcd1204fd8e3b8615402e18d7304474ba214fdb3677069779169e2ba4e3dba7d"
+package = "mathpazo"
+
+[[file]]
+path = "texmf-dist/fonts/vf/public/mathpazo/zplmr7t.vf"
+digest = "sha256:b5598797a2322cf413d431b63b490b77d8e25ba275ff0b8ce66f5f933ce5a441"
+package = "mathpazo"
+
+[[file]]
+path = "texmf-dist/fonts/vf/public/mathpazo/zplmr7v.vf"
+digest = "sha256:08ccfe47440d3fc70abc582320b6e2b7f22bccf8844b2708fd57edc9a1e40c88"
+package = "mathpazo"
+
+[[file]]
+path = "texmf-dist/fonts/vf/public/mathpazo/zplmr7y.vf"
+digest = "sha256:afd583598b9b60fa41ee9b86c2f501cc8da02620892cb372a528dba2d4942a25"
+package = "mathpazo"
+
+[[file]]
+path = "texmf-dist/ls-R"
+digest = "sha256:a19d58ae6a1fc91ccdb8b1854256b66c011b9e1156695b578826cfff3347ab10"
+
+[[file]]
+path = "texmf-dist/tex/context/base/mkii/supp-pdf.mkii"
+digest = "sha256:5dd3675b88c7b61d3703e6bf35ed75623acc6b163dff7b1477b485cee8ad71cb"
+package = "mptopdf"
+
+[[file]]
+path = "texmf-dist/tex/generic/bigintcalc/bigintcalc.sty"
+digest = "sha256:050f2ad3a3671a1f4f9bcf97784836301bc751507e7ada546632379406aea103"
+package = "bigintcalc"
+
+[[file]]
+path = "texmf-dist/tex/generic/bitset/bitset.sty"
+digest = "sha256:af5c7196c69dc9d28225189169b60c9b9039125bc1756c04d54886f0a3e1891e"
+package = "bitset"
+
+[[file]]
+path = "texmf-dist/tex/generic/gettitlestring/gettitlestring.sty"
+digest = "sha256:26ab10fd43fd5a90f98bcbed3a99978808da8878eb73835db4e0346371aee41e"
+package = "gettitlestring"
+
+[[file]]
+path = "texmf-dist/tex/generic/iftex/iftex.sty"
+digest = "sha256:0dc0cefe2131f82330a3b8e62034c184455329d7d9bb94abe21e740821630381"
+package = "iftex"
+
+[[file]]
+path = "texmf-dist/tex/generic/iftex/ifvtex.sty"
+digest = "sha256:1138730b9ad7d9f664b4760a4ea0ae0945afd21c006b76b67e623e863bbf3756"
+package = "iftex"
+
+[[file]]
+path = "texmf-dist/tex/generic/infwarerr/infwarerr.sty"
+digest = "sha256:8c3e23b8bb7d940ff26cb0cf96e0151f540acf55020dc3c1aa8bcdb2eb66305c"
+package = "infwarerr"
+
+[[file]]
+path = "texmf-dist/tex/generic/intcalc/intcalc.sty"
+digest = "sha256:1343ba1b10b245bfd199c22947249af1d756808690c7811c90f07fe0a3772080"
+package = "intcalc"
+
+[[file]]
+path = "texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty"
+digest = "sha256:c42f0c2628dc5fbd95b535cf8cd3cc964347653c099d38c0d416f896d84e8240"
+package = "kvdefinekeys"
+
+[[file]]
+path = "texmf-dist/tex/generic/ltxcmds/ltxcmds.sty"
+digest = "sha256:8fea89995d37ba4c69137186faafc589c470edcc5026d8a31aadbe5cef47dcb4"
+package = "ltxcmds"
+
+[[file]]
+path = "texmf-dist/tex/generic/pdfescape/pdfescape.sty"
+digest = "sha256:b3f0e56366c11b85dae521f9a48a6fd415dec1ce8c83152fde813a9f64445b49"
+package = "pdfescape"
+
+[[file]]
+path = "texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty"
+digest = "sha256:2df7e0bd148c99d8097352b8ac9948dccf91d61ba360dcf43f82206933b6045b"
+package = "pdftexcmds"
+
+[[file]]
+path = "texmf-dist/tex/generic/stringenc/stringenc.sty"
+digest = "sha256:b134a7bba648a6987afc83ddfb6a3fcdad43bcae6b616e533eb484306d56ac45"
+package = "stringenc"
+
+[[file]]
+path = "texmf-dist/tex/generic/uniquecounter/uniquecounter.sty"
+digest = "sha256:9d11c81501953d689787ff14c073d2f1eda5874068db9e882b8dbbf9a9d863b0"
+package = "uniquecounter"
+
+[[file]]
+path = "texmf-dist/tex/latex/amsmath/amsbsy.sty"
+digest = "sha256:c09b1b14dfe8a81b6791673b3bc5a7fd8b794fb063b6e8b5ce79fc28c7e59c8c"
+package = "amsmath"
+
+[[file]]
+path = "texmf-dist/tex/latex/amsmath/amsgen.sty"
+digest = "sha256:e7ef677a56e22d8da915e613c65fe2d4c2fe8744ffb283c2ccfdfc066e45e158"
+package = "amsmath"
+
+[[file]]
+path = "texmf-dist/tex/latex/amsmath/amsmath.sty"
+digest = "sha256:4c0bfd7d67ea18214810a21244f8426da40d04af5bb90ed201b85cc5e211d321"
+package = "amsmath"
+
+[[file]]
+path = "texmf-dist/tex/latex/amsmath/amsopn.sty"
+digest = "sha256:c50239a5acc1037ff4df482878e5546be3cd9b8ac725151bc14748a103d800a8"
+package = "amsmath"
+
+[[file]]
+path = "texmf-dist/tex/latex/amsmath/amstext.sty"
+digest = "sha256:7a6d33e95e168f90cec6d4172aeae7da885924a8f587ccc11817e1dab4d50ba9"
+package = "amsmath"
+
+[[file]]
+path = "texmf-dist/tex/latex/base/bk11.clo"
+digest = "sha256:706534e3c826ab5de2cf96d38954d7466759050660236e31417e55e11d7138e7"
+package = "latex"
+
+[[file]]
+path = "texmf-dist/tex/latex/base/book.cls"
+digest = "sha256:b7d17b9b72b75bbb797c8e46871dabca156492ed6e4515c7bb86e573f1208a91"
+package = "latex"
+
+[[file]]
+path = "texmf-dist/tex/latex/base/fontenc.sty"
+digest = "sha256:9ac0a88ddda40526aa1ec403c27a6325d3723c14fa9f02918011a79f93a72ef0"
+package = "latex"
+
+[[file]]
+path = "texmf-dist/tex/latex/base/inputenc.sty"
+digest = "sha256:0412ab9eb3d7c9dddfa53b9b6ad7e2e75bc9bd00833b36b1455bbf8e4f273ab1"
+package = "latex"
+
+[[file]]
+path = "texmf-dist/tex/latex/bookmark/bkm-pdftex.def"
+digest = "sha256:8e01370bb81faebfaf5715cb3f7ef242b34dac04d38d6c9542cd6790a8b4eb44"
+package = "bookmark"
+
+[[file]]
+path = "texmf-dist/tex/latex/bookmark/bookmark.sty"
+digest = "sha256:81cb5aeb52520a14445b3bdd6ee4cd6b4c32404cda6ba3106a9049b9672e7203"
+package = "bookmark"
+
+[[file]]
+path = "texmf-dist/tex/latex/booktabs/booktabs.sty"
+digest = "sha256:3fe694a5406f84847143e56ba1841385364277cfe7694a9f4bc0072ca8656abc"
+package = "booktabs"
+
+[[file]]
+path = "texmf-dist/tex/latex/csquotes/csquotes.cfg"
+digest = "sha256:6c4c4d52a8117e65570915c88318609bfc01ff47ef7fc00f49c9bfc8fa798296"
+package = "csquotes"
+
+[[file]]
+path = "texmf-dist/tex/latex/csquotes/csquotes.def"
+digest = "sha256:d5f4dd253ee1ace1354db5f89cbcc799d71b90ee57606a63c438cc20becefe8a"
+package = "csquotes"
+
+[[file]]
+path = "texmf-dist/tex/latex/csquotes/csquotes.sty"
+digest = "sha256:ad897da11bac0ccb052bc88d96ec3ffdf9fd3d9c98584ec0a40a7c819f0836a7"
+package = "csquotes"
+
+[[file]]
+path = "texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty"
+digest = "sha256:3d2226e3d68b4255061baa496cc9cbc107816a7d364720c1bd8c83dccb047b64"
+package = "epstopdf-pkg"
+
+[[file]]
+path = "texmf-dist/tex/latex/etoolbox/etoolbox.sty"
+digest = "sha256:e48026fcea59b4906d1fd47bde658cb5caf0a7928c45a45ea563b18d5b40ebd4"
+package = "etoolbox"
+
+[[file]]
+path = "texmf-dist/tex/latex/fancyhdr/fancyhdr.sty"
+digest = "sha256:9130c52f91087abc6d223164ffa587e207e3257fcbcd069ef09ecb5391043f14"
+package = "fancyhdr"
+
+[[file]]
+path = "texmf-dist/tex/latex/geometry/geometry.sty"
+digest = "sha256:d5d36ad74051ad36288242b51438e2d9a5db2bd6c063b9b5704d0931fbc9f439"
+package = "geometry"
+
+[[file]]
+path = "texmf-dist/tex/latex/graphics-cfg/color.cfg"
+digest = "sha256:a3529ccdadc8248b4c5d7c34ceea53bdc1509b54f18a192ad51b924bd297d8df"
+package = "graphics-cfg"
+
+[[file]]
+path = "texmf-dist/tex/latex/graphics-cfg/graphics.cfg"
+digest = "sha256:feb91e48789a21e4acced98e952c77a2e2cf4a77e01bf147b59fa56a1b3f2008"
+package = "graphics-cfg"
+
+[[file]]
+path = "texmf-dist/tex/latex/graphics-def/pdftex.def"
+digest = "sha256:38361aed5c3534a46d63cd3cfd5cbb6367645c1d9b095cd2e45fd922ce821853"
+package = "graphics-def"
+
+[[file]]
+path = "texmf-dist/tex/latex/graphics/color.sty"
+digest = "sha256:96ce1dd3c3b57440c5a040f3ee31b2741d29fed7cd1c388b49cf5a5c668abb4a"
+package = "graphics"
+
+[[file]]
+path = "texmf-dist/tex/latex/graphics/graphics.sty"
+digest = "sha256:979abfd05c3f5453ebdc2683f2e2e1a24600255c7246e3708b5670168c7259c4"
+package = "graphics"
+
+[[file]]
+path = "texmf-dist/tex/latex/graphics/graphicx.sty"
+digest = "sha256:90ffc59f1718ff399539023d15a5a2b14ce7d227b101c35ed64abcc7186c9338"
+package = "graphics"
+
+[[file]]
+path = "texmf-dist/tex/latex/graphics/keyval.sty"
+digest = "sha256:d3faa310a1e4485b8efb1ed3ae8b11f9552e70b630dc35290a7aabdcd064b09a"
+package = "graphics"
+
+[[file]]
+path = "texmf-dist/tex/latex/graphics/mathcolor.ltx"
+digest = "sha256:0804bb6e9e1eeeaeda861f29206d308194ea7cc846e38abaa344cdefa1d408cd"
+package = "graphics"
+
+[[file]]
+path = "texmf-dist/tex/latex/graphics/trig.sty"
+digest = "sha256:3c1add9bf649d1bee7db64bae800afb3dfac21b793afbbe2263553e0de66c450"
+package = "graphics"
+
+[[file]]
+path = "texmf-dist/tex/latex/hycolor/hycolor.sty"
+digest = "sha256:8acaa03eda19a8158780356701e905e354e1dc47dc736e6e26fc860c12a15e14"
+package = "hycolor"
+
+[[file]]
+path = "texmf-dist/tex/latex/hyperref/hpdftex.def"
+digest = "sha256:586ebf72aa9ef78a8cf7b44060977700f1a749d0d5beca276d2c0fe028430d2f"
+package = "hyperref"
+
+[[file]]
+path = "texmf-dist/tex/latex/hyperref/hyperref.sty"
+digest = "sha256:16f517b35f656dc26b6917f2bbb31e3af0ccd734806b1ce0ba70efc3e7ffb41c"
+package = "hyperref"
+
+[[file]]
+path = "texmf-dist/tex/latex/hyperref/nameref.sty"
+digest = "sha256:567afe6847e20afcd0cbc5898274b815055cf96db3bee2fc74b97b310d17f602"
+package = "hyperref"
+
+[[file]]
+path = "texmf-dist/tex/latex/hyperref/pd1enc.def"
+digest = "sha256:ff70c355a16fe9c4331f46a606f7180233e83b88bb4b3f685cbe7cb43bafa59f"
+package = "hyperref"
+
+[[file]]
+path = "texmf-dist/tex/latex/hyperref/puenc.def"
+digest = "sha256:7b135494506277e77229b64f3b924f7519e0a3929bf42cefa51e782515b1fa4b"
+package = "hyperref"
+
+[[file]]
+path = "texmf-dist/tex/latex/kvoptions/kvoptions.sty"
+digest = "sha256:70595629ec990ba8c0b6e6a54afcff2603464e6fce380a54a98549a78d2fc74a"
+package = "kvoptions"
+
+[[file]]
+path = "texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty"
+digest = "sha256:e3fcf7f3372a27bb478eb9488eca1e25ed382480d02a6898f190bd955388e055"
+package = "kvsetkeys"
+
+[[file]]
+path = "texmf-dist/tex/latex/l3backend/l3backend-pdftex.def"
+digest = "sha256:24c194c31928335f4e29eee52bd200efac11263d4b69ef7350ef989e55ffe111"
+package = "l3backend"
+
+[[file]]
+path = "texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg"
+digest = "sha256:10db2171b6e267720299c10b9e84f92c5cf069941dbfe3760e198304e49d5324"
+package = "latexconfig"
+
+[[file]]
+path = "texmf-dist/tex/latex/natbib/natbib.sty"
+digest = "sha256:d9b0f6ed58f5c260d2df9435b97da23ca326e3596db8ef0681bbff7a14343603"
+package = "natbib"
+
+[[file]]
+path = "texmf-dist/tex/latex/psnfss/mathpazo.sty"
+digest = "sha256:a0f940236fbf7deaafa74feb93c154656edc97ed3de3bcaca6d5a7a52b4ad73a"
+package = "psnfss"
+
+[[file]]
+path = "texmf-dist/tex/latex/psnfss/omlzplm.fd"
+digest = "sha256:e761b5f6b64d79454248b561cb8e8f463eead7a7ec13e7df738404986bd98e30"
+package = "psnfss"
+
+[[file]]
+path = "texmf-dist/tex/latex/psnfss/omszplm.fd"
+digest = "sha256:70d4142fc4ab4e8bbcd0b29b93a9a6e30029b57f5934285d13ddba5b68314532"
+package = "psnfss"
+
+[[file]]
+path = "texmf-dist/tex/latex/psnfss/omxzplm.fd"
+digest = "sha256:620e40eff627d8b20559967f07489398d198951f5418f551cb0137ccbcb572df"
+package = "psnfss"
+
+[[file]]
+path = "texmf-dist/tex/latex/psnfss/ot1ppl.fd"
+digest = "sha256:9fb22b9357c935093e8c7c479704f53ab858376b49c52cf4b770a2afe4a6f26e"
+package = "psnfss"
+
+[[file]]
+path = "texmf-dist/tex/latex/psnfss/ot1zplm.fd"
+digest = "sha256:323c39a127824f478ef2468bb59eb86b2e9dab2753bded6c77811b0ba869722a"
+package = "psnfss"
+
+[[file]]
+path = "texmf-dist/tex/latex/psnfss/t1ppl.fd"
+digest = "sha256:8be2e89ef8309f9fbf203962197574278aee2ab0824da06c0592d609ab937f3a"
+package = "psnfss"
+
+[[file]]
+path = "texmf-dist/tex/latex/psnfss/ts1ppl.fd"
+digest = "sha256:04c302e8f6156eb0bb618637364c7a98c699933204b2056ca4db04ab6628937f"
+package = "psnfss"
+
+[[file]]
+path = "texmf-dist/tex/latex/refcount/refcount.sty"
+digest = "sha256:1bd5d42025520bef74f8808af99cf3f3be7d2e3774b9931bf85c11ba81bb6cab"
+package = "refcount"
+
+[[file]]
+path = "texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty"
+digest = "sha256:7771d8fb8f76147d1d6fc5b205c8989feb270bafccd6021570cd7e5152ead1d6"
+package = "rerunfilecheck"
+
+[[file]]
+path = "texmf-dist/tex/latex/setspace/setspace.sty"
+digest = "sha256:40037cd787ed53ada6be53a814203a37d0c00616e2894ec34675f1817543d8f8"
+package = "setspace"
+
+[[file]]
+path = "texmf-dist/tex/latex/siunitx/siunitx.sty"
+digest = "sha256:a27b92e649d442933c6442a1da2eb01589545108d77bea758d12ea8d6f25eba7"
+package = "siunitx"
+
+[[file]]
+path = "texmf-dist/tex/latex/titlesec/titlesec.sty"
+digest = "sha256:82a440377f90231b37433ae1ab7d8b16479be7bc47f302064b53e85d70d59a39"
+package = "titlesec"
+
+[[file]]
+path = "texmf-dist/tex/latex/tools/array.sty"
+digest = "sha256:537013de60c6606caecfc2eee9b81cd95f093ebb0f99b43277775073f00d9160"
+package = "tools"
+
+[[file]]
+path = "texmf-dist/tex/latex/translations/translations-basic-dictionary-english.trsl"
+digest = "sha256:26be1ea694482f1090ce60202899ddd0f971ff13e7d29616a6b2f103605d68f4"
+package = "translations"
+
+[[file]]
+path = "texmf-dist/tex/latex/translations/translations.sty"
+digest = "sha256:a19cfaa9a53ed715098609223708c9a34f9ed9b8ed726740c907d58c7015d5a0"
+package = "translations"
+
+[[file]]
+path = "texmf-dist/tex/latex/url/url.sty"
+digest = "sha256:2373f56849ac606473e77053e5c1d14c92aba312b3f684e02a130eaf36f2de47"
+package = "url"
+
+[[file]]
+path = "texmf-dist/tex/latex/xcolor/xcolor.sty"
+digest = "sha256:478888f8e8f00345fd645b6cdd6fa7db1e9efdd6f585b25c89bb3665d9029295"
+package = "xcolor"
+
+[[file]]
+path = "texmf-dist/web2c/texmf.cnf"
+digest = "sha256:13836992830cff05863fd6cbe6ad58dc819d85cafcff61c36df3df244d2cee78"
+package = "kpathsea"
+
+[[file]]
+path = "texmf-local/ls-R"
+digest = "sha256:d13de77ada7778cf11a14b13febe40e2639b102137c4089228f684b0f552c6e2"
+
+[[file]]
+path = "texmf-var/fonts/map/pdftex/updmap/pdftex.map"
+digest = "sha256:273050039d8499da019d917c3dc78f966ccd56c8e392145db9c10f0df2d00bec"

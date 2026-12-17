@@ -1,0 +1,69 @@
+% Chapter 1
+
+\chapter{Introduction}
+\label{ch:introduction}
+
+\section{Using this template}
+
+Each chapter lives in its own file under \texttt{Chapters/} and is pulled in
+from \texttt{main.tex} with \verb|\include{Chapters/Chapter1}|. Add a chapter
+by copying this file, renaming it, and adding one more \verb|\include| line.
+The thesis details on the title page, abstract and declaration are set once,
+near the top of \texttt{main.tex}.
+
+\section{Background}
+
+Bed-load transport is usually estimated from formulas calibrated in flumes,
+such as the one by \citet{meyer-peter1948}. In a flume the channel width is
+fixed; in a braided river it is not. Field studies have long noted that the
+active width of a braided channel changes through a flood
+\citep{ashmore1991}, which a fixed-width formula cannot capture.
+
+\subsection{Transport formula}
+
+Written in terms of the Shields number $\theta$, the Meyer-Peter and M\"uller
+relation gives the dimensionless transport rate as
+\begin{equation}
+  \frac{q_b}{\sqrt{(s-1) g D^3}} = 8\,(\theta - \theta_c)^{3/2},
+  \label{eq:mpm}
+\end{equation}
+where $s = \rho_s/\rho_w$ and $\theta_c \approx 0.047$ is the threshold of
+motion. Equation~\eqref{eq:mpm} is applied per unit width, so its total depends
+directly on the width that is assumed to be active.
+
+\section{Field sites}
+
+Table~\ref{tab:sites} lists the three reaches surveyed. Figure~\ref{fig:width}
+shows how the active width at one of them changed through a typical flood.
+
+\begin{table}[ht]
+\centering
+\caption{The three surveyed reaches.}
+\label{tab:sites}
+\begin{tabular}{lrrr}
+\toprule
+Reach & Length (km) & Mean slope & Median grain (mm) \\
+\midrule
+Upper  & 2.1 & 0.0062 & 38 \\
+Middle & 3.4 & 0.0048 & 27 \\
+Lower  & 2.8 & 0.0035 & 19 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\setlength{\unitlength}{1mm}
+\begin{picture}(100,45)
+  \put(0,5){\vector(1,0){100}}\put(0,5){\vector(0,1){40}}
+  \put(88,0){\small time}\put(-3,42){\small $W$}
+  \qbezier(5,10)(30,12)(45,38)\qbezier(45,38)(60,30)(95,14)
+\end{picture}
+\caption{Active channel width $W$ rising and falling through a flood (sketch).}
+\label{fig:width}
+\end{figure}
+
+\section{Thesis outline}
+
+Chapter~\ref{ch:introduction} sets out the problem. Appendix~\ref{app:survey}
+records the survey equipment and its stated accuracy.

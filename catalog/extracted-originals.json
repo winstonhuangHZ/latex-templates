@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "original_commit": "ac74ca921f7b1ee8c28ba29c59331cd77520c3df",
+  "notes": "Members were preserved byte-for-byte. Extraction is not compile or engine verification. Original ZIPs remain available at the original commit.",
+  "archives": [
+    {
+      "archive": "academic-title-page.zip",
+      "archive_sha256": "34e0d4679f5c204e23b148df1851b3039009e2b1b4889b93446abcccb52de785",
+      "path": "general/academic-title-page",
+      "entry": "general/academic-title-page/main.tex",
+      "files": 3
+    },
+    {
+      "archive": "acs-publications.zip",
+      "archive_sha256": "0832cb1782166432694dea4199e13048524b858c4ddc1c7619647d359711ab90",
+      "path": "papers/acs-publications",
+      "entry": "papers/acs-publications/main.tex",
+      "files": 5
+    },
+    {
+      "archive": "amsart.zip",
+      "archive_sha256": "543ce8333b8b40558cf6d360c480dee0c2f6395bed563e814b50ea3325db68f7",
+      "path": "papers/amsart",
+      "entry": "papers/amsart/main.tex",
+      "files": 4
+    },
+    {
+      "archive": "amsproc-proceedings.zip",
+      "archive_sha256": "89512a7228ee902a4c2534deaf4107d1e9cf051d3adc76ca4c2776efcd12de66",
+      "path": "papers/amsproc-proceedings",
+      "entry": "papers/amsproc-proceedings/main.tex",
+      "files": 5
+    },
+    {
+      "archive": "amurmaple-beamer.zip",
+      "archive_sha256": "a8abf6d016d56d2c33da4c740d63124668c3a658a4bfdb9bdae9d5982e611cbb",
+      "path": "presentations/amurmaple-beamer",
+      "entry": "presentations/amurmaple-beamer/main.tex",
+      "files": 3
+    },
+    {
+      "archive": "apa7.zip",
+      "archive_sha256": "d0a4da106a32428de497b675ef756bd442d9b7cbad19837a83e4d3272555a30c",
+      "path": "papers/apa7",
+      "entry": "papers/apa7/main.tex",
+      "files": 4
+    },
+    {
+      "archive": "arguelles-beamer.zip",
+      "archive_sha256": "40a8247cb0e5933660b2091f593fc58d19f8cf762f1733a726bc66fdc8e6ac9c",
+      "path": "presentations/arguelles-beamer",
+      "entry": "presentations/arguelles-beamer/main.tex",
+      "files": 3
+    },
+    {
+      "archive": "arxiv-style.zip",
+      "archive_sha256": "bb1cee3f6741632b11bb15cb62c17b8e76dd6e5ffaa523117db08b33cbd66024",
+      "path": "papers/arxiv-style",
+      "entry": "papers/arxiv-style/main.tex",
+      "files": 5
+    },
+    {
+      "archive": "classic-lined-title-page.zip",
+      "archive_sha256": "d48128f21404fcb1c20c27e1caf8e1e410cdf74eac40ad2f0e6b07815d80fce9",
+      "path": "general/classic-lined-title-page",
+      "entry": "general/classic-lined-title-page/main.tex",
+      "files": 3
+    },
+    {
+      "archive": "corporate-quarterly-financial-statement.zip",
+      "archive_sha256": "51f670758c2bcda6368eada280515a83160135e302cbc2d1c923fcc2273daff4",
+      "path": "reports/corporate-quarterly-financial-statement",
+      "entry": "reports/corporate-quarterly-financial-statement/main.tex",
+      "files": 4
+    },
+    {
+      "archive": "cover-letter-simple.zip",
+      "archive_sha256": "3dee59524b6ee8a17582d674f907bae81b5db13fabc5095b514ea9987b29f267",
+      "path": "general/cover-letter-simple",
+      "entry": "general/cover-letter-simple/main.tex",
+      "files": 5
+    },
+    {
+      "archive": "cuisine-recipe-steps.zip",
+      "archive_sha256": "8475d973e6fe77e407ceb62edd7e5e00a0e82e520727036b5c15f4c3c9f535af",
+      "path": "recipes/cuisine-recipe-steps",
+      "entry": "recipes/cuisine-recipe-steps/main.tex",
+      "files": 4
+    },
+    {
+      "archive": "dortmund-title-page-starter.zip",
+      "archive_sha256": "f4eb0cba36ddc967efc71630e74a4f5d5c1ee78745fd9470f2bc04808945729a",
+      "path": "general/dortmund-title-page-starter",
+      "entry": "general/dortmund-title-page-starter/main.tex",
+      "files": 3
+    },
+    {
+      "archive": "elsarticle-academic-journal.zip",
+      "archive_sha256": "f13f1aac4cfd5ce194f0371444ea124db2296e8fea771b16ee9565abadd0218a",
+      "path": "papers/elsarticle-academic-journal",
+      "entry": "papers/elsarticle-academic-journal/main.tex",
+      "files": 4
+    },
+    {
+      "archive": "elsevier-book.zip",
+      "archive_sha256": "af0b78bd0447c425141e5170762e3ce0f2442b332c6c9c05c880ee9c9f101419",
+      "path": "books/elsevier-book",
+      "entry": "books/elsevier-book/main.tex",
+      "files": 23
+    },
+    {
+      "archive": "exam-lite.zip",
+      "archive_sha256": "543aa605617dd82d07d78312d9a78669cfbc9e5302966ce8e03ea2c74d998c99",
+      "path": "teaching/exam-lite",
+      "entry": "teaching/exam-lite/main.tex",
+      "files": 4
+    },
+    {
+      "archive": "fphw-assignment.zip",
+      "archive_sha256": "80e5bd482c1f8775ad3b5d423788b8f8c3a7867233add9cf7cabeef97847043b",
+      "path": "teaching/fphw-assignment",
+      "entry": "teaching/fphw-assignment/main.tex",
+      "files": 5
+    },
+    {
+      "archive": "ieee.zip",
+      "archive_sha256": "0a8914c05698d393380b0ea3217d0a6846e6ca8e1ecce21d5c8e80f266492b19",
+      "path": "papers/ieee",
+      "entry": "papers/ieee/main.tex",
+      "files": 4
+    },
+    {
+      "archive": "jambro-beamer.zip",
+      "archive_sha256": "39abbf010a575131034c507b430742418d4f9127ede41a358d429686e9f5d287",
+      "path": "presentations/jambro-beamer",
+      "entry": "presentations/jambro-beamer/main.tex",
+      "files": 4
+    },
+    {
+      "archive": "masters-doctoral-thesis.zip",
+      "archive_sha256": "ea8253f932f8d5a097edc01177f9b0951ac49271cb2b6986673a62a82e5ca69a",
+      "path": "theses/masters-doctoral-thesis",
+      "entry": "theses/masters-doctoral-thesis/main.tex",
+      "files": 7
+    },
+    {
+      "archive": "math-homework.zip",
+      "archive_sha256": "f169cede821af97a423616b8208662719cfa41172d01461bc4b69b52a8071726",
+      "path": "teaching/math-homework",
+      "entry": "teaching/math-homework/main.tex",
+      "files": 5
+    },
+    {
+      "archive": "mla-paper.zip",
+      "archive_sha256": "d7f44c33c3cee8243eddb862b6ccf598cd3ccc2de842403c1d783aa009629494",
+      "path": "papers/mla-paper",
+      "entry": "papers/mla-paper/main.tex",
+      "files": 4
+    },
+    {
+      "archive": "newspaper.zip",
+      "archive_sha256": "2fd11e94a9b2ecf9fa2c042aad96b7fd5934538d8fa58db5c91df093c2aa7315",
+      "path": "editorial/newspaper",
+      "entry": "editorial/newspaper/main.tex",
+      "files": 4
+    },
+    {
+      "archive": "pretty-recipe-cookbook.zip",
+      "archive_sha256": "500de4d7c6a57e4477c7400482a692b38174dfedcd3e7c106aab2b25d210c6e9",
+      "path": "recipes/pretty-recipe-cookbook",
+      "entry": "recipes/pretty-recipe-cookbook/main.tex",
+      "files": 7
+    },
+    {
+      "archive": "professional-formal-letter.zip",
+      "archive_sha256": "110b8e581cae3aa314fe0d336176f9864690c13b486012babca56a038e502e0a",
+      "path": "general/professional-formal-letter",
+      "entry": "general/professional-formal-letter/main.tex",
+      "files": 3
+    },
+    {
+      "archive": "recommendation-formal-letter.zip",
+      "archive_sha256": "00b7e23220430965c9a4768447b238c07c161f6afdd8bd209f69d8de313c06b7",
+      "path": "general/recommendation-formal-letter",
+      "entry": "general/recommendation-formal-letter/main.tex",
+      "files": 4
+    },
+    {
+      "archive": "scientific-poster-klb2.zip",
+      "archive_sha256": "9f4bad37bea0dcc62852b578a32df0f0a70bf500ff36f8651fb37f0796cae8f0",
+      "path": "posters/scientific-poster-klb2",
+      "entry": "posters/scientific-poster-klb2/main.tex",
+      "files": 4
+    },
+    {
+      "archive": "short-three-column-newsletter.zip",
+      "archive_sha256": "c76c908a07849f46cf24dc33eb3fa5c2e10263857eec3a7befd250eab3f3d3e8",
+      "path": "editorial/short-three-column-newsletter",
+      "entry": "editorial/short-three-column-newsletter/main.tex",
+      "files": 3
+    },
+    {
+      "archive": "simple-article.zip",
+      "archive_sha256": "fa39afabd6fa5c6e01de1cfa495105873a8ed8e912ecdeb21946a84bc57c77d7",
+      "path": "papers/simple-article",
+      "entry": "papers/simple-article/main.tex",
+      "files": 6
+    },
+    {
+      "archive": "simpleplus-beamer.zip",
+      "archive_sha256": "906d5333f7f48d02b961e39bfd253cb0d425f1d39b66e813627bc1758f671546",
+      "path": "presentations/simpleplus-beamer",
+      "entry": "presentations/simpleplus-beamer/main.tex",
+      "files": 3
+    },
+    {
+      "archive": "stanford-thesis.zip",
+      "archive_sha256": "8f9b2738f91330807cf58941bbf83056f0728194f95027a93a163a075c2eff3b",
+      "path": "theses/stanford-thesis",
+      "entry": "theses/stanford-thesis/main.tex",
+      "files": 7
+    }
+  ]
+}

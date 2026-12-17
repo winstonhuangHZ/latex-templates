@@ -1,0 +1,88 @@
+\documentclass[final]{beamer}
+\usepackage[size=a0,scale=1.15]{beamerposter}
+\usepackage{tikz}
+\usepackage{booktabs}
+\usepackage{lmodern}
+\definecolor{navy}{HTML}{102A43}
+\definecolor{orange}{HTML}{D97706}
+\definecolor{paper}{HTML}{F7FAFC}
+\setbeamercolor{normal text}{fg=navy,bg=paper}
+\setbeamercolor{block title}{fg=white,bg=navy}
+\setbeamercolor{block body}{fg=navy,bg=white}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{block begin}{\begin{beamercolorbox}[rounded=true,sep=0.8em]{block title}\Large\bfseries\insertblocktitle\end{beamercolorbox}\nointerlineskip\begin{beamercolorbox}[sep=1em]{block body}}
+\setbeamertemplate{block end}{\end{beamercolorbox}\vspace{1em}}
+\title{From noisy measurements to an explainable forecast}
+\author{Ravi Okafor, Elena Silva, and Noor Patel}
+\institute{Open Methods Group \quad \texttt{hello@example.org}}
+\newcommand{\sectiontitle}[1]{\begin{beamercolorbox}[wd=\linewidth,sep=0.6em]{block title}\Large\bfseries #1\end{beamercolorbox}\vspace{0.35em}}
+\begin{document}
+\begin{frame}[t]
+\begin{beamercolorbox}[wd=\paperwidth,sep=1.8em,leftskip=2em]{block title}
+{\fontsize{48}{54}\selectfont\bfseries\inserttitle}\par\vspace{0.4em}{\Large\insertauthor\hfill\insertinstitute}
+\end{beamercolorbox}\vspace{1em}
+\begin{columns}[t,totalwidth=0.96\paperwidth]
+\begin{column}{0.30\paperwidth}
+\sectiontitle{Motivation}
+Short-horizon forecasts are often accurate enough to act on, but difficult to
+audit. We ask whether a sparse, monotonic feature summary can expose the
+reason for each forecast without sacrificing calibration.
+\begin{block}{Data}
+  18,240 hourly observations from three monitored facilities. We reserve the
+  final six weeks at each site for an untouched test set.
+\end{block}
+\begin{block}{Contributions}
+  \begin{enumerate}\itemsep0.4em
+    \item A stable feature summary for irregular sensor streams.
+    \item A calibrated forecast with a human-readable rationale.
+    \item An evaluation split that tests transfer between facilities.
+  \end{enumerate}
+\end{block}
+\end{column}
+\begin{column}{0.37\paperwidth}
+\sectiontitle{Method}
+\begin{block}{Three-stage pipeline}
+\centering
+\begin{tikzpicture}[node distance=1.7cm, every node/.style={font=\large}, box/.style={draw=navy,rounded corners,fill=orange!15,minimum width=8cm,minimum height=1.25cm,align=center}]
+\node[box] (raw) {raw stream\\missingness + drift checks};
+\node[box,below of=raw] (features) {monotonic features\\rolling level, slope, volatility};
+\node[box,below of=features] (model) {calibrated model\\forecast + contribution scores};
+\draw[->,very thick,orange] (raw)--(features);
+\draw[->,very thick,orange] (features)--(model);
+\end{tikzpicture}
+\end{block}
+\begin{block}{Results}
+\centering
+\begin{tabular}{lccc}
+\toprule Method & MAE & 90\% coverage & Transfer MAE\\\midrule
+Seasonal baseline & 1.84 & 0.82 & 2.41\\
+Black-box ensemble & 1.12 & 0.89 & 1.76\\
+Our approach & \textbf{1.09} & \textbf{0.91} & \textbf{1.48}\\
+\bottomrule
+\end{tabular}
+\end{block}
+\end{column}
+\begin{column}{0.25\paperwidth}
+\sectiontitle{Interpretation}
+\begin{block}{The forecast says why}
+  The strongest positive contribution is the recent slope; the strongest
+  negative contribution is the recovery after the previous peak. The model
+  declines to issue a confident forecast when both signals disagree.
+\end{block}
+\begin{block}{Limitations}
+  \begin{itemize}\itemsep0.4em
+    \item Three facilities are not a universal deployment test.
+    \item Contribution scores describe the model, not causality.
+    \item Extreme missingness remains an abstention case.
+  \end{itemize}
+\end{block}
+\begin{block}{Take-home}
+  A small, stable feature vocabulary can make a useful forecast easier to
+  challenge, transfer, and improve.
+\end{block}
+\vfill\small\textbf{Contact}\quad example.org/forecast\\[0.4em]
+\textbf{Acknowledgements}\quad Open Data Methods Fund
+\end{column}
+\end{columns}
+\end{frame}
+\end{document}

@@ -1,0 +1,10 @@
+{
+  "floats": [
+    {
+      "label": "fig:signal",
+      "callout": "callout:signal",
+      "max_lag_pages": 0,
+      "caption_contains": "The measured marker."
+    }
+  ]
+}

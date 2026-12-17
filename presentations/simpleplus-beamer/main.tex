@@ -1,0 +1,73 @@
+\documentclass[10pt]{beamer}
+\usetheme{SimplePlus}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs}
+
+\title{Introducing the New API}
+\subtitle{A minimalist theme with its own title and section pages}
+\author{Daniel Osei}
+\institute{Developer Platform}
+\date{\today}
+
+\begin{document}
+
+\frame{\titlepage}
+
+\begin{frame}{Overview}
+  \tableofcontents
+\end{frame}
+
+\section{What changed}
+
+\begin{frame}{Highlights}
+  \begin{itemize}
+    \item A single token replaces the three legacy auth headers
+    \item Pagination is now cursor-based instead of offset-based
+    \item Rate limits are returned in response headers, not just on 429
+  \end{itemize}
+\end{frame}
+
+\section{Migration}
+
+\begin{frame}{Timeline}
+  \begin{table}
+    \centering
+    \begin{tabular}{ll}
+      \toprule
+      Date & Milestone \\
+      \midrule
+      Sep 1 & New API available in parallel \\
+      Oct 1 & Old API marked deprecated \\
+      Dec 1 & Old API turned off \\
+      \bottomrule
+    \end{tabular}
+  \end{table}
+\end{frame}
+
+\begin{frame}{Getting help}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{Docs}
+      \begin{itemize}
+        \item Migration guide
+        \item Changelog
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{Support}
+      \begin{itemize}
+        \item \#api-migration channel
+        \item Office hours, Thursdays
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}
+  \centering
+  \Large Thank you
+\end{frame}
+
+\end{document}

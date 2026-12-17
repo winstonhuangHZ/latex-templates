@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "scope": "Independent source-only teaching layouts, not downloaded coursework.",
+  "templates": [
+    {
+      "id": "ocw-textbook",
+      "title": "Maths textbook or course reader",
+      "kind": "textbook",
+      "entry": "assets/ocw-textbook/main.tex",
+      "readme": "assets/ocw-textbook/README.md",
+      "class": "KOMA-Script scrbook",
+      "engines_tested": ["pdfLaTeX", "XeLaTeX"],
+      "description": "A book starter with front matter, two worked chapters, numbered definitions and equations, theorem, proof, exercise and answer sketches.",
+      "when": "A mathematics, algorithms or science textbook needs genuine chapter hierarchy rather than a stack of single-page handouts.",
+      "look": "Single-column serif text, a restrained title page, numbered statements and exercises, a compact table and running chapter heads."
+    },
+    {
+      "id": "ocw-lecture-notes",
+      "title": "Lecture or recitation handout",
+      "kind": "handout",
+      "entry": "assets/ocw-lecture-notes/main.tex",
+      "readme": "assets/ocw-lecture-notes/README.md",
+      "class": "LaTeX article",
+      "engines_tested": ["pdfLaTeX", "XeLaTeX"],
+      "description": "A short instructor handout with an objective, a worked derivation, table and student checkpoint.",
+      "when": "A topic needs a classroom handout, review sheet or one-session explanation, not a book chapter.",
+      "look": "Compact single-column page with clear objective, numbered discussion and unobtrusive rules on the worked table."
+    },
+    {
+      "id": "ocw-problem-set",
+      "title": "Problem set and solution key",
+      "kind": "assignment",
+      "entry": "assets/ocw-problem-set/main.tex",
+      "readme": "assets/ocw-problem-set/README.md",
+      "class": "LaTeX article",
+      "engines_tested": ["pdfLaTeX", "XeLaTeX"],
+      "description": "An assignment starter with course metadata, collaboration line, points, numbered problems, lettered parts and a solutions toggle.",
+      "when": "A graded problem set, worksheet, homework or answer key needs style shared between student and instructor variants.",
+      "look": "Monochrome course and assignment header, compact problem headings, stable lettered parts and separated answers when enabled."
+    }
+  ]
+}

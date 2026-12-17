@@ -1,0 +1,50 @@
+\chapter{Change from one step to the next}
+\label{ch:recurrences}
+
+A recurrence records how a quantity changes before it tells us its value after
+many steps. We will use a simple growth model to connect those two descriptions.
+By the end of the chapter, you should be able to recover a sequence from a
+starting value and a constant increment.
+
+\section{Initial value and update rule}
+
+\begin{definition}
+A first-order recurrence specifies each term after the initial term as
+a function of the preceding term. The initial value gives the term at which
+the update starts.
+\end{definition}
+
+Consider a reading group that begins with four members. If three members join
+each week and no one leaves, its size \(a_n\) after \(n\) weeks satisfies
+\begin{equation}
+\label{eq:update}
+a_0 = 4, \qquad a_{n+1} = a_n + 3 \quad (n \ge 0).
+\end{equation}
+
+\begin{theorem}
+\label{thm:constant-increment}
+If \(a_{n+1}=a_n+d\) for all integers \(n\ge 0\), then \(a_n=a_0+nd\).
+\end{theorem}
+\begin{proof}
+The formula gives the correct starting value at \(n=0\).
+If it holds at \(n\), then \(a_{n+1}=a_n+d=a_0+nd+d=a_0+(n+1)d\).
+Induction proves the formula for all \(n\ge 0\).
+\end{proof}
+
+\begin{example}
+For the reading group in \eqref{eq:update}, Theorem~\ref{thm:constant-increment}
+gives \(a_5=4+5(3)=19\). At six weeks the group has \(22\) members, so
+week six is the first week at which it has at least twenty.
+\end{example}
+
+\section{Exercises}
+\begin{exercise}
+A tray starts with twelve seedlings. Two are removed at the end of each day.
+Write a recurrence for the number remaining and state how long the model applies.
+\end{exercise}
+\ifshowsolutions
+\begin{solution}
+The rule \(s_{n+1}=s_n-2\), with \(s_0=12\), gives \(s_n=12-2n\) for
+\(0\le n\le 6\). It stops when the tray is empty.
+\end{solution}
+\fi

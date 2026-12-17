@@ -1,0 +1,28 @@
+\newpage
+\appendix
+
+\section{主要符号表}
+
+\begin{table}[htbp]
+    \centering
+    \caption{全文主要符号}
+    \label{tab:symbols}
+    \begin{tabular}{ll}
+        \toprule
+        符号 & 含义 \\
+        \midrule
+        $\mathbf{p}_k$              & $k$ 时刻机器人在世界系下的位置 \\
+        $\mathbf{q}_k$              & $k$ 时刻的姿态四元数 \\
+        $\mathbf{P}_k$              & 状态估计的协方差矩阵 \\
+        $\mathbf{H}_{\mathrm{L}}$   & 激光残差对状态的雅可比 \\
+        $\lambda_{\min}$            & 雅可比 Gram 矩阵的最小特征值 \\
+        $\alpha$                    & 规划代价中的不确定度权重 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\section{参数设置}
+
+实验中使用的主要参数取值：退化阈值 $\tau = 0.05$，噪声基准
+$\sigma_0 = 0.02\,\mathrm{m}$，特征值下限 $\lambda_{\min} = 10^{-3}$，
+规划权重 $\alpha = 0.6$，局部地图保留最近 $40$ 帧。

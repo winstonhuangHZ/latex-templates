@@ -1,0 +1,68 @@
+\section{系统总体设计}
+
+\subsection{硬件平台}
+
+实验平台为一台四轮差速底盘，传感器配置如表~\ref{tab:hardware} 所示。所有传感器
+通过硬件触发同步，时间戳对齐误差小于 $1\,\mathrm{ms}$。
+
+\begin{table}[htbp]
+    \centering
+    \caption{实验平台的传感器配置}
+    \label{tab:hardware}
+    \begin{tabular}{llcc}
+        \toprule
+        传感器 & 型号 & 频率 / Hz & 主要作用 \\
+        \midrule
+        二维激光雷达 & 示例型号 L-16   & 10  & 扫描匹配、建图 \\
+        单目相机     & 示例型号 C-200  & 30  & 特征跟踪、回环 \\
+        惯性测量单元 & 示例型号 I-100  & 200 & 状态传播 \\
+        轮式编码器   & 底盘内置        & 50  & 速度约束 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{软件架构}
+
+系统分为三层，如图~\ref{fig:architecture} 所示。感知层负责去畸变与特征提取；
+估计层运行误差状态卡尔曼滤波，输出位姿与协方差；决策层根据位姿与协方差进行
+路径规划。协方差是估计层向决策层传递的关键信息，也是本文方法与常规流水线的
+主要区别。
+
+\begin{figure}[htbp]
+    \centering
+    \begin{tikzpicture}[
+        node distance = 6mm and 9mm,
+        box/.style = {draw, rounded corners=2pt, minimum height=8mm,
+                      minimum width=24mm, align=center, font=\small},
+        lay/.style = {draw, dashed, rounded corners=3pt, inner sep=3mm},
+        >={Stealth[length=2mm]}
+    ]
+        \node[box] (lidar) {激光雷达};
+        \node[box, below=of lidar] (cam) {单目相机};
+        \node[box, below=of cam] (imu) {惯性单元};
+
+        \node[box, right=of cam, minimum width=26mm] (pre)
+            {去畸变\\特征提取};
+        \node[box, right=of pre, minimum width=28mm] (eskf)
+            {误差状态\\卡尔曼滤波};
+        \node[box, right=of eskf, minimum width=26mm] (plan)
+            {代价地图\\路径规划};
+        \node[box, below=of plan, minimum width=26mm] (ctrl) {轨迹跟踪};
+
+        \draw[->] (lidar) -- (pre);
+        \draw[->] (cam)   -- (pre);
+        \draw[->] (imu)   -- (pre);
+        \draw[->] (pre)   -- (eskf);
+        \draw[->] (eskf)  -- node[above, font=\scriptsize] {位姿}
+                             node[below, font=\scriptsize] {协方差} (plan);
+        \draw[->] (plan)  -- (ctrl);
+    \end{tikzpicture}
+    \caption{系统总体架构。协方差与位姿一同送入规划模块}
+    \label{fig:architecture}
+\end{figure}
+
+\subsection{坐标系标定}
+
+相机与激光雷达之间的外参通过标定板离线标定，重投影误差的均方根为
+$0.31\,\mathrm{px}$。惯性单元与激光雷达之间的外参在系统启动阶段由一段激励轨迹
+在线估计，收敛后固定。

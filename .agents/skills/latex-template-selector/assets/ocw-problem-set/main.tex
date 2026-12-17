@@ -1,0 +1,91 @@
+% Generic assignment and solution-key starter.
+% This file and its example problems are independent of the MIT OCW files
+% listed in README.md. No institutional marks or course code are included.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.95in]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+  \setmainfont[SmallCapsFont=lmromancaps10-regular.otf]{Latin Modern Roman}
+\fi
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{enumitem}
+
+% Edit these fields, then replace the example problems below.
+\newcommand{\coursetitle}{Discrete Methods}
+\newcommand{\termname}{Autumn term}
+\newcommand{\assignmenttitle}{Problem Set 1}
+\newcommand{\duedate}{Friday, 16 October, 5 p.m.}
+\newcommand{\totalmarks}{20 points}
+
+% Change this line to \solutionstrue to publish the key. If distributing
+% TeX source to students, remove solution bodies from their copy.
+\newif\ifsolutions
+\solutionsfalse
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlist[enumerate]{label=(\alph*),leftmargin=*,topsep=4pt,itemsep=4pt}
+
+\newcounter{problem}
+\newcommand{\points}[1]{\textnormal{[#1 pts]}}
+\newcommand{\problem}[2]{%
+  \refstepcounter{problem}%
+  \par\bigskip\noindent
+  \textbf{Problem \theproblem. #1}\hfill\points{#2}\par\nobreak
+}
+\NewDocumentEnvironment{solution}{+b}
+  {\ifsolutions\begin{proof}[Solution]#1\end{proof}\fi}
+  {}
+
+\begin{document}
+\noindent\textsc{\coursetitle}\hfill\termname\par
+\vspace{2pt}\hrule\vspace{8pt}
+{\LARGE\bfseries \assignmenttitle\ifsolutions\space\textnormal{\large / Solution key}\fi\par}
+\noindent\textbf{Due:} \duedate\hfill\textbf{Total:} \totalmarks\par
+\ifsolutions\else
+  \noindent Name: \rule{1.7in}{0.4pt}\hfill Collaborators: \rule{1.6in}{0.4pt}\par
+\fi
+\vspace{2pt}
+Explain your reasoning. Where a justification is requested, a final value
+or a yes/no answer by itself is not sufficient.
+
+\problem{Counting room labels}{12}\label{prob:labels}
+A room label is a three-digit code, so a leading zero is allowed.
+A label is reserved if it contains at least one 0 or at least one 9.
+\begin{enumerate}
+  \item \points{4} How many labels contain neither digit?
+  \item \points{4} How many labels are reserved?
+  \item \points{4} How many labels contain both a 0 and a 9?
+\end{enumerate}
+
+\begin{solution}
+\begin{enumerate}
+  \item Each position has eight allowable digits, giving $8^3=512$ labels.
+  \item Complementing part (a) gives $10^3-8^3=488$ reserved labels.
+  \item There are $10^3-9^3$ labels containing a 0, and the same number
+    containing a 9. Inclusion--exclusion gives
+    $2(10^3-9^3)-488=54$ labels containing both.\qedhere
+\end{enumerate}
+\end{solution}
+
+\problem{A parity invariant}{8}
+Three counters start at $(0,0,0)$. A move chooses two different counters
+and adds one to each of them.
+\begin{enumerate}
+  \item \points{4} Prove that $(2,3,4)$ is unreachable.
+  \item \points{4} Give an explicit move sequence reaching $(1,2,3)$.
+\end{enumerate}
+
+\begin{solution}
+\begin{enumerate}
+  \item The sum starts at zero and increases by two on each move, so
+    it remains even. The target sum is $2+3+4=9$.
+  \item Choose counters $(1,3)$ once and $(2,3)$ twice. The corresponding
+    states are $(1,0,1)$, $(1,1,2)$, and $(1,2,3)$.\qedhere
+\end{enumerate}
+\end{solution}
+\end{document}

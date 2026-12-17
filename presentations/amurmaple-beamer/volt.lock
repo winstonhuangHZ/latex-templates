@@ -1,0 +1,1045 @@
+version = 3
+source_date_epoch = 1787806317
+
+[snapshot]
+id = "texmf-2025.2"
+root_digest = "sha256:de4cb2e0da7c123067d86fd5ceae67145fb01b99697781ba5afc7126128cc6b9"
+
+[toolchain]
+release = "volt-0.1.0-dev"
+bundles = {  }
+
+[project]
+schema = 1
+distribution = "texlive"
+release = "2026"
+channel = "stable"
+source_dir = "."
+extra_paths = []
+out_dir = "build"
+
+[output]
+name = "main"
+root = "main.tex"
+type = "pdf"
+engine = "pdftex"
+tex_format = "latex"
+bibliography = "none"
+index = "none"
+sync = ["synctex"]
+shell_escape = false
+tools = []
+reproducible = true
+runtimes = ["native-x86_64-linux", "browser"]
+
+[[file]]
+path = "texmf-dist/fonts/enc/dvips/base/ec.enc"
+digest = "sha256:bd865bb53fe3c2f479efa8e3d92e1027db5e64a1d7c0ced7884d6c9ee65c0b48"
+
+[[file]]
+path = "texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc"
+digest = "sha256:0b8a4865363ad2acb3718af53a43a8b1a16a143900bba8e672813d4a6e07b4fc"
+
+[[file]]
+path = "texmf-dist/fonts/enc/dvips/fontawesome5/fa5free0.enc"
+digest = "sha256:e70f5935cf6fb626f992305543d029370cb45289a04570684eb2e10917636e49"
+
+[[file]]
+path = "texmf-dist/fonts/map/fontname/texfonts.map"
+digest = "sha256:d9693993efdc7d0b9ab3df777589995d43e24eeae95f12b6a230a19caadeaa42"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ecsi1000.tfm"
+digest = "sha256:fa23a4da8c1ab16483f9fcf6a2d5394c6d6f5dda43b7076824761348dbf6b04e"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ecsi1440.tfm"
+digest = "sha256:03b49cb30e70df9f0be1fba5df5e7ed234db14b11f376e8fcfc0ef25c6591b10"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ecss0500.tfm"
+digest = "sha256:da77db6d2ab8f8e5b6ff1d4a7a8fadbd2700f9164955c82b5932adfc1bfe398e"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ecss0700.tfm"
+digest = "sha256:c8515b0d1541686cf5194a76dcaaf4afb2394d634c31bb10e3b9510ce2a9e8b4"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ecss0800.tfm"
+digest = "sha256:cda1e205689dc7277d3c36fcf8fc5db9ce54fecf4bf3b9ff3a7061e0f0f06694"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ecss0900.tfm"
+digest = "sha256:a0662d9cbad17072c6327c28f82edff65dce9e6273d894ec5d5e6528381074ac"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ecss1000.tfm"
+digest = "sha256:1bb9c017447c763488fc2dcf555e4ff8329e6610a579fa71269af3704c91e8f9"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ecss1440.tfm"
+digest = "sha256:215df3918501eeca47ca0078feaaa5ddc0679fb1f1f7357aa4cdf05a90a86169"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ecss2074.tfm"
+digest = "sha256:5ce0ab78243333799202eb3453c14b5216441be24f2b26001b51a8f82c84ed9f"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ecsx0900.tfm"
+digest = "sha256:5549f6e868a263d172c260ed144c29ee8ba3dd895638e1f0c97c52742c563f5e"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ecsx1000.tfm"
+digest = "sha256:12262030a1a9c31ba8f627c1008c52ae0c2d63d0ba9dfce37dcd2401463e0c18"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ecsx1200.tfm"
+digest = "sha256:a349df9a449134aef48ee3330df099c6561e1fd2b59154d2696e6a74ac20f6c9"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ecsx1440.tfm"
+digest = "sha256:c3f0b77c8d5f497c28d056725180b06b77a24c5fecc05bce36cc6c35c3801ba0"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ecsx2074.tfm"
+digest = "sha256:156c75365d57db3b3b3b4d81cfa21c71c3532333a190cc80bb662de2a0401731"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ectt0800.tfm"
+digest = "sha256:2cbf3056ec988764683bbc632b6766d514e869374abbdf9d9664aa3343fc86a4"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/jknappen/ec/ectt0900.tfm"
+digest = "sha256:1f1b8ce92e76386599638a4faf1c6a8db77c98a1f8fe0a86dc8a216f0f73ea84"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm"
+digest = "sha256:373172fe340e4aede5129b89d65f576bfb1fe6932bd55c38f60bcaa84f3d1188"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex9.tfm"
+digest = "sha256:70ca3442c95cd6cf3437ab7c2d0e4b9797531eacfe400dccc61d04bda288bae0"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/amsfonts/symbols/msam10.tfm"
+digest = "sha256:3b54bde5cb0e0bd071eea7bc702ed3a1a284f786779ef8e75b06eba4104bb9f2"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/amsfonts/symbols/msam5.tfm"
+digest = "sha256:c800d1dfd533040219fcc06d52e0e00c2a20fb9b0039fe9f58ccec53fd003a9f"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/amsfonts/symbols/msam7.tfm"
+digest = "sha256:719d100c110fa1cfae9ad0b63e6c21753f4980f925fa516c1a04961e206f69d5"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm"
+digest = "sha256:d9f5f519ec718e9dbccb8527c1f5d3b4a008dfb946377f97f71611b385d3d010"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm5.tfm"
+digest = "sha256:9e0909a297a3097e50960158d324006ddd5302db665400fa1fdf966df14e1a17"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm7.tfm"
+digest = "sha256:361b5530a4b410c6274e9330c11e993843c62e394323aeaa6e0aee61e8042444"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/cm/cmmi6.tfm"
+digest = "sha256:ab6ecb4aaba9ca1b4259b1d1f64309a785bbaeb09183fd79a066b7764a448a28"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/cm/cmmi9.tfm"
+digest = "sha256:20672649a2f07eef8fe07ccb42eeb731023e48f2e0797ecef57c0887da46c032"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/cm/cmr6.tfm"
+digest = "sha256:106afa9172f0c00e58b9f5cbc72b302a18aaeeaddf50caca145af9cc0b81afd2"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/cm/cmr9.tfm"
+digest = "sha256:2ffa73e8446c1d46c3509a0f65ff97d4d09de46f48e1ce578a1004498b67dba9"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/cm/cmss10.tfm"
+digest = "sha256:431472f34665b6243a32936215f2e17d1f124cdf8513e86e2bedc4c3de3f980b"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/cm/cmsy6.tfm"
+digest = "sha256:137eb9f38f661c66309614066a7b5d63d8969d33aba0c9efee9f844a4ce65b50"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/cm/cmsy9.tfm"
+digest = "sha256:b57c5c42a7991a004ee1b40b340d7bd12cc75ab0a6f7daf7a207827504f91712"
+
+[[file]]
+path = "texmf-dist/fonts/tfm/public/fontawesome5/fa5free0solid.tfm"
+digest = "sha256:149c127ada5df9868540ebbdc98bd06b252188b56c36a8df5f36885b8a4b228e"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/cm-super/sfsi1000.pfb"
+digest = "sha256:bf177df5f465997647dd28dcee3fa3d7eb7cd57313190b52b71c440886a95ed2"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/cm-super/sfsi1440.pfb"
+digest = "sha256:ca98471f2bc468f825ef6f631538a764a3e5e6872da332c372fab6d60eebd443"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/cm-super/sfss0700.pfb"
+digest = "sha256:32c2c81047143a78a122c07277ee33ae1a4611bc8ac72783e9995ca5c48d0e44"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/cm-super/sfss0800.pfb"
+digest = "sha256:32831ca26a9a5cb8e3ff94db091cea9d5a5b4d0fcaff74f0a5abc3c9c79d22bf"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/cm-super/sfss0900.pfb"
+digest = "sha256:1cff63d1276084c7796b0d2c7f57947d9a45e9cd86b7c9ad872e252d085be76d"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/cm-super/sfss1000.pfb"
+digest = "sha256:088f76ec4f6238eae8e274eb018ba1318992a110430c1a091d78e9c7ad1d57e7"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/cm-super/sfss1440.pfb"
+digest = "sha256:1454da705cda53cb4ae21f456159164d756b35731a46b943c56ab1fe476c53c5"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/cm-super/sfsx1000.pfb"
+digest = "sha256:0558d365e5fdc5390e71233bc7a6d31b8b3b670a624b5bd10c5eadc7e5c2de05"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/cm-super/sfsx1200.pfb"
+digest = "sha256:0ee5b9ad6791ba0adb41c85c6d406c602504e592653fd4cde0aee3064c3a47a0"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/cm-super/sfsx1440.pfb"
+digest = "sha256:cf8304c3662868c3700bf8e49676c57f9cefbdd52fe4a87bb576ab05b71b7c05"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/cm-super/sfsx2074.pfb"
+digest = "sha256:e00fe6422db912d10148a54f113572f8832a45c62bab8a017f94a4bd82b8b109"
+
+[[file]]
+path = "texmf-dist/fonts/type1/public/fontawesome5/FontAwesome5Free-Solid.pfb"
+digest = "sha256:0114b058c76f383d27452105d5031147f809453167e8b8593502d8600ff39f5a"
+
+[[file]]
+path = "texmf-dist/ls-R"
+digest = "sha256:a19d58ae6a1fc91ccdb8b1854256b66c011b9e1156695b578826cfff3347ab10"
+
+[[file]]
+path = "texmf-dist/tex/context/base/mkii/supp-pdf.mkii"
+digest = "sha256:5dd3675b88c7b61d3703e6bf35ed75623acc6b163dff7b1477b485cee8ad71cb"
+
+[[file]]
+path = "texmf-dist/tex/generic/atbegshi/atbegshi.sty"
+digest = "sha256:a73003b4bb2dc8a814533ddbd31600e6626827799c2a465d03ef42e7a33fa71b"
+
+[[file]]
+path = "texmf-dist/tex/generic/bigintcalc/bigintcalc.sty"
+digest = "sha256:050f2ad3a3671a1f4f9bcf97784836301bc751507e7ada546632379406aea103"
+
+[[file]]
+path = "texmf-dist/tex/generic/bitset/bitset.sty"
+digest = "sha256:af5c7196c69dc9d28225189169b60c9b9039125bc1756c04d54886f0a3e1891e"
+
+[[file]]
+path = "texmf-dist/tex/generic/gettitlestring/gettitlestring.sty"
+digest = "sha256:26ab10fd43fd5a90f98bcbed3a99978808da8878eb73835db4e0346371aee41e"
+
+[[file]]
+path = "texmf-dist/tex/generic/iftex/iftex.sty"
+digest = "sha256:0dc0cefe2131f82330a3b8e62034c184455329d7d9bb94abe21e740821630381"
+
+[[file]]
+path = "texmf-dist/tex/generic/iftex/ifvtex.sty"
+digest = "sha256:1138730b9ad7d9f664b4760a4ea0ae0945afd21c006b76b67e623e863bbf3756"
+
+[[file]]
+path = "texmf-dist/tex/generic/infwarerr/infwarerr.sty"
+digest = "sha256:8c3e23b8bb7d940ff26cb0cf96e0151f540acf55020dc3c1aa8bcdb2eb66305c"
+
+[[file]]
+path = "texmf-dist/tex/generic/intcalc/intcalc.sty"
+digest = "sha256:1343ba1b10b245bfd199c22947249af1d756808690c7811c90f07fe0a3772080"
+
+[[file]]
+path = "texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty"
+digest = "sha256:c42f0c2628dc5fbd95b535cf8cd3cc964347653c099d38c0d416f896d84e8240"
+
+[[file]]
+path = "texmf-dist/tex/generic/ltxcmds/ltxcmds.sty"
+digest = "sha256:8fea89995d37ba4c69137186faafc589c470edcc5026d8a31aadbe5cef47dcb4"
+
+[[file]]
+path = "texmf-dist/tex/generic/pdfescape/pdfescape.sty"
+digest = "sha256:b3f0e56366c11b85dae521f9a48a6fd415dec1ce8c83152fde813a9f64445b49"
+
+[[file]]
+path = "texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty"
+digest = "sha256:2df7e0bd148c99d8097352b8ac9948dccf91d61ba360dcf43f82206933b6045b"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex"
+digest = "sha256:ec94fcfeeda3204c4e43d2008be50b6005da0e642deafaead137284d66e82926"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.tex"
+digest = "sha256:ffabc47530ac7058f6dff74bf3325ab114049dcedc51b2d8556f578b03311799"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex"
+digest = "sha256:545c4616f93c5f5d25bc04090a0b7ef869bab84b3952fadfd539d71187c83fe0"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code.tex"
+digest = "sha256:81862c3425e8aa2a82e605eb8fde07b1b7b47862b981922393d4f54ca9fa6250"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex"
+digest = "sha256:758e504e9c194cf9bbed098700b1d7969420e9a87552222d3000084a9d095571"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex"
+digest = "sha256:743e89ac1e529af45751fa85fde4b3438284a63dfd53ff52c94c2f229b20beff"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.tex"
+digest = "sha256:541e41626d66e0e8bc8b5249805c9efbb134dfe0dc85c63102eea3c2d21da6f0"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.code.tex"
+digest = "sha256:64b0b4193616b937a2b4520c678f8863ae06ab38385bb58db437b39a8f27719b"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing.code.tex"
+digest = "sha256:359d413e7bb9d37f0fddc6ea5827415f6c73db584e781f6b2e2521059b595285"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code.tex"
+digest = "sha256:165569c2ffb6a80272d2853c3d3c4373c386391e8cbb81ed9683ae2a810dd28c"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.tex"
+digest = "sha256:f91d37fcda30e70ae85fbd9030682bc64df4424fc1260704def57dc6c444a63a"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex"
+digest = "sha256:7533dd80c95a5124726b0a617a5f458226d4a7490bcd209e3fd7e717e24dc127"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex"
+digest = "sha256:6143371709342ea83dcdb1744a229d18f4c1ee670e1e31b496046a708bfa3e66"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex"
+digest = "sha256:0bc32a855862a83b7ece27d2ebf6bfeace759d6b64fb776394eee13d62401350"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex"
+digest = "sha256:cd9bb9fbaac3f5bca5bedd77ca07a8c4457467869e2303fdf2b446a30dca9f9f"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex"
+digest = "sha256:42ff3f6524037f73b44d16fe0abeae93a72407950b6a9b176f4d6a2a3f6e9fdb"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformations.code.tex"
+digest = "sha256:bdea875774b4ad7a1e12debc67c46286245031f5c2e287c9e192f3ca4b6193b6"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.code.tex"
+digest = "sha256:ea5e14f7fade556cee79636a6824710e97db928542fc1b23dfa618ff6448688e"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryangles.code.tex"
+digest = "sha256:ff7296957722cab4eea01273369e99478d4a2ce161bcf0d527876b752930ce14"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryarrows.code.tex"
+digest = "sha256:ebfe3e9cc88116a5229c3d66e2ff8c3bbcba34f7c9abc93269754e193ba6f62a"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryautomata.code.tex"
+digest = "sha256:87044631053ff9a815f90b295fe8176d4475f88e059ebade0eb52c74cd680f5e"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarybackgrounds.code.tex"
+digest = "sha256:0c4e46d2d58280a8065ffced4920337e86617fddba3092a25954d09c80db8dca"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarycalc.code.tex"
+digest = "sha256:8207f9fe44c55f382b943c0d9ed3e61571825585318111ad1e357746712e6079"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryquotes.code.tex"
+digest = "sha256:0c0a4cb2382ae8629f7b97d0c2a7b03570207f9725e7f87c4216be3f69269745"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryshapes.multipart.code.tex"
+digest = "sha256:51c2f82ac814d3ae038eead4adab89089a5f7530010841c51924883885b0c90d"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex"
+digest = "sha256:992706da31e055cdbecf5b1bf1b9c267383e3b4d4385773448f868e1cabf17f2"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex"
+digest = "sha256:5cf22e53ee27e044a06a4aebdd77924101a491915021428a61cd6ff3ff2c8e0e"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.code.tex"
+digest = "sha256:0d1c84660c03e8cf47b7a5975cf3f9c91993b27a1c2c6867c9eb1076f19bff5a"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.code.tex"
+digest = "sha256:b3db772dd8eb595d8a5c8ef8d232862f9cef97d4ac9dedee283ad7b6e83361dd"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshapes.multipart.code.tex"
+digest = "sha256:2b446bbdffb604ce74d0621fb2936ecfac197742e9af185e4708b62a7c660991"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/math/pgfint.code.tex"
+digest = "sha256:95f8053efeeb2267d543d8d1afb10195d6114765eea7b90755b4e0c359324d64"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/math/pgfmath.code.tex"
+digest = "sha256:7fa0ff434e9cdeb14c40f326d53e6ea0273ef2046daf28987992e2488d186c85"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex"
+digest = "sha256:58fcc94547646458470315a6d10953a9729e7962e3def5273633b06fb444a5aa"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex"
+digest = "sha256:ccd576f7cebab3a0c5d5cdef41fc44e638d7bb4a20e0a0465160eba1757795e5"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.tex"
+digest = "sha256:f83601dd74e8c166162cb3daf926744c44ccf15a0122e17613658f82fa64c6a9"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code.tex"
+digest = "sha256:c94abbd89ad0556546d9e5053af16b58ce7f38d19c379b27309e5fefd23908f8"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex"
+digest = "sha256:9758185623cce6b2a8d4a504d10dfd0a01ef6d3480794fa4c466384f4c08540c"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison.code.tex"
+digest = "sha256:ea5ff35778088d94d8d2f1a20075ec57cc4ecd22844f9c288625a6db59ba7818"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerarithmetics.code.tex"
+digest = "sha256:6e9383c1e63a6dbcfd2d95369905df566bdb6e7374c06e28c15a25eb782dc46b"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex"
+digest = "sha256:51038be668b2083ac5e8ae38a1da6f75091ee9471d71f33749d01a8bff1a9aa6"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.code.tex"
+digest = "sha256:968308d364b4f31f2a787adf32c3df7d87959a519c4eb5c8b47bedde4311ab95"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code.tex"
+digest = "sha256:9b980e1373f9451da75cc6030a5b4c1671b88a1b14b45ed172cfb7cf2607fe1f"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonometric.code.tex"
+digest = "sha256:1c8834abe00807467a52d31ef96032d5084b2560eea45995018084d13a3cde3c"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex"
+digest = "sha256:317b4a8059ee9afd04b052dd2974c1c9a059d1b8e301f9578efa9ac0b9984990"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex"
+digest = "sha256:cda208d98bdc556a06f5915571c6ce4d98c18aa639c4782a56c6d32a6ba68055"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex"
+digest = "sha256:ceafd7c1de02bde3d5a7570489ed6a150db51aabd658c1c78acf1ee5b5f89c6e"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex"
+digest = "sha256:58a2c1ff27de97cb32b19ce95a4182d85369304980da9f1b21e4a1fddf4d666d"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex"
+digest = "sha256:01dd81e3f2c56a8db7864916ada1a5036964aff2e8176aafd4773244e236bb27"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/pgf.revision.tex"
+digest = "sha256:8c056cfd919cca2dc5e398c776865e1af6a8605ab9d715f452aa68327164b52d"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg"
+digest = "sha256:eb308ac3d665db8dd3c03b18328c551609346c659c2ce0e5029223fbcc339cb3"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def"
+digest = "sha256:babfe19163bca9c6fa5b1abb6b6154cd0d1ca98888f08f1bf7d06a74de5fd330"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def"
+digest = "sha256:c1200f3d129912978bbd41684ffee42e960bf9a776768a5b9f57557140113f7d"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex"
+digest = "sha256:97d841d782de156f192fb9866c76ec65d28dabdf186cb4700094d0a5a13eadab"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex"
+digest = "sha256:818b8e3cd0606bdb8ac7fbaccc5f80033672fa817537536f76bc67bc3942928c"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex"
+digest = "sha256:6ea4caeea5bcb6cd60b80ef4607e8a79824ec0cdcebb47424c1bdbe0c2ea6671"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex"
+digest = "sha256:5787859fab7c72cc3dfd7134e78bbb0e770a43e7da39f93732c24232249fdde8"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex"
+digest = "sha256:212f64f8641fb944a006a3c0825e78d30b0a2c5e3b4c4d62ff59ef61214caeed"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.code.tex"
+digest = "sha256:68cd7046c23f0c5d5775e5f481d14577f1d62bfe1dce1605387d46490edf7e5c"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex"
+digest = "sha256:6d28f51c1b4cb933969339982286f86bb1c9af70ed34535482321de4cd491664"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex"
+digest = "sha256:ff576d97434040185004b8be9b40804b9e9f95ae225719583c4376d8718e9f06"
+
+[[file]]
+path = "texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def"
+digest = "sha256:72036598130f2477df66608d26ab7008eb87a18b09fbe0c7eed9c63188720c77"
+
+[[file]]
+path = "texmf-dist/tex/generic/stringenc/stringenc.sty"
+digest = "sha256:b134a7bba648a6987afc83ddfb6a3fcdad43bcae6b616e533eb484306d56ac45"
+
+[[file]]
+path = "texmf-dist/tex/generic/uniquecounter/uniquecounter.sty"
+digest = "sha256:9d11c81501953d689787ff14c073d2f1eda5874068db9e882b8dbbf9a9d863b0"
+
+[[file]]
+path = "texmf-dist/tex/latex/amscls/amsthm.sty"
+digest = "sha256:8d5e2bdb117297385971927b14fe4804314133dc0027b3171249a08280894626"
+
+[[file]]
+path = "texmf-dist/tex/latex/amsfonts/amsfonts.sty"
+digest = "sha256:dab8b0e621267acfd89736cf97bdcc02647c545c0719c4997be8a7d1bf98f9c3"
+
+[[file]]
+path = "texmf-dist/tex/latex/amsfonts/amssymb.sty"
+digest = "sha256:70838b061b56569dd3ed9f339b1bdd1c78ba185de49f27ceae331c97f48b5986"
+
+[[file]]
+path = "texmf-dist/tex/latex/amsfonts/umsa.fd"
+digest = "sha256:48355e960333be747dd7b4500e76fde7c3ef0b1fa9c74ec0f1438af0d3a661a4"
+
+[[file]]
+path = "texmf-dist/tex/latex/amsfonts/umsb.fd"
+digest = "sha256:e20f21f6ed631cbe3a627d5da5fef82367732a7d51207f8df5ee7e9c77ee342e"
+
+[[file]]
+path = "texmf-dist/tex/latex/amsmath/amsbsy.sty"
+digest = "sha256:c09b1b14dfe8a81b6791673b3bc5a7fd8b794fb063b6e8b5ce79fc28c7e59c8c"
+
+[[file]]
+path = "texmf-dist/tex/latex/amsmath/amsgen.sty"
+digest = "sha256:e7ef677a56e22d8da915e613c65fe2d4c2fe8744ffb283c2ccfdfc066e45e158"
+
+[[file]]
+path = "texmf-dist/tex/latex/amsmath/amsmath.sty"
+digest = "sha256:4c0bfd7d67ea18214810a21244f8426da40d04af5bb90ed201b85cc5e211d321"
+
+[[file]]
+path = "texmf-dist/tex/latex/amsmath/amsopn.sty"
+digest = "sha256:c50239a5acc1037ff4df482878e5546be3cd9b8ac725151bc14748a103d800a8"
+
+[[file]]
+path = "texmf-dist/tex/latex/amsmath/amstext.sty"
+digest = "sha256:7a6d33e95e168f90cec6d4172aeae7da885924a8f587ccc11817e1dab4d50ba9"
+
+[[file]]
+path = "texmf-dist/tex/latex/base/atbegshi-ltx.sty"
+digest = "sha256:27c4c97014158dbab3e6c5ddbdae9953ead40da7158e83a6d9aff571a6391577"
+
+[[file]]
+path = "texmf-dist/tex/latex/base/fontenc.sty"
+digest = "sha256:9ac0a88ddda40526aa1ec403c27a6325d3723c14fa9f02918011a79f93a72ef0"
+
+[[file]]
+path = "texmf-dist/tex/latex/base/inputenc.sty"
+digest = "sha256:0412ab9eb3d7c9dddfa53b9b6ad7e2e75bc9bd00833b36b1455bbf8e4f273ab1"
+
+[[file]]
+path = "texmf-dist/tex/latex/base/size10.clo"
+digest = "sha256:2896162dd5ed894689ca1f336fe2e084007114dc07f8ab17203281911479548f"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamer.cls"
+digest = "sha256:6a7fe1199f1dc3a5970146413da398dcddc33f681d44ab972f249dcd10151141"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbaseauxtemplates.sty"
+digest = "sha256:39fd0316c476f6d4871d8bd5ad5f5d1c0d3deb4f49369424898a989e4ecd7368"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbaseboxes.sty"
+digest = "sha256:fb11425db6d31b6692712fd8e94c57d06eb2ab765dd25c79b85903cb57922987"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbasecolor.sty"
+digest = "sha256:4d1b03c49252987ddbfd46533e21c894cbc614c195b4a4c0e63b265cd14c34e7"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbasecompatibility.sty"
+digest = "sha256:1d9d4da2edc3de89bf6a1937afb5aa8c3131f28475215753d8ec5dc735ed6c48"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbasedecode.sty"
+digest = "sha256:d667a425fd05989522ef94387c6803721a541c12413851c0e2a13a8ab6636f3d"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbasefont.sty"
+digest = "sha256:8a74334982370abceb06eb4df2624d82517615dfc505eb339d8dba0e390c3542"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbaseframe.sty"
+digest = "sha256:644cd8476ad56781650d9418da8c557f6a916167ea68c93b797720fb39a4cc93"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbaseframecomponents.sty"
+digest = "sha256:62b9dcef0b1084eb6a0492c1da3b4a58783ca16ada57d97b31c8eabaac64b200"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbaseframesize.sty"
+digest = "sha256:7857ce898cb904acdfcb700bfef70a69c22975cf03682fdf631f280a03446868"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbaselocalstructure.sty"
+digest = "sha256:3ff44031d4aab4f9ed8d543ea1f0438387df021d5e053a0996e1c7267d5d0774"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbasemisc.sty"
+digest = "sha256:55c5ed95880e452caf786ad4882fb0b839ef902395dcc1b613bc2caa332cf838"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbasemodes.sty"
+digest = "sha256:8b187d2fa15b4a0f1f4ca10295f19589b36c8f8060fb263d1146b7463405d470"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbasenavigation.sty"
+digest = "sha256:11e8a7e8efa432840bba931d5e09d6157229c7bc0c21363c294852b3bb2ffe40"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbasenavigationsymbols.tex"
+digest = "sha256:cacc84e85453432200f277a13af9237e799b8e40efefe237a78e3ea710db16f6"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbasenotes.sty"
+digest = "sha256:96ff8ae45ab270160d48d52f263e4015a3be064cbc95d12107339877dce9a386"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbaseoptions.sty"
+digest = "sha256:55e80e7f9930ee603ac6482a909b201dd79a7ccacc327b57aa8ec343de0b21b1"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbaseoverlay.sty"
+digest = "sha256:30c3543c3c76a5e554318400c92e27af9b78918fbc650af355ccd12c8b9c5067"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbaserequires.sty"
+digest = "sha256:92e08c976d92123b5b7fa557146f60b7925a072a758b04ad9add1a0112577805"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbasesection.sty"
+digest = "sha256:20b70ad9e4f77b03d0e3ad50e505ab5f4a4fbf88d77c1b23096fdf0dfc072306"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbasetemplates.sty"
+digest = "sha256:e19190015de35eebb769c0f8ec2e443eb018df914910f6b2319c90aaddb3e408"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbasethemes.sty"
+digest = "sha256:82ac4539c9ef8948a823b527e7f247267ef3a26bff867025526286d820acde85"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbasetheorems.sty"
+digest = "sha256:8024de296543b2db6c4e494cec03c27b63a5e5ea97fb113e24ca28008adc5249"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbasetitle.sty"
+digest = "sha256:50d021c5d4c62676477371548178e9dbc98c2bfa3efe9a6f1ed08609826b1101"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbasetoc.sty"
+digest = "sha256:40df32caabd234695a70ebb6ff32dbe353f80bb26f18637dfe0c5b40c4351244"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbasetranslator.sty"
+digest = "sha256:b2a9a75ac7a51d9b0a883b3d2a105d764c2f6213727ed975df5768df12f5e275"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbasetwoscreens.sty"
+digest = "sha256:da6a335c4d7d9c04ec2725f577dd38b03207b2478b735794c1be72413ed2054a"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerbaseverbatim.sty"
+digest = "sha256:8943b2d2430a874928b838d531939cbe23a7dc1cdee077f6f6327fddefb6463d"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamercolorthemedefault.sty"
+digest = "sha256:ba6dd7dec3ed74f1da573328222c11dfd4227bbdd98248b91d388d80b72ed5a3"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerfontthemedefault.sty"
+digest = "sha256:61d365d713865c6de54394ae3160fb9ebff342ab769349853a1926c4011c5bfe"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerfontthemeprofessionalfonts.sty"
+digest = "sha256:d35cf12f6bd729ed5362262166cc156d7e8e258d6d4b659d8198b38c8c6961bf"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamericonarticle.20.pdf"
+digest = "sha256:6382a61b014ac95385b2a329e7486aada95df3dee61691c838a11d4fe135713e"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamericonarticle.pdf"
+digest = "sha256:559a97289e2141b27c642e5738a3e92a15b30d17e0d7b8dc9600b9fe5d245145"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamericonbook.20.pdf"
+digest = "sha256:374d9720b7a9a01e89f741e69e6c9da75d7a6b0ce92bdb4a679c030ad1422f49"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamericonbook.pdf"
+digest = "sha256:f433b8072d03da8a91d653b03a0fcebbebf81d76435bd56be836a2c74a793c4a"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamericononline.20.pdf"
+digest = "sha256:2df190881c7c603c277c735306f2de5226bbc64f2239f04fafa012c6fb6d0e7b"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamericononline.pdf"
+digest = "sha256:9a2187f1ee0b53f4308781db6d240b2c625b4598b8c459c96b5d6be9398c1628"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerinnerthemedefault.sty"
+digest = "sha256:86d7821be7d57b17d77b34f56b5c6fa4a248fa6067e8d49c5aaa67f569a81826"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerinnerthemerectangles.sty"
+digest = "sha256:e66279ada19f80c8a904956e690fa5a4d5a2e8d9484c0904e67fae81fff91736"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerouterthemedefault.sty"
+digest = "sha256:0a5423b2b0549ae1538886ab00b233ef0dc54dae534400ebc6a7c75d0d276f76"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamer/beamerthemedefault.sty"
+digest = "sha256:ccd24a3ec4181aec2a2d7d669063942e2dfc157656bb82ceb94854a18f10af2d"
+
+[[file]]
+path = "texmf-dist/tex/latex/beamerthemeamurmaple/beamerthemeAmurmaple.sty"
+digest = "sha256:23e3806b177f4ff5f85760860cbf42176371f9c4c8c1f3afa6ff1dfa7f80fd5d"
+
+[[file]]
+path = "texmf-dist/tex/latex/booktabs/booktabs.sty"
+digest = "sha256:3fe694a5406f84847143e56ba1841385364277cfe7694a9f4bc0072ca8656abc"
+
+[[file]]
+path = "texmf-dist/tex/latex/environ/environ.sty"
+digest = "sha256:2efd7043a5a2ec8d495bd7575408b118ba737b9303259cffa74572d28b0da608"
+
+[[file]]
+path = "texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty"
+digest = "sha256:3d2226e3d68b4255061baa496cc9cbc107816a7d364720c1bd8c83dccb047b64"
+
+[[file]]
+path = "texmf-dist/tex/latex/etoolbox/etoolbox.sty"
+digest = "sha256:e48026fcea59b4906d1fd47bde658cb5caf0a7928c45a45ea563b18d5b40ebd4"
+
+[[file]]
+path = "texmf-dist/tex/latex/fontawesome5/fontawesome5-generic-helper.sty"
+digest = "sha256:f3fcf280bd5e54a121ea539737946c195d793ebd07e65e40ee939f2eba9d9a24"
+
+[[file]]
+path = "texmf-dist/tex/latex/fontawesome5/fontawesome5-mapping.def"
+digest = "sha256:975f9f521ab7bef0c68aae67c3c2182e9ce0d5a83371a45fa47f38080de13dd5"
+
+[[file]]
+path = "texmf-dist/tex/latex/fontawesome5/fontawesome5.sty"
+digest = "sha256:2f390dc7c96a7e27d4aec31a99624553c304a2b8ab05dc115edf4f29f2c6edac"
+
+[[file]]
+path = "texmf-dist/tex/latex/fontawesome5/ufontawesomefree0.fd"
+digest = "sha256:cf29a5b6bfa785f929ed6c31655cab38161f51c4bee6d3eb15223e18cffdfef2"
+
+[[file]]
+path = "texmf-dist/tex/latex/geometry/geometry.sty"
+digest = "sha256:d5d36ad74051ad36288242b51438e2d9a5db2bd6c063b9b5704d0931fbc9f439"
+
+[[file]]
+path = "texmf-dist/tex/latex/graphics-cfg/color.cfg"
+digest = "sha256:a3529ccdadc8248b4c5d7c34ceea53bdc1509b54f18a192ad51b924bd297d8df"
+
+[[file]]
+path = "texmf-dist/tex/latex/graphics-cfg/graphics.cfg"
+digest = "sha256:feb91e48789a21e4acced98e952c77a2e2cf4a77e01bf147b59fa56a1b3f2008"
+
+[[file]]
+path = "texmf-dist/tex/latex/graphics-def/pdftex.def"
+digest = "sha256:38361aed5c3534a46d63cd3cfd5cbb6367645c1d9b095cd2e45fd922ce821853"
+
+[[file]]
+path = "texmf-dist/tex/latex/graphics/graphics.sty"
+digest = "sha256:979abfd05c3f5453ebdc2683f2e2e1a24600255c7246e3708b5670168c7259c4"
+
+[[file]]
+path = "texmf-dist/tex/latex/graphics/graphicx.sty"
+digest = "sha256:90ffc59f1718ff399539023d15a5a2b14ce7d227b101c35ed64abcc7186c9338"
+
+[[file]]
+path = "texmf-dist/tex/latex/graphics/keyval.sty"
+digest = "sha256:d3faa310a1e4485b8efb1ed3ae8b11f9552e70b630dc35290a7aabdcd064b09a"
+
+[[file]]
+path = "texmf-dist/tex/latex/graphics/mathcolor.ltx"
+digest = "sha256:0804bb6e9e1eeeaeda861f29206d308194ea7cc846e38abaa344cdefa1d408cd"
+
+[[file]]
+path = "texmf-dist/tex/latex/graphics/trig.sty"
+digest = "sha256:3c1add9bf649d1bee7db64bae800afb3dfac21b793afbbe2263553e0de66c450"
+
+[[file]]
+path = "texmf-dist/tex/latex/hycolor/hycolor.sty"
+digest = "sha256:8acaa03eda19a8158780356701e905e354e1dc47dc736e6e26fc860c12a15e14"
+
+[[file]]
+path = "texmf-dist/tex/latex/hyperref/hpdftex.def"
+digest = "sha256:586ebf72aa9ef78a8cf7b44060977700f1a749d0d5beca276d2c0fe028430d2f"
+
+[[file]]
+path = "texmf-dist/tex/latex/hyperref/hyperref.sty"
+digest = "sha256:16f517b35f656dc26b6917f2bbb31e3af0ccd734806b1ce0ba70efc3e7ffb41c"
+
+[[file]]
+path = "texmf-dist/tex/latex/hyperref/nameref.sty"
+digest = "sha256:567afe6847e20afcd0cbc5898274b815055cf96db3bee2fc74b97b310d17f602"
+
+[[file]]
+path = "texmf-dist/tex/latex/hyperref/pd1enc.def"
+digest = "sha256:ff70c355a16fe9c4331f46a606f7180233e83b88bb4b3f685cbe7cb43bafa59f"
+
+[[file]]
+path = "texmf-dist/tex/latex/hyperref/puenc.def"
+digest = "sha256:7b135494506277e77229b64f3b924f7519e0a3929bf42cefa51e782515b1fa4b"
+
+[[file]]
+path = "texmf-dist/tex/latex/koma-script/scrlfile-hook.sty"
+digest = "sha256:06c55e5b9ea8704ec9bfa952b33300c75c1f88bdb9bce0940d467c2550fcf806"
+
+[[file]]
+path = "texmf-dist/tex/latex/koma-script/scrlfile.sty"
+digest = "sha256:fb883b421470eb0217d5e2b7f20bf1271a0f79cd6fd624f7f6ecc685f5479893"
+
+[[file]]
+path = "texmf-dist/tex/latex/koma-script/scrlogo.sty"
+digest = "sha256:c3b4364e7c3a73c54b3d0c3f21f8ff1e5fd8f6b707cd2139391e91211d2ad2f2"
+
+[[file]]
+path = "texmf-dist/tex/latex/kvoptions/kvoptions.sty"
+digest = "sha256:70595629ec990ba8c0b6e6a54afcff2603464e6fce380a54a98549a78d2fc74a"
+
+[[file]]
+path = "texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty"
+digest = "sha256:e3fcf7f3372a27bb478eb9488eca1e25ed382480d02a6898f190bd955388e055"
+
+[[file]]
+path = "texmf-dist/tex/latex/l3backend/l3backend-pdftex.def"
+digest = "sha256:24c194c31928335f4e29eee52bd200efac11263d4b69ef7350ef989e55ffe111"
+
+[[file]]
+path = "texmf-dist/tex/latex/l3kernel/expl3.sty"
+digest = "sha256:5d07bdcf246af2e85f4d6e64a0889e18ce1bb75a3c7e2af936f7222bbac75d05"
+
+[[file]]
+path = "texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty"
+digest = "sha256:b3959f34308f3edc6ee9656d0e8825b2f77ada1fb14ab11b82b796317fc52e56"
+
+[[file]]
+path = "texmf-dist/tex/latex/l3packages/xfp/xfp.sty"
+digest = "sha256:b1b6e939afb4821d7ed94940019ab4bdea9db4f415e29212a87f365b65dc9d5a"
+
+[[file]]
+path = "texmf-dist/tex/latex/l3packages/xparse/xparse.sty"
+digest = "sha256:0280c6a086e4fc115c66589db0c5883a3e2eded2e2e2bfdd73d947a5b8092933"
+
+[[file]]
+path = "texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg"
+digest = "sha256:10db2171b6e267720299c10b9e84f92c5cf069941dbfe3760e198304e49d5324"
+
+[[file]]
+path = "texmf-dist/tex/latex/pgf/basiclayer/pgf.sty"
+digest = "sha256:99e08946749446e0b9b7faa985f8202740a94476f9e99bab5286cca5ce4766e9"
+
+[[file]]
+path = "texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty"
+digest = "sha256:3a52a05062a74a763ee604b4a3d20f0be4a4b99fe8182373e30ccea0abafc96e"
+
+[[file]]
+path = "texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty"
+digest = "sha256:7df38d1bb03d0bf642b3f53c38d86641765d950f82d481ebd63c67838bc78ee7"
+
+[[file]]
+path = "texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18.sty"
+digest = "sha256:b5a95ba245bb51ce01e5ead16e818a0024f16cd208df3386b30ba0798a911344"
+
+[[file]]
+path = "texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty"
+digest = "sha256:6e39ff4fdf9f126aff28880a7dd59fccc0e6735409d92ca455cdd2a4f2b4db53"
+
+[[file]]
+path = "texmf-dist/tex/latex/pgf/math/pgfmath.sty"
+digest = "sha256:4abed7d8c88642201dd1a932a435ae05a1f2659f1f7e95c72d6b5347c83d232a"
+
+[[file]]
+path = "texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty"
+digest = "sha256:cc7121c5706c5c52807aea879ca0a9083a8dc81b04d96303d0d398804d9d3d52"
+
+[[file]]
+path = "texmf-dist/tex/latex/pgf/utilities/pgffor.sty"
+digest = "sha256:5ae03317ea221a6f68d807775bd06a10625aa9fb1f590dbe2114688f735c447d"
+
+[[file]]
+path = "texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty"
+digest = "sha256:b90072b20d0590f23fd0ad273d059e3b7737319b3fb61e3bea6102fd77f24b3d"
+
+[[file]]
+path = "texmf-dist/tex/latex/pgf/utilities/pgfpages.sty"
+digest = "sha256:7f174692f032951f5475c308d9f56b66828dbc711a8942309bd6b3950a7b5739"
+
+[[file]]
+path = "texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty"
+digest = "sha256:9653b8fae6bba95bec40ffbedd7d6c2b8f3be4a85b8b39580ab3ee6c3590041a"
+
+[[file]]
+path = "texmf-dist/tex/latex/pgf/utilities/xxcolor.sty"
+digest = "sha256:d1606ff59e4ea65f1ea98935bf1b1f1acba8b0e8e9b29e193f6030db4722c735"
+
+[[file]]
+path = "texmf-dist/tex/latex/refcount/refcount.sty"
+digest = "sha256:1bd5d42025520bef74f8808af99cf3f3be7d2e3774b9931bf85c11ba81bb6cab"
+
+[[file]]
+path = "texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty"
+digest = "sha256:7771d8fb8f76147d1d6fc5b205c8989feb270bafccd6021570cd7e5152ead1d6"
+
+[[file]]
+path = "texmf-dist/tex/latex/sansmathaccent/sansmathaccent.sty"
+digest = "sha256:a39fa4bd2ab9a88b806bab8eeec23d1e617d0b82bfd0d7d9b8494a24287817a2"
+
+[[file]]
+path = "texmf-dist/tex/latex/tcolorbox/tcbskins.code.tex"
+digest = "sha256:dbf5e70f931b1ea682cfe5511a12726192827d9a0591bf5b497edf0c7c088201"
+
+[[file]]
+path = "texmf-dist/tex/latex/tcolorbox/tcbskinsjigsaw.code.tex"
+digest = "sha256:814a34aac042a2c07df94a751b128d334d823b9a18aaa8897447d9f910792ffd"
+
+[[file]]
+path = "texmf-dist/tex/latex/tcolorbox/tcolorbox.sty"
+digest = "sha256:c9387a7bb3ae0cb2b7d2e445f02e7edaa71e0dfde8999bb1a7218df4638de755"
+
+[[file]]
+path = "texmf-dist/tex/latex/tikzfill/tikzfill-common.sty"
+digest = "sha256:611a5fe9efa3a46bba533b4e669dc3442f9c78a6e3c4af27d7df3263ba394283"
+
+[[file]]
+path = "texmf-dist/tex/latex/tikzfill/tikzfill.image.sty"
+digest = "sha256:232017bdd1a4b8caa0a05ab46a6ac9eba82fbefdb2cbc50eff5edb610f89bfed"
+
+[[file]]
+path = "texmf-dist/tex/latex/tikzfill/tikzlibraryfill.image.code.tex"
+digest = "sha256:0335dd68cf62eb8e7e721f494189c96b6814b6c0e27f1bf9a61d587be945dff8"
+
+[[file]]
+path = "texmf-dist/tex/latex/tools/calc.sty"
+digest = "sha256:662f4630feb4206cfd75524b46875f58bc247d1e7df6d242424fb3977b70a5ea"
+
+[[file]]
+path = "texmf-dist/tex/latex/tools/enumerate.sty"
+digest = "sha256:23d92a824388d63a10e2e3fb6ac1279143f57bc9431c357ef478cb58952b7454"
+
+[[file]]
+path = "texmf-dist/tex/latex/tools/multicol.sty"
+digest = "sha256:49b76c8427795967eafd63d4d576b870419003015f70ddc702c65bd2bc324f23"
+
+[[file]]
+path = "texmf-dist/tex/latex/tools/verbatim.sty"
+digest = "sha256:5a904643e261afdd75806c867f1f47dbf3ab552acaaff76a725ce45cb4f283d0"
+
+[[file]]
+path = "texmf-dist/tex/latex/translator/translator-basic-dictionary-English.dict"
+digest = "sha256:38a86974ee420dee1478e9cfb75b4f93272ce71963a75bb3c0e2bc41ef59dbc1"
+
+[[file]]
+path = "texmf-dist/tex/latex/translator/translator-bibliography-dictionary-English.dict"
+digest = "sha256:6939ab71152d05c2ff0ce486704f67b382ef31f18878590c88e3902270b605c5"
+
+[[file]]
+path = "texmf-dist/tex/latex/translator/translator-environment-dictionary-English.dict"
+digest = "sha256:069fc53391540f61febc71de0745a405fc6a2d93a647199d816f58ea76e7282d"
+
+[[file]]
+path = "texmf-dist/tex/latex/translator/translator-months-dictionary-English.dict"
+digest = "sha256:ef7da9059e11c54e8595924f9b941d58917d4cf3eee0df3c77e04275646389db"
+
+[[file]]
+path = "texmf-dist/tex/latex/translator/translator-numbers-dictionary-English.dict"
+digest = "sha256:04c11e5c724675980c0e3560de71d60b0f15475b341782d6b81af7b3385cbd05"
+
+[[file]]
+path = "texmf-dist/tex/latex/translator/translator-theorem-dictionary-English.dict"
+digest = "sha256:b62e6b132e55b1c6dc9abf42deb24d97fdd20f5595ba2e26bcc1e5418ae51535"
+
+[[file]]
+path = "texmf-dist/tex/latex/translator/translator.sty"
+digest = "sha256:f4d21a31f5f49b55d977269d799d9a66a29f057bb7be1fe27ceb767029819f00"
+
+[[file]]
+path = "texmf-dist/tex/latex/trimspaces/trimspaces.sty"
+digest = "sha256:8e9907a5787d119339d60775c68d4a42e84f0b3993acf567600440dd161c52f8"
+
+[[file]]
+path = "texmf-dist/tex/latex/url/url.sty"
+digest = "sha256:2373f56849ac606473e77053e5c1d14c92aba312b3f684e02a130eaf36f2de47"
+
+[[file]]
+path = "texmf-dist/tex/latex/xcolor/xcolor.sty"
+digest = "sha256:478888f8e8f00345fd645b6cdd6fa7db1e9efdd6f585b25c89bb3665d9029295"
+
+[[file]]
+path = "texmf-dist/web2c/texmf.cnf"
+digest = "sha256:13836992830cff05863fd6cbe6ad58dc819d85cafcff61c36df3df244d2cee78"
+
+[[file]]
+path = "texmf-local/ls-R"
+digest = "sha256:d13de77ada7778cf11a14b13febe40e2639b102137c4089228f684b0f552c6e2"
+
+[[file]]
+path = "texmf-var/fonts/map/pdftex/updmap/pdftex.map"
+digest = "sha256:273050039d8499da019d917c3dc78f966ccd56c8e392145db9c10f0df2d00bec"

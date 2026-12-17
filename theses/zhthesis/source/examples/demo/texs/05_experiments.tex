@@ -1,0 +1,92 @@
+\section{实验与结果分析}
+
+\subsection{数据集与评价指标}
+
+实验在自建的四层办公楼数据集上进行，总里程约 $2.7\,\mathrm{km}$，包含长直走廊、
+开放大厅、楼梯间与人员密集的茶水间。真值由全站仪在关键点处提供，中间轨迹由
+样条插值得到。
+
+采用绝对轨迹误差（ATE）与相对位姿误差（RPE）作为评价指标。所有方法在同一台
+计算机上离线运行，参数在第一层数据上调定后不再改动。
+
+\subsection{定位精度对比}
+
+表~\ref{tab:ate} 给出闭环前的绝对轨迹误差。仅使用激光雷达的基线方法在第二层
+的长走廊上误差最大，与几何退化的预期一致；加入视觉后误差明显下降；本文的在线
+协方差估计在此基础上进一步降低了误差。
+
+\begin{table}[htbp]
+    \centering
+    \caption{闭环前绝对轨迹误差对比（单位：m）}
+    \label{tab:ate}
+    \begin{tabular}{lcccc}
+        \toprule
+        方法 & 第一层 & 第二层 & 第三层 & 平均 \\
+        \midrule
+        仅激光雷达             & 0.31 & 0.68 & 0.27 & 0.42 \\
+        激光 + 视觉（固定权重） & 0.24 & 0.35 & 0.22 & 0.27 \\
+        本文方法               & \textbf{0.17} & \textbf{0.21} & \textbf{0.16}
+                               & \textbf{0.18} \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{退化场景下的表现}
+
+图~\ref{fig:convergence} 给出第二层长走廊段的位置误差随时间的变化。基线方法在
+进入走廊后误差单调上升，本文方法在同一段内保持平稳。
+
+\begin{figure}[htbp]
+    \centering
+    \begin{tikzpicture}
+        \begin{axis}[
+            width = 0.72\linewidth, height = 5.2cm,
+            xlabel = {时间 / s}, ylabel = {位置误差 / m},
+            xmin = 0, xmax = 60, ymin = 0, ymax = 0.8,
+            legend style = {font=\scriptsize, at={(0.02,0.98)},
+                            anchor=north west, draw=none, fill=none},
+            tick label style = {font=\scriptsize},
+            label style = {font=\small},
+            grid = major, grid style = {gray!25},
+        ]
+            \addplot[thick, dashed] coordinates {
+                (0,0.05) (10,0.13) (20,0.26) (30,0.41) (40,0.55) (50,0.66) (60,0.72)
+            };
+            \addlegendentry{仅激光雷达}
+            \addplot[thick] coordinates {
+                (0,0.05) (10,0.09) (20,0.13) (30,0.16) (40,0.18) (50,0.19) (60,0.20)
+            };
+            \addlegendentry{本文方法}
+        \end{axis}
+    \end{tikzpicture}
+    \caption{退化走廊段内的位置误差随时间变化}
+    \label{fig:convergence}
+\end{figure}
+
+\subsection{规划权重的影响}
+
+表~\ref{tab:alpha} 给出式~\eqref{eq:cost} 中 $\alpha$ 取不同值时的结果。
+$\alpha$ 从 $0$ 增至 $0.6$ 时，定位方差下降明显而路径仅略微变长；继续增大则
+收益递减，路径长度却持续上升。本文取 $\alpha = 0.6$。
+
+\begin{table}[htbp]
+    \centering
+    \caption{不确定度权重 $\alpha$ 对路径长度与定位方差的影响}
+    \label{tab:alpha}
+    \begin{tabular}{ccc}
+        \toprule
+        $\alpha$ & 路径长度增加 / \% & 定位方差下降 / \% \\
+        \midrule
+        0.0 & 0.0 & 0.0  \\
+        0.3 & 1.9 & 22.4 \\
+        0.6 & 4.6 & 37.1 \\
+        1.0 & 9.8 & 41.3 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{消融实验}
+
+去掉在线协方差估计后，平均 ATE 由 $0.18\,\mathrm{m}$ 回升至 $0.27\,\mathrm{m}$；
+去掉视觉观测后，系统在第二层走廊段发生一次定位丢失。两项结果说明，方向性的
+权重调整与互补观测缺一不可。

@@ -1,0 +1,83 @@
+%% AMS proceedings starter — amsproc document class.
+%%
+%% amsproc is NOT included in this download: it ships with every modern TeX
+%% distribution (and with latextemplates.com's compiler), so bundling a copy
+%% would only risk pinning you to an older version than your own system
+%% already has.
+%%
+%% Class documentation: texdoc amsproc   |   https://ctan.org/pkg/amsproc
+%% Licence: amscls is LPPL-1.3c, (c) American Mathematical Society.
+\documentclass{amsproc}
+
+\usepackage[T1]{fontenc}
+
+\title{Your Paper Title Here}
+
+%% \address is the institutional address; \email and \urladdr attach to the
+%% preceding author.
+\author{Ada Lovelace}
+\address{Institute of Analytical Engines, London, United Kingdom}
+\email{ada.lovelace@example.edu}
+
+\author{Second Author}
+\address{Another University, Springfield, USA}
+\email{second.author@example.edu}
+
+%% Subject classification and keywords are expected by AMS proceedings.
+\subjclass[2020]{Primary 11A05; Secondary 11B39}
+\keywords{first keyword, second keyword, third keyword}
+
+\date{\today}
+
+\begin{document}
+
+\begin{abstract}
+Replace this with your abstract. A good abstract states the problem, what you
+did, and what you found --- in that order, and without citations.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+Start here. Cite things like this~\cite{knuth1984texbook}.
+
+The \texttt{amsproc} class is the American Mathematical Society's house style
+for conference proceedings volumes. It supplies the theorem environments,
+numbering conventions and front matter that AMS expects.
+
+\section{Preliminaries}
+Declare the theorem-like environments you need. AMS classes provide
+\verb|\newtheorem| with the correct styling already applied.
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+
+\begin{definition}
+\label{def:widget}
+Define your object here.
+\end{definition}
+
+\section{Main result}
+
+\begin{theorem}
+\label{thm:main}
+State your theorem here. Refer back to it as Theorem~\textup{\ref{thm:main}}.
+\end{theorem}
+
+\begin{proof}
+Give the proof. The environment supplies the closing tombstone automatically.
+\end{proof}
+
+\begin{lemma}
+A lemma shares the theorem counter, so it numbers in sequence.
+\end{lemma}
+
+\section{Conclusion}
+Summarise the contribution and name the next step.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+
+\end{document}

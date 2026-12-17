@@ -1,0 +1,72 @@
+\section{算法设计}
+
+\subsection{误差状态卡尔曼滤波}
+
+将真实状态分解为标称状态与误差状态之和，滤波器只对误差状态 $\delta\mathbf{x}$
+进行估计，从而避免四元数的过参数化问题。预测步由式~\eqref{eq:imu} 的惯性观测
+驱动：
+\begin{equation}
+    \delta\mathbf{x}_{k|k-1} = \mathbf{F}_{k-1}\,\delta\mathbf{x}_{k-1|k-1},
+    \qquad
+    \mathbf{P}_{k|k-1} = \mathbf{F}_{k-1}\mathbf{P}_{k-1|k-1}
+        \mathbf{F}_{k-1}^\top + \mathbf{Q}_{k-1}.
+    \label{eq:predict}
+\end{equation}
+
+\subsection{激光观测的在线协方差估计}
+
+常规做法为激光残差指定一个固定协方差 $\mathbf{R}_{\mathrm{L}}$。本文改为在每
+一帧上对残差的雅可比做特征分解
+\begin{equation}
+    \mathbf{H}_{\mathrm{L}}^\top \mathbf{H}_{\mathrm{L}}
+        = \mathbf{U} \boldsymbol{\Lambda} \mathbf{U}^\top,
+    \qquad
+    \boldsymbol{\Lambda} = \operatorname{diag}(\lambda_1, \dots, \lambda_6),
+    \label{eq:eig}
+\end{equation}
+并按特征值构造方向相关的协方差
+\begin{equation}
+    \mathbf{R}_{\mathrm{L}} = \mathbf{U}
+        \operatorname{diag}\!\left( \frac{\sigma_0^2}{\max(\lambda_i, \lambda_{\min})}
+        \right) \mathbf{U}^\top .
+    \label{eq:adaptive}
+\end{equation}
+特征值小的方向即退化方向，式~\eqref{eq:adaptive} 自动放大该方向上的观测噪声，
+使滤波器在此方向上更信任惯性与视觉。
+
+完整流程如算法~\ref{alg:eskf} 所示。
+
+\begin{algorithm}[htbp]
+    \caption{带在线协方差估计的融合定位}
+    \label{alg:eskf}
+    \KwIn{惯性观测 $\tilde{\mathbf{a}}_k, \tilde{\boldsymbol{\omega}}_k$；
+          点云 $\mathcal{P}_k$；图像 $\mathcal{I}_k$}
+    \KwOut{位姿 $\hat{\mathbf{x}}_k$ 与协方差 $\mathbf{P}_k$}
+    由式~\eqref{eq:predict} 完成状态传播\;
+    \If{收到新的一帧点云}{
+        与局部地图配准，得到残差 $r_{\mathrm{L}}$ 与雅可比 $\mathbf{H}_{\mathrm{L}}$\;
+        按式~\eqref{eq:eig} 做特征分解\;
+        \If{$\lambda_{\min} < \tau$}{
+            标记为退化帧，按式~\eqref{eq:adaptive} 放大对应方向的噪声\;
+        }
+        执行量测更新\;
+    }
+    \If{收到新的一帧图像}{
+        跟踪特征点，剔除外点\;
+        执行量测更新\;
+    }
+    \Return{$\hat{\mathbf{x}}_k, \mathbf{P}_k$}\;
+\end{algorithm}
+
+\subsection{考虑定位不确定度的路径规划}
+
+在代价地图的基础上，为每个栅格附加一项不确定度代价
+\begin{equation}
+    c(\mathbf{s}) = c_{\mathrm{obs}}(\mathbf{s})
+        + \alpha \cdot \operatorname{tr}\big( \mathbf{P}(\mathbf{s}) \big),
+    \label{eq:cost}
+\end{equation}
+其中 $\mathbf{P}(\mathbf{s})$ 为机器人在位置 $\mathbf{s}$ 处的预测位姿协方差，
+$\alpha$ 为权衡系数。$\alpha = 0$ 时退化为常规最短路径；$\alpha$ 增大时，规划器
+倾向于绕行到几何特征丰富的一侧。第五章将给出 $\alpha$ 的取值对路径长度与定位
+方差的影响。

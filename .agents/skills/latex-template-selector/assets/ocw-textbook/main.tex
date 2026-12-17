@@ -1,0 +1,40 @@
+% Unofficial course-material starter. Replace title and author before use.
+\documentclass[11pt,letterpaper,oneside,open=any,headings=normal,DIV=10]{scrbook}
+\usepackage{iftex}
+\ifPDFTeX
+  \IfFileExists{lmodern.sty}{\usepackage[T1]{fontenc}\usepackage{lmodern}}{}
+\fi
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\setkomafont{disposition}{\normalfont\bfseries}
+\RedeclareSectionCommand[beforeskip=1.5\baselineskip]{chapter}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Worked example}
+\newtheorem{exercise}{Exercise}[chapter]
+\theoremstyle{remark}
+\newtheorem*{solution}{Solution}
+\numberwithin{equation}{chapter}
+
+% Toggle sketch printing without changing exercise numbering.
+\newif\ifshowsolutions
+\showsolutionsfalse
+
+\title{A First Look at Discrete Models}
+\subtitle{Two sample chapters}
+\author{Your name}
+\date{}
+
+\begin{document}
+\frontmatter
+\maketitle
+\tableofcontents
+\mainmatter
+\include{chapters/01-recurrences}
+\include{chapters/02-counting}
+\end{document}
